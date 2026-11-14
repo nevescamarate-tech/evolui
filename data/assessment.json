@@ -1,0 +1,2043 @@
+{
+ "version": 1,
+ "interval_days": 14,
+ "disclaimer": "Esta avaliação serve para acompanhares a tua evolução. Não é um diagnóstico médico nem substitui um profissional de saúde.",
+ "screening": [
+  {
+   "id": "q1",
+   "text": "Algum médico já te disse que tens um problema de coração ou tensão arterial alta?",
+   "flag": "medico"
+  },
+  {
+   "id": "q2",
+   "text": "Sentes dor no peito em repouso, no dia a dia ou quando fazes esforço?",
+   "flag": "medico"
+  },
+  {
+   "id": "q3",
+   "text": "No último ano perdeste o equilíbrio por tonturas ou chegaste a desmaiar?",
+   "flag": "medico"
+  },
+  {
+   "id": "q4",
+   "text": "Tens alguma doença crónica diagnosticada (além de coração ou tensão), como diabetes, doença pulmonar ou renal?",
+   "flag": "medico"
+  },
+  {
+   "id": "q5",
+   "text": "Tomas medicação prescrita para alguma doença crónica?",
+   "flag": "medico"
+  },
+  {
+   "id": "q6",
+   "text": "Tens algum problema de ossos, articulações ou músculos (incluindo cirurgia recente) que possa piorar com exercício?",
+   "flag": "medico"
+  },
+  {
+   "id": "q7",
+   "text": "Algum médico te disse que só deves fazer atividade física com supervisão? Ou estás grávida ou tiveste um bebé há menos de 6 meses?",
+   "flag": "medico"
+  }
+ ],
+ "screening_message": "Respondeste «sim» a pelo menos uma pergunta. Antes de treinares com intensidade, fala com o teu médico. Até lá, a app mantém-te no nível Iniciante, sem testes máximos nem o teste do degrau. Se sentires dor no peito, falta de ar fora do normal ou tonturas, para logo.",
+ "screening_rule": "Qualquer resposta «sim» → screening_flagged = true. Repetir o questionário a cada reavaliação ou quando o utilizador indicar mudança de saúde.",
+ "measurements": [
+  {
+   "id": "peso",
+   "name": "Peso",
+   "unit": "kg",
+   "how": "De manhã, em jejum e depois de ir à casa de banho, com pouca roupa e sempre na mesma balança, num chão rígido."
+  },
+  {
+   "id": "altura",
+   "name": "Altura",
+   "unit": "cm",
+   "how": "Descalço, costas e calcanhares encostados à parede, olhar em frente; marca o topo da cabeça com um livro e mede até ao chão. Basta medir uma vez."
+  },
+  {
+   "id": "cintura",
+   "name": "Perímetro da cintura",
+   "unit": "cm",
+   "how": "De pé, a meio caminho entre a última costela e o topo do osso da anca, no fim de uma expiração normal, sem apertar a fita nem encolher a barriga."
+  },
+  {
+   "id": "anca",
+   "name": "Perímetro da anca",
+   "unit": "cm",
+   "how": "De pé, pés juntos, na zona mais larga dos glúteos, com a fita paralela ao chão."
+  },
+  {
+   "id": "pescoco",
+   "name": "Perímetro do pescoço",
+   "unit": "cm",
+   "how": "Logo abaixo da maçã de Adão (laringe), com a fita ligeiramente inclinada para a frente e para baixo, ombros relaxados."
+  },
+  {
+   "id": "peito",
+   "name": "Perímetro do peito",
+   "unit": "cm",
+   "how": "Na linha dos mamilos, braços ao longo do corpo, no fim de uma expiração normal."
+  },
+  {
+   "id": "braco",
+   "name": "Perímetro do braço",
+   "unit": "cm",
+   "how": "Braço direito relaxado ao lado do corpo, a meio caminho entre o ombro e o cotovelo. Usa sempre o mesmo lado."
+  },
+  {
+   "id": "coxa",
+   "name": "Perímetro da coxa",
+   "unit": "cm",
+   "how": "Perna direita, de pé com o peso repartido, a meio caminho entre a virilha e o topo do joelho. Usa sempre o mesmo lado."
+  },
+  {
+   "id": "fc_repouso",
+   "name": "Frequência cardíaca em repouso",
+   "unit": "bpm",
+   "how": "Ao acordar, ainda deitado e antes do café, conta as pulsações no pulso ou no pescoço durante 60 s (ou usa o relógio). Faz a média de 3 manhãs seguidas."
+  }
+ ],
+ "measurement_tips": [
+  "Mede sempre à mesma hora, nas mesmas condições e de preferência com a mesma pessoa a ajudar.",
+  "Faz cada perímetro 2 vezes; se diferirem mais de 1 cm, faz uma terceira e usa a média das duas mais próximas.",
+  "Evita medir depois de treinar, de comer muito ou num dia de muito sal ou álcool."
+ ],
+ "photo_protocol": [
+  "Tira as fotos de manhã, em jejum, com a mesma roupa justa (ou roupa interior) e o mesmo fundo liso.",
+  "Usa luz natural de frente ou a mesma luz artificial; evita luz por cima que cria sombras.",
+  "Telemóvel à altura do umbigo, a cerca de 2 m, com temporizador ou apoio fixo; corpo inteiro no enquadramento.",
+  "Faz três poses relaxadas: frente, lado direito e costas, braços ligeiramente afastados do corpo.",
+  "Repete exatamente as mesmas condições a cada 14 dias; as fotos ficam só no teu dispositivo."
+ ],
+ "bands_rule": "Cada lista de bands está por ordem crescente de valor: [valor mínimo, rótulo]. A classificação é o rótulo da última banda cujo valor mínimo é ≤ ao resultado. Se lower_is_better = true, a lógica é a mesma, mas os rótulos já estão invertidos (valores baixos = Excelente). Grupos etários: escolher a entrada com age_min ≤ idade ≤ age_max (60+ usa age_max 120).",
+ "tests": [
+  {
+   "id": "flexoes",
+   "name": "Flexões até à falha com boa técnica",
+   "unit": "rep",
+   "how": [
+    "Aquece 5 min (marcha no lugar, rotações de braços).",
+    "Mãos à largura dos ombros, corpo em linha reta da cabeça aos pés (ou aos joelhos na versão adaptada).",
+    "Desce até o peito ficar a um punho do chão e sobe até esticar os braços.",
+    "Faz o máximo de repetições seguidas sem parar; o teste acaba quando falhas a técnica ou paras para descansar.",
+    "Regista o número e a versão usada (pés ou joelhos)."
+   ],
+   "variant_note": "As normas de homem são para flexões clássicas (pés no chão); as de mulher são para flexões com joelhos apoiados. Indica a versão: se um homem fizer com joelhos ou uma mulher com pés, a app regista e compara só com os teus resultados anteriores na mesma versão (sem classificação), ou usa a classificação como aproximada.",
+   "norms_source": "CSEP – Canadian Physical Activity, Fitness & Lifestyle Approach (reproduzido em ACSM's Guidelines). 'Muito bom'→Bom, 'Bom'→Médio, 'Precisa melhorar'→Fraco.",
+   "norms": {
+    "Homem": [
+     {
+      "age_min": 18,
+      "age_max": 29,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        17,
+        "Razoável"
+       ],
+       [
+        22,
+        "Médio"
+       ],
+       [
+        29,
+        "Bom"
+       ],
+       [
+        36,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 30,
+      "age_max": 39,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        12,
+        "Razoável"
+       ],
+       [
+        17,
+        "Médio"
+       ],
+       [
+        22,
+        "Bom"
+       ],
+       [
+        30,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 40,
+      "age_max": 49,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        10,
+        "Razoável"
+       ],
+       [
+        13,
+        "Médio"
+       ],
+       [
+        17,
+        "Bom"
+       ],
+       [
+        25,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 50,
+      "age_max": 59,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        7,
+        "Razoável"
+       ],
+       [
+        10,
+        "Médio"
+       ],
+       [
+        13,
+        "Bom"
+       ],
+       [
+        21,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 60,
+      "age_max": 120,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        5,
+        "Razoável"
+       ],
+       [
+        8,
+        "Médio"
+       ],
+       [
+        11,
+        "Bom"
+       ],
+       [
+        18,
+        "Excelente"
+       ]
+      ]
+     }
+    ],
+    "Mulher": [
+     {
+      "age_min": 18,
+      "age_max": 29,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        10,
+        "Razoável"
+       ],
+       [
+        15,
+        "Médio"
+       ],
+       [
+        21,
+        "Bom"
+       ],
+       [
+        30,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 30,
+      "age_max": 39,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        8,
+        "Razoável"
+       ],
+       [
+        13,
+        "Médio"
+       ],
+       [
+        20,
+        "Bom"
+       ],
+       [
+        27,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 40,
+      "age_max": 49,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        5,
+        "Razoável"
+       ],
+       [
+        11,
+        "Médio"
+       ],
+       [
+        15,
+        "Bom"
+       ],
+       [
+        24,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 50,
+      "age_max": 59,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        2,
+        "Razoável"
+       ],
+       [
+        7,
+        "Médio"
+       ],
+       [
+        11,
+        "Bom"
+       ],
+       [
+        21,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 60,
+      "age_max": 120,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        2,
+        "Razoável"
+       ],
+       [
+        5,
+        "Médio"
+       ],
+       [
+        12,
+        "Bom"
+       ],
+       [
+        17,
+        "Excelente"
+       ]
+      ]
+     }
+    ]
+   },
+   "score_map": {
+    "Fraco": 1,
+    "Razoável": 2,
+    "Médio": 3,
+    "Bom": 4,
+    "Excelente": 5
+   }
+  },
+  {
+   "id": "agachamentos",
+   "name": "Agachamentos até à cadeira (até à fadiga)",
+   "unit": "rep",
+   "how": [
+    "Usa uma cadeira estável encostada à parede, com altura que deixe os joelhos a 90° quando sentado (≈ 43–45 cm).",
+    "De costas para a cadeira, pés à largura dos ombros, mãos na cintura.",
+    "Desce até tocar levemente com os glúteos no assento, sem te sentares, e sobe até ficar direito.",
+    "Mantém um ritmo controlado (cerca de 1 rep a cada 2 s); conta até não conseguires continuar com boa técnica.",
+    "Se tiveres dor no joelho ou anca, para e regista até onde chegaste."
+   ],
+   "variant_note": "A altura da cadeira tem de ser sempre a mesma; uma cadeira mais alta ou mais baixa torna a comparação com as normas inválida.",
+   "norms_source": "Topend Sports – Squat Test at Home. 'Above average'+'Average'→Médio, 'Below average'→Razoável, 'Poor'+'Very poor'→Fraco.",
+   "norms": {
+    "Homem": [
+     {
+      "age_min": 18,
+      "age_max": 29,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        24,
+        "Razoável"
+       ],
+       [
+        27,
+        "Médio"
+       ],
+       [
+        33,
+        "Bom"
+       ],
+       [
+        35,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 30,
+      "age_max": 39,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        21,
+        "Razoável"
+       ],
+       [
+        24,
+        "Médio"
+       ],
+       [
+        30,
+        "Bom"
+       ],
+       [
+        33,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 40,
+      "age_max": 49,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        18,
+        "Razoável"
+       ],
+       [
+        21,
+        "Médio"
+       ],
+       [
+        27,
+        "Bom"
+       ],
+       [
+        30,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 50,
+      "age_max": 59,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        15,
+        "Razoável"
+       ],
+       [
+        18,
+        "Médio"
+       ],
+       [
+        24,
+        "Bom"
+       ],
+       [
+        27,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 60,
+      "age_max": 120,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        12,
+        "Razoável"
+       ],
+       [
+        15,
+        "Médio"
+       ],
+       [
+        21,
+        "Bom"
+       ],
+       [
+        24,
+        "Excelente"
+       ]
+      ]
+     }
+    ],
+    "Mulher": [
+     {
+      "age_min": 18,
+      "age_max": 29,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        18,
+        "Razoável"
+       ],
+       [
+        21,
+        "Médio"
+       ],
+       [
+        27,
+        "Bom"
+       ],
+       [
+        30,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 30,
+      "age_max": 39,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        15,
+        "Razoável"
+       ],
+       [
+        18,
+        "Médio"
+       ],
+       [
+        24,
+        "Bom"
+       ],
+       [
+        27,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 40,
+      "age_max": 49,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        12,
+        "Razoável"
+       ],
+       [
+        15,
+        "Médio"
+       ],
+       [
+        21,
+        "Bom"
+       ],
+       [
+        24,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 50,
+      "age_max": 59,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        9,
+        "Razoável"
+       ],
+       [
+        12,
+        "Médio"
+       ],
+       [
+        18,
+        "Bom"
+       ],
+       [
+        21,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 60,
+      "age_max": 120,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        6,
+        "Razoável"
+       ],
+       [
+        9,
+        "Médio"
+       ],
+       [
+        15,
+        "Bom"
+       ],
+       [
+        18,
+        "Excelente"
+       ]
+      ]
+     }
+    ]
+   },
+   "score_map": {
+    "Fraco": 1,
+    "Razoável": 2,
+    "Médio": 3,
+    "Bom": 4,
+    "Excelente": 5
+   }
+  },
+  {
+   "id": "prancha",
+   "name": "Prancha de antebraços",
+   "unit": "s",
+   "how": [
+    "Antebraços no chão, cotovelos por baixo dos ombros, pés juntos.",
+    "Corpo em linha reta da cabeça aos calcanhares: contrai abdominais e glúteos, sem deixar a anca cair nem subir.",
+    "Começa o cronómetro quando estiveres na posição.",
+    "Para quando a anca sair da linha pela segunda vez depois de um aviso, ou quando não aguentares mais; máximo 4 min.",
+    "Respira normalmente; não sustenhas a respiração."
+   ],
+   "variant_note": "Se tiveres dor lombar, faz com joelhos apoiados e indica a versão; nesse caso a app só compara contigo própria/próprio.",
+   "norms_quality": "indicativas",
+   "norms_source": "Não existem normas populacionais por idade amplamente validadas para a prancha. Bandas indicativas, conservadoras, ancoradas no estudo de Strand et al. (2014; jovens ativos 18–25 anos: mediana 110 s homens, 95 s mulheres) e reduzidas para população geral e com a idade. Usa sobretudo para comparar contigo ao longo do tempo.",
+   "norms": {
+    "Homem": [
+     {
+      "age_min": 18,
+      "age_max": 29,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        30,
+        "Razoável"
+       ],
+       [
+        60,
+        "Médio"
+       ],
+       [
+        90,
+        "Bom"
+       ],
+       [
+        120,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 30,
+      "age_max": 39,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        30,
+        "Razoável"
+       ],
+       [
+        55,
+        "Médio"
+       ],
+       [
+        85,
+        "Bom"
+       ],
+       [
+        115,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 40,
+      "age_max": 49,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        25,
+        "Razoável"
+       ],
+       [
+        50,
+        "Médio"
+       ],
+       [
+        75,
+        "Bom"
+       ],
+       [
+        105,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 50,
+      "age_max": 59,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        20,
+        "Razoável"
+       ],
+       [
+        40,
+        "Médio"
+       ],
+       [
+        65,
+        "Bom"
+       ],
+       [
+        90,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 60,
+      "age_max": 120,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        15,
+        "Razoável"
+       ],
+       [
+        30,
+        "Médio"
+       ],
+       [
+        50,
+        "Bom"
+       ],
+       [
+        75,
+        "Excelente"
+       ]
+      ]
+     }
+    ],
+    "Mulher": [
+     {
+      "age_min": 18,
+      "age_max": 29,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        25,
+        "Razoável"
+       ],
+       [
+        50,
+        "Médio"
+       ],
+       [
+        80,
+        "Bom"
+       ],
+       [
+        110,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 30,
+      "age_max": 39,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        25,
+        "Razoável"
+       ],
+       [
+        45,
+        "Médio"
+       ],
+       [
+        75,
+        "Bom"
+       ],
+       [
+        105,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 40,
+      "age_max": 49,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        20,
+        "Razoável"
+       ],
+       [
+        40,
+        "Médio"
+       ],
+       [
+        65,
+        "Bom"
+       ],
+       [
+        95,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 50,
+      "age_max": 59,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        15,
+        "Razoável"
+       ],
+       [
+        35,
+        "Médio"
+       ],
+       [
+        55,
+        "Bom"
+       ],
+       [
+        80,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 60,
+      "age_max": 120,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        10,
+        "Razoável"
+       ],
+       [
+        25,
+        "Médio"
+       ],
+       [
+        45,
+        "Bom"
+       ],
+       [
+        65,
+        "Excelente"
+       ]
+      ]
+     }
+    ]
+   },
+   "score_map": {
+    "Fraco": 1,
+    "Razoável": 2,
+    "Médio": 3,
+    "Bom": 4,
+    "Excelente": 5
+   }
+  },
+  {
+   "id": "sentar_alcancar",
+   "name": "Sentar e alcançar (versão com fita no chão)",
+   "unit": "cm",
+   "how": [
+    "Aquece 5 min e faz alguns alongamentos suaves das pernas.",
+    "Cola a fita métrica no chão com fita-cola; marca uma linha perpendicular nos 38 cm.",
+    "Senta-te com a fita entre as pernas, o 0 virado para ti, e os calcanhares encostados à linha dos 38 cm, pés afastados ~30 cm.",
+    "Joelhos esticados (alguém pode segurá-los levemente), mãos sobrepostas: inclina-te devagar e desliza os dedos ao longo da fita, sem balanços; mantém 2 s.",
+    "Faz 2 tentativas e regista a melhor (cm atingidos na fita)."
+   ],
+   "variant_note": "Os 38 cm nos calcanhares correspondem aos 15 polegadas do protocolo YMCA. Se não conseguires estender os joelhos por dor, não faças o teste.",
+   "norms_source": "YMCA of the USA (2000), sit-and-reach, percentis convertidos de polegadas para cm (1 in = 2,54 cm, arredondado). Excelente ≥ P80, Bom ≥ P60, Médio ≥ P40, Razoável ≥ P20, Fraco < P20. 18–29 usa o grupo 18–25; 30–39 usa 26–35; 40–49 usa 36–45; 50–59 usa 46–55; 60+ usa 56–65.",
+   "norms": {
+    "Homem": [
+     {
+      "age_min": 18,
+      "age_max": 29,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        33,
+        "Razoável"
+       ],
+       [
+        38,
+        "Médio"
+       ],
+       [
+        46,
+        "Bom"
+       ],
+       [
+        51,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 30,
+      "age_max": 39,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        28,
+        "Razoável"
+       ],
+       [
+        36,
+        "Médio"
+       ],
+       [
+        43,
+        "Bom"
+       ],
+       [
+        48,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 40,
+      "age_max": 49,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        28,
+        "Razoável"
+       ],
+       [
+        33,
+        "Médio"
+       ],
+       [
+        41,
+        "Bom"
+       ],
+       [
+        48,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 50,
+      "age_max": 59,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        23,
+        "Razoável"
+       ],
+       [
+        28,
+        "Médio"
+       ],
+       [
+        36,
+        "Bom"
+       ],
+       [
+        43,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 60,
+      "age_max": 120,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        18,
+        "Razoável"
+       ],
+       [
+        23,
+        "Médio"
+       ],
+       [
+        33,
+        "Bom"
+       ],
+       [
+        38,
+        "Excelente"
+       ]
+      ]
+     }
+    ],
+    "Mulher": [
+     {
+      "age_min": 18,
+      "age_max": 29,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        41,
+        "Razoável"
+       ],
+       [
+        46,
+        "Médio"
+       ],
+       [
+        51,
+        "Bom"
+       ],
+       [
+        56,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 30,
+      "age_max": 39,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        38,
+        "Razoável"
+       ],
+       [
+        43,
+        "Médio"
+       ],
+       [
+        51,
+        "Bom"
+       ],
+       [
+        53,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 40,
+      "age_max": 49,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        36,
+        "Razoável"
+       ],
+       [
+        41,
+        "Médio"
+       ],
+       [
+        46,
+        "Bom"
+       ],
+       [
+        53,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 50,
+      "age_max": 59,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        30,
+        "Razoável"
+       ],
+       [
+        36,
+        "Médio"
+       ],
+       [
+        43,
+        "Bom"
+       ],
+       [
+        51,
+        "Excelente"
+       ]
+      ]
+     },
+     {
+      "age_min": 60,
+      "age_max": 120,
+      "bands": [
+       [
+        0,
+        "Fraco"
+       ],
+       [
+        28,
+        "Razoável"
+       ],
+       [
+        36,
+        "Médio"
+       ],
+       [
+        41,
+        "Bom"
+       ],
+       [
+        48,
+        "Excelente"
+       ]
+      ]
+     }
+    ]
+   },
+   "score_map": {
+    "Fraco": 1,
+    "Razoável": 2,
+    "Médio": 3,
+    "Bom": 4,
+    "Excelente": 5
+   }
+  },
+  {
+   "id": "step_3min",
+   "name": "Teste do degrau de 3 minutos (recuperação cardíaca)",
+   "unit": "bpm",
+   "lower_is_better": true,
+   "skip_if_screening_flagged": true,
+   "how": [
+    "Usa um degrau de escada ou caixa firme com cerca de 30 cm (normalmente 1 degrau de escada tem 17–19 cm; se for o caso, usa 2 degraus juntos ou uma caixa estável).",
+    "Põe um metrónomo a 96 bpm (há apps e vídeos gratuitos): cada batida é um passo — sobe, sobe, desce, desce — o que dá 24 subidas por minuto.",
+    "Sobe e desce durante 3 minutos certos, sempre no ritmo.",
+    "Ao terminar, para logo e fica parado; nos 5 s seguintes começa a contar as pulsações durante 60 s inteiros (pulso, pescoço ou relógio).",
+    "Faz o teste descansado, sem cafeína nas 2 h anteriores; se sentires dor no peito, tonturas ou falta de ar forte, para."
+   ],
+   "variant_note": "Não faças este teste se respondeste «sim» no questionário de saúde ou se tomas medicação que altera a frequência cardíaca (ex.: betabloqueantes) — nesse caso, a classificação não é válida.",
+   "norms_source": "Topend Sports – Step Test at Home (normas atribuídas ao projeto da Canadian Public Health Association / YMCA 3-minute step test). 'Above average'+'Average'→Médio, 'Below average'→Razoável, 'Poor'+'Very poor'→Fraco. Bandas com valor mínimo e rótulos invertidos (valores baixos = melhor).",
+   "norms": {
+    "Homem": [
+     {
+      "age_min": 18,
+      "age_max": 29,
+      "bands": [
+       [
+        0,
+        "Excelente"
+       ],
+       [
+        79,
+        "Bom"
+       ],
+       [
+        90,
+        "Médio"
+       ],
+       [
+        106,
+        "Razoável"
+       ],
+       [
+        117,
+        "Fraco"
+       ]
+      ]
+     },
+     {
+      "age_min": 30,
+      "age_max": 39,
+      "bands": [
+       [
+        0,
+        "Excelente"
+       ],
+       [
+        81,
+        "Bom"
+       ],
+       [
+        90,
+        "Médio"
+       ],
+       [
+        108,
+        "Razoável"
+       ],
+       [
+        118,
+        "Fraco"
+       ]
+      ]
+     },
+     {
+      "age_min": 40,
+      "age_max": 49,
+      "bands": [
+       [
+        0,
+        "Excelente"
+       ],
+       [
+        83,
+        "Bom"
+       ],
+       [
+        97,
+        "Médio"
+       ],
+       [
+        113,
+        "Razoável"
+       ],
+       [
+        120,
+        "Fraco"
+       ]
+      ]
+     },
+     {
+      "age_min": 50,
+      "age_max": 59,
+      "bands": [
+       [
+        0,
+        "Excelente"
+       ],
+       [
+        87,
+        "Bom"
+       ],
+       [
+        98,
+        "Médio"
+       ],
+       [
+        117,
+        "Razoável"
+       ],
+       [
+        123,
+        "Fraco"
+       ]
+      ]
+     },
+     {
+      "age_min": 60,
+      "age_max": 120,
+      "bands": [
+       [
+        0,
+        "Excelente"
+       ],
+       [
+        86,
+        "Bom"
+       ],
+       [
+        98,
+        "Médio"
+       ],
+       [
+        113,
+        "Razoável"
+       ],
+       [
+        121,
+        "Fraco"
+       ]
+      ]
+     }
+    ],
+    "Mulher": [
+     {
+      "age_min": 18,
+      "age_max": 29,
+      "bands": [
+       [
+        0,
+        "Excelente"
+       ],
+       [
+        85,
+        "Bom"
+       ],
+       [
+        99,
+        "Médio"
+       ],
+       [
+        118,
+        "Razoável"
+       ],
+       [
+        127,
+        "Fraco"
+       ]
+      ]
+     },
+     {
+      "age_min": 30,
+      "age_max": 39,
+      "bands": [
+       [
+        0,
+        "Excelente"
+       ],
+       [
+        88,
+        "Bom"
+       ],
+       [
+        100,
+        "Médio"
+       ],
+       [
+        120,
+        "Razoável"
+       ],
+       [
+        127,
+        "Fraco"
+       ]
+      ]
+     },
+     {
+      "age_min": 40,
+      "age_max": 49,
+      "bands": [
+       [
+        0,
+        "Excelente"
+       ],
+       [
+        90,
+        "Bom"
+       ],
+       [
+        103,
+        "Médio"
+       ],
+       [
+        119,
+        "Razoável"
+       ],
+       [
+        129,
+        "Fraco"
+       ]
+      ]
+     },
+     {
+      "age_min": 50,
+      "age_max": 59,
+      "bands": [
+       [
+        0,
+        "Excelente"
+       ],
+       [
+        94,
+        "Bom"
+       ],
+       [
+        105,
+        "Médio"
+       ],
+       [
+        121,
+        "Razoável"
+       ],
+       [
+        130,
+        "Fraco"
+       ]
+      ]
+     },
+     {
+      "age_min": 60,
+      "age_max": 120,
+      "bands": [
+       [
+        0,
+        "Excelente"
+       ],
+       [
+        95,
+        "Bom"
+       ],
+       [
+        105,
+        "Médio"
+       ],
+       [
+        119,
+        "Razoável"
+       ],
+       [
+        129,
+        "Fraco"
+       ]
+      ]
+     }
+    ]
+   },
+   "score_map": {
+    "Fraco": 1,
+    "Razoável": 2,
+    "Médio": 3,
+    "Bom": 4,
+    "Excelente": 5
+   }
+  }
+ ],
+ "test_order": [
+  "sentar_alcancar",
+  "prancha",
+  "flexoes",
+  "agachamentos",
+  "step_3min"
+ ],
+ "test_order_note": "Faz os testes no mesmo dia, por esta ordem, com 3–5 min de descanso entre cada um. Se um teste não for feito, a média do nível usa só os testes realizados (mínimo 3).",
+ "formulas": {
+  "bmi": {
+   "formula": "peso_kg / (altura_m ^ 2)",
+   "bands": [
+    [
+     0,
+     "Baixo peso"
+    ],
+    [
+     18.5,
+     "Peso normal"
+    ],
+    [
+     25,
+     "Excesso de peso"
+    ],
+    [
+     30,
+     "Obesidade grau I"
+    ],
+    [
+     35,
+     "Obesidade grau II"
+    ],
+    [
+     40,
+     "Obesidade grau III"
+    ]
+   ],
+   "note": "O IMC não distingue músculo de gordura; interpreta sempre com a cintura."
+  },
+  "waist_height_ratio": {
+   "formula": "cintura_cm / altura_cm",
+   "bands": [
+    [
+     0,
+     "Baixo risco"
+    ],
+    [
+     0.5,
+     "Risco aumentado"
+    ],
+    [
+     0.6,
+     "Risco elevado"
+    ]
+   ],
+   "note": "Regra simples: mantém a cintura abaixo de metade da tua altura."
+  },
+  "waist_risk": {
+   "Homem": [
+    [
+     0,
+     "Baixo"
+    ],
+    [
+     94,
+     "Aumentado"
+    ],
+    [
+     102,
+     "Muito aumentado"
+    ]
+   ],
+   "Mulher": [
+    [
+     0,
+     "Baixo"
+    ],
+    [
+     80,
+     "Aumentado"
+    ],
+    [
+     88,
+     "Muito aumentado"
+    ]
+   ]
+  },
+  "body_fat_navy": {
+   "Homem": "495 / (1.0324 - 0.19077 * log10(cintura - pescoco) + 0.15456 * log10(altura)) - 450",
+   "Mulher": "495 / (1.29579 - 0.35004 * log10(cintura + anca - pescoco) + 0.22100 * log10(altura)) - 450",
+   "units": "cm; resultado em % de gordura corporal",
+   "note": "Estimativa por perímetros (método da Marinha dos EUA, Hodgdon & Beckett). Erro típico de ±3–4 pontos percentuais; útil sobretudo para ver a tendência."
+  },
+  "body_fat_bands": {
+   "Homem": [
+    [
+     0,
+     "Abaixo do essencial"
+    ],
+    [
+     2,
+     "Gordura essencial"
+    ],
+    [
+     6,
+     "Atleta"
+    ],
+    [
+     14,
+     "Boa forma"
+    ],
+    [
+     18,
+     "Média"
+    ],
+    [
+     25,
+     "Elevada"
+    ]
+   ],
+   "Mulher": [
+    [
+     0,
+     "Abaixo do essencial"
+    ],
+    [
+     10,
+     "Gordura essencial"
+    ],
+    [
+     14,
+     "Atleta"
+    ],
+    [
+     21,
+     "Boa forma"
+    ],
+    [
+     25,
+     "Média"
+    ],
+    [
+     32,
+     "Elevada"
+    ]
+   ],
+   "source": "Categorias da American Council on Exercise (ACE)."
+  },
+  "bmr": "Mifflin-St Jeor",
+  "bmr_formula": {
+   "Homem": "10 * peso_kg + 6.25 * altura_cm - 5 * idade + 5",
+   "Mulher": "10 * peso_kg + 6.25 * altura_cm - 5 * idade - 161"
+  },
+  "tdee_formula": "bmr * activity_factors[dias_treino]",
+  "activity_factors": {
+   "0": 1.2,
+   "1": 1.3,
+   "2": 1.375,
+   "3": 1.45,
+   "4": 1.55,
+   "5": 1.6,
+   "6": 1.725,
+   "7": 1.725
+  },
+  "activity_factors_note": "Assume trabalho sedentário ou ligeiro e sessões de 45–60 min. Baseado nos níveis clássicos usados com Harris-Benedict/Mifflin: sedentário 1,2; ligeiro (1–3 dias/semana) 1,375; moderado (3–5 dias) 1,55; muito ativo (6–7 dias) 1,725. Os valores para 3 e 5 dias são interpolados. Se o trabalho for fisicamente exigente (obras, restauração, armazém), somar 0,1 ao fator.",
+  "goal_adjust": {
+   "Perder gordura": -0.2,
+   "Ganhar massa muscular": 0.1,
+   "Tonificar e manter": -0.05,
+   "Ganhar condição física": 0
+  },
+  "goal_adjust_note": "Multiplica o TDEE por (1 + ajuste). Um défice de ~20% tende a dar perdas de 0,5–1% do peso por semana.",
+  "min_kcal": {
+   "Homem": 1500,
+   "Mulher": 1200
+  },
+  "min_kcal_note": "Nunca recomendar abaixo destes valores sem acompanhamento de nutricionista ou médico.",
+  "protein_g_per_kg": {
+   "Perder gordura": 1.6,
+   "Ganhar massa muscular": 1.6,
+   "Tonificar e manter": 1.4,
+   "Ganhar condição física": 1.2
+  },
+  "weight_change_pct_per_week": "((peso_atual - peso_anterior) / peso_anterior * 100) / (dias_entre_avaliacoes / 7)",
+  "weight_change_note": "Usar a média de 3 pesagens de manhã em dias diferentes em cada ponto, para reduzir o efeito da água."
+ },
+ "level_from_tests": "rule: average score <2.5 → Iniciante, 2.5–3.7 → Intermédio, >3.7 → Avançado; plus cap to Iniciante if screening flagged or if training experience < 3 months",
+ "level_rule": {
+  "score": "média dos score_map dos testes realizados (mínimo 3 testes)",
+  "thresholds": [
+   [
+    0,
+    "Iniciante"
+   ],
+   [
+    2.5,
+    "Intermédio"
+   ],
+   [
+    3.7,
+    "Avançado"
+   ]
+  ],
+  "threshold_note": ">3.7 → Avançado (estritamente maior); 2.5 ≤ média ≤ 3.7 → Intermédio; <2.5 → Iniciante.",
+  "caps": [
+   {
+    "if": "screening_flagged",
+    "max_level": "Iniciante"
+   },
+   {
+    "if": "training_experience_months < 3",
+    "max_level": "Iniciante"
+   },
+   {
+    "if": "training_experience_months < 12",
+    "max_level": "Intermédio"
+   }
+  ],
+  "max_change_per_reassessment": 1
+ },
+ "reassessment_rules_note": "Avaliadas a cada 14 dias, por ordem. Ajustes de kcal só se aplicam se a adesão for ≥ 70% (senão o problema é a adesão, não o plano). Acumular no máximo um kcal_delta por reavaliação e nunca descer abaixo de min_kcal. adherence = sessões feitas / sessões planeadas (0–1).",
+ "reassessment_rules": [
+  {
+   "id": "rastreio_positivo",
+   "when": {
+    "screening_flagged": true
+   },
+   "action": {
+    "level_cap": "Iniciante",
+    "suggest_professional": true
+   },
+   "message": "Como indicaste uma questão de saúde, mantemos o treino em intensidade baixa a moderada. Mostra o teu plano ao médico antes de aumentar a carga."
+  },
+  {
+   "id": "perda_lenta",
+   "when": {
+    "goal": "Perder gordura",
+    "weight_change_pct_per_week_lt": 0.25,
+    "adherence_gte": 0.7
+   },
+   "action": {
+    "kcal_delta": -100
+   },
+   "message": "O peso desceu pouco nas últimas 2 semanas. Vamos tirar 100 kcal por dia ao teu plano; pequenos ajustes funcionam melhor do que cortes grandes."
+  },
+  {
+   "id": "perda_rapida",
+   "when": {
+    "goal": "Perder gordura",
+    "weight_change_pct_per_week_gt": 1.0
+   },
+   "action": {
+    "kcal_delta": 100
+   },
+   "message": "Estás a perder peso mais depressa do que o recomendado. Juntamos 100 kcal por dia para protegeres o músculo e a energia nos treinos."
+  },
+  {
+   "id": "ganho_lento",
+   "when": {
+    "goal": "Ganhar massa muscular",
+    "weight_change_pct_per_week_lt": 0.1,
+    "adherence_gte": 0.7
+   },
+   "action": {
+    "kcal_delta": 100
+   },
+   "message": "O peso está quase parado. Para ganhares músculo precisas de um pequeno excedente: juntamos 100 kcal por dia."
+  },
+  {
+   "id": "ganho_rapido",
+   "when": {
+    "goal": "Ganhar massa muscular",
+    "weight_change_pct_per_week_gt": 0.5
+   },
+   "action": {
+    "kcal_delta": -100
+   },
+   "message": "Estás a ganhar peso depressa, o que costuma trazer mais gordura do que músculo. Tiramos 100 kcal por dia."
+  },
+  {
+   "id": "ganho_com_cintura",
+   "when": {
+    "goal": "Ganhar massa muscular",
+    "waist_change_cm_gt": 1.5
+   },
+   "action": {
+    "kcal_delta": -100
+   },
+   "message": "A cintura subiu mais do que o esperado em 2 semanas. Reduzimos ligeiramente as calorias para que o ganho seja sobretudo músculo."
+  },
+  {
+   "id": "manter_sobe",
+   "when": {
+    "goal": "Tonificar e manter",
+    "weight_change_pct_per_week_gt": 0.5,
+    "waist_change_cm_gt": 0
+   },
+   "action": {
+    "kcal_delta": -100
+   },
+   "message": "O peso e a cintura estão a subir. Ajustamos 100 kcal por dia para voltares ao ponto de manutenção."
+  },
+  {
+   "id": "cintura_desce_peso_estavel",
+   "when": {
+    "weight_change_pct_per_week_gt": -0.25,
+    "weight_change_pct_per_week_lt": 0.25,
+    "waist_change_cm_lt": -1.0
+   },
+   "action": {
+    "kcal_delta": 0
+   },
+   "message": "O peso quase não mexeu, mas a cintura desceu: estás a perder gordura e a ganhar músculo ao mesmo tempo. Continua exatamente assim."
+  },
+  {
+   "id": "adesao_baixa",
+   "when": {
+    "adherence_lt": 0.6
+   },
+   "action": {
+    "training_days_delta": -1,
+    "kcal_delta": 0
+   },
+   "message": "Fizeste menos de 60% dos treinos planeados. Vamos tirar um dia por semana para o plano caber melhor na tua rotina; consistência vale mais do que volume."
+  },
+  {
+   "id": "progredir_treino",
+   "when": {
+    "adherence_gte": 0.85,
+    "tests_improved": true
+   },
+   "action": {
+    "level_up": true
+   },
+   "message": "Treinaste com regularidade e os testes melhoraram. Subimos o nível do plano: mais carga ou mais séries, sempre com boa técnica."
+  },
+  {
+   "id": "testes_pioram",
+   "when": {
+    "tests_worsened": true,
+    "adherence_gte": 0.6
+   },
+   "action": {
+    "deload": true
+   },
+   "message": "Os testes pioraram apesar de estares a treinar. Pode ser cansaço acumulado: esta semana treinas mais leve, e dá prioridade ao sono e à alimentação."
+  },
+  {
+   "id": "imc_elevado",
+   "when": {
+    "bmi_gte": 35
+   },
+   "action": {
+    "low_impact": true,
+    "suggest_professional": true
+   },
+   "message": "Para proteger as articulações, o plano privilegia exercícios de baixo impacto. Um médico ou nutricionista pode ajudar-te a acelerar resultados com segurança."
+  }
+ ],
+ "reassessment_definitions": {
+  "tests_improved": "Média do score_map subiu ≥ 0,3 ou pelo menos 2 testes melhoraram ≥ 10% (ou ≥ 5 bpm a menos no degrau) sem nenhum piorar de banda.",
+  "tests_worsened": "Média do score_map desceu ≥ 0,3 ou pelo menos 2 testes pioraram ≥ 10%.",
+  "waist_change_cm": "cintura_atual - cintura_anterior (cm), entre avaliações consecutivas."
+ },
+ "report_texts": {
+  "intro": "Aqui está o retrato do teu ponto de partida (ou da tua evolução). Os números servem para te orientar, não para te julgar: o que conta é a tendência ao longo das semanas.",
+  "outro": "Próxima avaliação daqui a 14 dias. Mede-te nas mesmas condições para a comparação ser justa.",
+  "per_band": {
+   "Baixo peso": "O teu IMC está abaixo do recomendado; foca-te em comer o suficiente e ganhar força, e fala com um médico se perdeste peso sem querer.",
+   "Peso normal": "O teu IMC está na faixa recomendada; agora o foco é força, condição física e composição corporal.",
+   "Excesso de peso": "O teu IMC está um pouco acima do recomendado; uma redução gradual da cintura é o melhor sinal de progresso.",
+   "Obesidade grau I": "O teu IMC indica risco aumentado para a saúde; perder 5–10% do peso já traz benefícios claros.",
+   "Obesidade grau II": "O teu IMC indica risco elevado; o plano será de baixo impacto e vale a pena teres acompanhamento médico ou de nutricionista.",
+   "Obesidade grau III": "O teu IMC indica risco muito elevado; recomendamos acompanhamento médico e de nutricionista em paralelo com o treino.",
+   "Baixo risco": "A tua cintura está abaixo de metade da tua altura — ótimo indicador de saúde metabólica.",
+   "Risco aumentado": "A tua cintura passa de metade da altura; reduzir uns centímetros é uma meta concreta e útil.",
+   "Risco elevado": "A relação cintura/altura indica risco elevado; dá prioridade a reduzir a cintura e considera uma consulta de rotina.",
+   "Baixo": "O perímetro da cintura está dentro do recomendado.",
+   "Aumentado": "O perímetro da cintura está acima do ideal; é um bom indicador para acompanhares.",
+   "Muito aumentado": "O perímetro da cintura indica risco cardiometabólico elevado; reduzi-lo é a tua prioridade de saúde.",
+   "Abaixo do essencial": "A estimativa está abaixo do mínimo saudável — confirma as medidas e, se se mantiver, fala com um médico.",
+   "Gordura essencial": "Gordura muito baixa; difícil de manter e pouco saudável a longo prazo para a maioria das pessoas.",
+   "Atleta": "Percentagem de gordura típica de atletas.",
+   "Boa forma": "Percentagem de gordura de quem está em boa forma.",
+   "Média": "Percentagem de gordura dentro da média; há margem para melhorar a composição corporal.",
+   "Elevada": "Percentagem de gordura acima do recomendado; treino de força e alimentação ajustada vão fazer diferença.",
+   "Fraco": "Ponto de partida baixo — é aqui que se notam as melhorias mais rápidas.",
+   "Razoável": "Abaixo da média para a tua idade, mas com margem clara para subir.",
+   "Médio": "Dentro da média para a tua idade e sexo.",
+   "Bom": "Acima da média para a tua idade e sexo.",
+   "Excelente": "Resultado de topo para a tua idade e sexo.",
+   "Iniciante": "Começamos com bases sólidas: técnica, regularidade e cargas moderadas.",
+   "Intermédio": "Tens uma boa base; o plano já inclui mais volume e alguma intensidade.",
+   "Avançado": "A tua condição permite um plano exigente, com progressão de carga estruturada."
+  },
+  "fc_repouso": {
+   "bands": [
+    [
+     0,
+     "Muito baixa"
+    ],
+    [
+     50,
+     "Boa"
+    ],
+    [
+     60,
+     "Normal"
+    ],
+    [
+     80,
+     "Elevada"
+    ],
+    [
+     100,
+     "Muito elevada"
+    ]
+   ],
+   "texts": {
+    "Muito baixa": "Abaixo de 50 bpm é comum em pessoas muito treinadas; se tiveres tonturas ou cansaço, fala com o médico.",
+    "Boa": "Frequência cardíaca de repouso típica de boa condição aeróbia.",
+    "Normal": "Dentro do intervalo normal; com treino regular tende a descer.",
+    "Elevada": "Um pouco alta; pode refletir pouco sono, stress, cafeína ou baixa condição aeróbia.",
+    "Muito elevada": "Acima de 100 bpm em repouso não é habitual — mede de novo e, se se mantiver, consulta um médico."
+   }
+  },
+  "safety": "Se em algum teste sentires dor no peito, falta de ar desproporcionada, tonturas, palpitações ou dor articular aguda, para imediatamente e procura um profissional de saúde."
+ },
+ "sources": [
+  {
+   "title": "PAR-Q+ – The Physical Activity Readiness Questionnaire for Everyone (2024)",
+   "url": "https://eparmedx.com/"
+  },
+  {
+   "title": "ACSM's Guidelines for Exercise Testing and Prescription",
+   "url": "https://www.acsm.org/education-resources/books/guidelines-exercise-testing-prescription"
+  },
+  {
+   "title": "Topend Sports – Push-Up Test at Home (normas)",
+   "url": "https://www.topendsports.com/testing/tests/home-pushup.htm"
+  },
+  {
+   "title": "Brian Mac – Press Up Test (Golding 1986; McArdle 2000)",
+   "url": "https://brianmac.co.uk/pressuptst.htm"
+  },
+  {
+   "title": "Topend Sports – Squat Test at Home (normas por idade e sexo)",
+   "url": "https://www.topendsports.com/testing/tests/home-squat.htm"
+  },
+  {
+   "title": "Topend Sports – Step Test at Home (normas de FC de recuperação)",
+   "url": "https://www.topendsports.com/testing/tests/home-step.htm"
+  },
+  {
+   "title": "Topend Sports – YMCA 3-minute Step Test (protocolo)",
+   "url": "https://www.topendsports.com/testing/tests/step-ymca.htm"
+  },
+  {
+   "title": "Health & Fitness (Pressbooks) – Flexibility: YMCA sit-and-reach norms (YMCA of the USA, 2000)",
+   "url": "https://rotel.pressbooks.pub/health-and-fitness/chapter/chapter-7-flexibility/"
+  },
+  {
+   "title": "Strand SL et al. (2014) Fitness norms for the plank exercise – Int J Exerc Sci Conf Proc 8(2)",
+   "url": "https://digitalcommons.wku.edu/ijesab/vol8/iss2/14"
+  },
+  {
+   "title": "Omni Calculator – Navy Body Fat (fórmulas métricas)",
+   "url": "https://www.omnicalculator.com/fitness/navy-body-fat"
+  },
+  {
+   "title": "ACE – Percent Body Fat Calculator and categories",
+   "url": "https://www.acefitness.org/resources/everyone/tools-calculators/percent-body-fat-calculator/"
+  },
+  {
+   "title": "WHO – Waist circumference and waist–hip ratio: report of a WHO expert consultation (2008)",
+   "url": "https://www.who.int/publications/i/item/9789241501491"
+  },
+  {
+   "title": "WHO Europe – A healthy lifestyle: WHO recommendations (classificação do IMC)",
+   "url": "https://www.who.int/europe/news-room/fact-sheets/item/a-healthy-lifestyle---who-recommendations"
+  },
+  {
+   "title": "Ashwell M, Gunn P, Gibson S (2012) Waist-to-height ratio is a better screening tool than waist circumference and BMI – Obes Rev",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22106927/"
+  },
+  {
+   "title": "Mifflin MD, St Jeor ST et al. (1990) A new predictive equation for resting energy expenditure – Am J Clin Nutr",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2305711/"
+  }
+ ]
+}

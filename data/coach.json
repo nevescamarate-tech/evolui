@@ -1,0 +1,1336 @@
+{
+ "version": 1,
+ "meta": {
+  "lang": "pt-PT",
+  "notes": "Regras avaliadas por ordem de priority (1 primeiro). 'when' vazio = sempre elegível. Taxas (adherence_14d, habit_*_rate) em fração 0–1. weight_change_pct_per_week negativo = perda. limits_has_* e screening_flagged são booleanos. goal: 'Perder gordura' | 'Ganhar massa muscular' | 'Tonificar e manter' | 'Ganhar condição física'. level: 'Iniciante' | 'Intermédio' | 'Avançado'. place: 'Em casa (halteres)' | 'Em casa (sem material)' | 'Ginásio'. diet: 'Como de tudo' | 'Vegetariano' | 'Vegano'. sex: 'Homem' | 'Mulher'.",
+  "disclaimer": "As recomendações da Forja são gerais e não substituem a avaliação de um médico, nutricionista ou fisioterapeuta."
+ },
+ "habits": [
+  {
+   "id": "agua",
+   "name": "Água",
+   "target": "round(weight*0.035,1)",
+   "unit": "L",
+   "icon": "agua",
+   "hint": "Inclui água, chá e sopa. Em dias de calor ou treino longo, junta mais 0,5 L."
+  },
+  {
+   "id": "passos",
+   "name": "Passos",
+   "target": "goal=='Perder gordura' ? 8000 : (age>=60 ? 6000 : 7000)",
+   "unit": "passos",
+   "icon": "passos",
+   "hint": "Conta tudo: ir a pé ao café, escadas, chamadas a andar."
+  },
+  {
+   "id": "sono",
+   "name": "Sono",
+   "target": "7–9",
+   "unit": "h",
+   "icon": "sono",
+   "hint": "Hora de deitar e de acordar parecidas todos os dias, incluindo ao fim de semana."
+  },
+  {
+   "id": "proteina",
+   "name": "Proteína em cada refeição",
+   "target": "3–4 refeições",
+   "unit": "refeições",
+   "icon": "proteina",
+   "hint": "Uma palma de carne, peixe, ovos, tofu, leguminosas ou lacticínios em cada refeição principal."
+  },
+  {
+   "id": "legumes",
+   "name": "Legumes ao almoço e jantar",
+   "target": "2",
+   "unit": "refeições",
+   "icon": "legumes",
+   "hint": "Meio prato de legumes ou sopa de legumes antes do prato."
+  },
+  {
+   "id": "treino",
+   "name": "Treino do dia",
+   "target": "1",
+   "unit": "sessão",
+   "icon": "treino",
+   "hint": "Em dia de descanso, conta como feito se caminhares 20–30 minutos."
+  },
+  {
+   "id": "alongar",
+   "name": "Mobilidade 5 min",
+   "target": "5",
+   "unit": "min",
+   "icon": "alongar",
+   "hint": "Ancas, coluna torácica e ombros. Pode ser ao acordar ou antes de dormir."
+  },
+  {
+   "id": "ecras",
+   "name": "Sem ecrãs 30 min antes de dormir",
+   "target": "1",
+   "unit": "noite",
+   "icon": "sono",
+   "hint": "Troca o telemóvel por leitura, banho ou preparar o dia seguinte."
+  }
+ ],
+ "rules": [
+  {
+   "id": "triagem_medico",
+   "area": "seguranca",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "screening_flagged",
+      "op": "==",
+      "v": true
+     }
+    ]
+   },
+   "title": "Fala primeiro com o médico",
+   "text": "Algumas respostas da tua avaliação inicial pedem uma conversa com o médico antes de aumentares a intensidade. Até lá, fica-te por caminhadas e treino leve, e para se sentires dor no peito, falta de ar fora do normal ou tonturas."
+  },
+  {
+   "id": "perda_rapida",
+   "area": "seguranca",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "weight_change_pct_per_week",
+      "op": "<=",
+      "v": -1.0
+     },
+     {
+      "k": "weeks_in_program",
+      "op": ">=",
+      "v": 2
+     }
+    ]
+   },
+   "title": "Estás a perder depressa demais",
+   "text": "Mais de 1% do peso por semana costuma levar músculo atrás e cansaço. Junta uma porção de hidratos (arroz, batata, pão) por dia e confirma que cumpres a proteína."
+  },
+  {
+   "id": "joelho_seguro",
+   "area": "seguranca",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "limits_has_joelho",
+      "op": "==",
+      "v": true
+     }
+    ]
+   },
+   "title": "Joelhos: amplitude sem dor",
+   "text": "Nos agachamentos e lunges, desce só até onde não há dor e prefere caixa ou banco como referência. Dor aguda, inchaço ou bloqueio são sinal para parar e consultar um profissional."
+  },
+  {
+   "id": "costas_seguro",
+   "area": "seguranca",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "limits_has_costas",
+      "op": "==",
+      "v": true
+     }
+    ]
+   },
+   "title": "Costas: controlo antes de carga",
+   "text": "Começa pelas versões com apoio (remada com peito apoiado, ponte de glúteo) e mantém a coluna neutra. Se a dor descer pela perna ou houver formigueiro, pára e procura um médico ou fisioterapeuta."
+  },
+  {
+   "id": "ombro_seguro",
+   "area": "seguranca",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "limits_has_ombro",
+      "op": "==",
+      "v": true
+     }
+    ]
+   },
+   "title": "Ombros: escolhe ângulos amigos",
+   "text": "Troca a press acima da cabeça por press inclinada ou landmine e usa pega neutra. Aquece com rotações externas com elástico antes de cada treino de tronco."
+  },
+  {
+   "id": "inicio_semana1",
+   "area": "consistencia",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "weeks_in_program",
+      "op": "<",
+      "v": 2
+     }
+    ]
+   },
+   "title": "Começa abaixo do teu máximo",
+   "text": "Nas duas primeiras semanas, termina cada série com 2–3 repetições ainda na reserva. O objetivo agora é aparecer e aprender os movimentos, não esgotar-te."
+  },
+  {
+   "id": "inicio_iniciante",
+   "area": "treino",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "level",
+      "op": "==",
+      "v": "Iniciante"
+     },
+     {
+      "k": "weeks_in_program",
+      "op": "<",
+      "v": 4
+     }
+    ]
+   },
+   "title": "Técnica primeiro, carga depois",
+   "text": "Grava uma série de cada exercício novo com o telemóvel e compara com o vídeo de demonstração. Só sobes o peso quando fizeres todas as repetições com boa forma em duas sessões seguidas."
+  },
+  {
+   "id": "inicio_dor_muscular",
+   "area": "recuperacao",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "weeks_in_program",
+      "op": "<",
+      "v": 3
+     }
+    ]
+   },
+   "title": "Dores musculares são normais",
+   "text": "É habitual sentires os músculos doridos 24–72 horas depois dos primeiros treinos. Caminhar e mexer ajuda mais do que ficar parado; dor articular aguda é outra coisa e merece atenção."
+  },
+  {
+   "id": "adesao_baixa",
+   "area": "consistencia",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "adherence_14d",
+      "op": "<",
+      "v": 0.5
+     },
+     {
+      "k": "weeks_in_program",
+      "op": ">=",
+      "v": 2
+     }
+    ]
+   },
+   "title": "Reduz o plano, não desistas",
+   "text": "Fizeste menos de metade do plano nas últimas duas semanas. Corta para 2 treinos de 30 minutos por semana com dia e hora fixos na agenda; um plano pequeno cumprido vale mais do que um grande no papel."
+  },
+  {
+   "id": "adesao_media",
+   "area": "consistencia",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "adherence_14d",
+      "op": ">=",
+      "v": 0.5
+     },
+     {
+      "k": "adherence_14d",
+      "op": "<",
+      "v": 0.8
+     }
+    ]
+   },
+   "title": "Encontra o treino que falha",
+   "text": "Vê qual é o dia da semana que costumas saltar e muda-o de sítio ou encurta-o. Muitas vezes basta uma versão de 20 minutos para não quebrar o ritmo."
+  },
+  {
+   "id": "dias_sem_treino_3",
+   "area": "consistencia",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "days_since_last_workout",
+      "op": ">=",
+      "v": 4
+     },
+     {
+      "k": "days_since_last_workout",
+      "op": "<",
+      "v": 10
+     }
+    ]
+   },
+   "title": "Volta hoje, mesmo que curto",
+   "text": "Já passaram alguns dias desde o último treino. Faz hoje só o aquecimento e os dois primeiros exercícios; o mais difícil é recomeçar, não terminar."
+  },
+  {
+   "id": "dias_sem_treino_10",
+   "area": "consistencia",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "days_since_last_workout",
+      "op": ">=",
+      "v": 10
+     }
+    ]
+   },
+   "title": "Recomeço sem culpa",
+   "text": "Paragens acontecem a toda a gente. Na primeira semana de regresso usa cerca de 70% das cargas que tinhas e menos uma série por exercício."
+  },
+  {
+   "id": "sequencia_boa",
+   "area": "motivacao",
+   "priority": 3,
+   "when": {
+    "all": [
+     {
+      "k": "streak_days",
+      "op": ">=",
+      "v": 14
+     }
+    ]
+   },
+   "title": "Duas semanas seguidas, boa",
+   "text": "Estás a construir um hábito a sério. Protege a sequência nos dias maus com a versão mínima: 10 minutos de treino ou uma caminhada contam."
+  },
+  {
+   "id": "sequencia_longa",
+   "area": "recuperacao",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "streak_days",
+      "op": ">=",
+      "v": 30
+     }
+    ]
+   },
+   "title": "Consistência também é descansar",
+   "text": "Um mês seguido é excelente. Garante pelo menos 1–2 dias leves por semana; o músculo cresce na recuperação, não no treino."
+  },
+  {
+   "id": "adesao_alta",
+   "area": "motivacao",
+   "priority": 3,
+   "when": {
+    "all": [
+     {
+      "k": "adherence_14d",
+      "op": ">=",
+      "v": 0.9
+     },
+     {
+      "k": "sessions_14d",
+      "op": ">=",
+      "v": 4
+     }
+    ]
+   },
+   "title": "Estás a cumprir quase tudo",
+   "text": "Mais de 90% de cumprimento é nível de quem obtém resultados. Agora o foco é progressão: tenta mais uma repetição ou um pouco mais de carga num exercício por sessão."
+  },
+  {
+   "id": "plateau_peso",
+   "area": "consistencia",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "plateau_weeks",
+      "op": ">=",
+      "v": 3
+     },
+     {
+      "k": "goal",
+      "op": "==",
+      "v": "Perder gordura"
+     }
+    ]
+   },
+   "title": "Peso parado há 3 semanas",
+   "text": "Antes de cortar mais comida, revê o protocolo de estagnação: pesagens, porções, passos e fins de semana. Na maioria dos casos o ajuste é pequeno."
+  },
+  {
+   "id": "plateau_cintura_desce",
+   "area": "motivacao",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "plateau_weeks",
+      "op": ">=",
+      "v": 2
+     },
+     {
+      "k": "waist_change_cm_14d",
+      "op": "<=",
+      "v": -1
+     }
+    ]
+   },
+   "title": "A balança engana, a cintura não",
+   "text": "O peso está parado mas a cintura desceu. Estás provavelmente a perder gordura e a reter água ou a ganhar algum músculo; mantém o plano."
+  },
+  {
+   "id": "plateau_massa",
+   "area": "alimentacao",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "plateau_weeks",
+      "op": ">=",
+      "v": 3
+     },
+     {
+      "k": "goal",
+      "op": "==",
+      "v": "Ganhar massa muscular"
+     }
+    ]
+   },
+   "title": "Peso parado? Come um pouco mais",
+   "text": "Junta cerca de 200 kcal por dia, por exemplo um iogurte com aveia ou uma mão de frutos secos. Reavalia daqui a duas semanas."
+  },
+  {
+   "id": "massa_ganho_rapido",
+   "area": "alimentacao",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "goal",
+      "op": "==",
+      "v": "Ganhar massa muscular"
+     },
+     {
+      "k": "weight_change_pct_per_week",
+      "op": ">=",
+      "v": 0.5
+     },
+     {
+      "k": "weeks_in_program",
+      "op": ">=",
+      "v": 3
+     }
+    ]
+   },
+   "title": "Ganho de peso acelerado",
+   "text": "Acima de 0,5% por semana, a maior parte do ganho tende a ser gordura. Retira um snack ou reduz um pouco as porções de hidratos ao jantar."
+  },
+  {
+   "id": "perda_ok",
+   "area": "motivacao",
+   "priority": 3,
+   "when": {
+    "all": [
+     {
+      "k": "goal",
+      "op": "==",
+      "v": "Perder gordura"
+     },
+     {
+      "k": "weight_change_pct_per_week",
+      "op": "<=",
+      "v": -0.3
+     },
+     {
+      "k": "weight_change_pct_per_week",
+      "op": ">",
+      "v": -1.0
+     }
+    ]
+   },
+   "title": "Ritmo de perda certo",
+   "text": "Estás a perder a um ritmo sustentável. Não mexas no que está a funcionar."
+  },
+  {
+   "id": "imc_obesidade_impacto",
+   "area": "treino",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "bmi",
+      "op": ">=",
+      "v": 30
+     }
+    ]
+   },
+   "title": "Protege as articulações",
+   "text": "Prefere bicicleta, elíptica, natação ou caminhada a saltos e corrida nesta fase. A força com máquinas ou halteres é tua aliada: protege o músculo enquanto perdes gordura."
+  },
+  {
+   "id": "imc_baixo",
+   "area": "alimentacao",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "bmi",
+      "op": "<",
+      "v": 18.5
+     }
+    ]
+   },
+   "title": "O foco é ganhar peso",
+   "text": "O teu IMC está abaixo do recomendado. Faz refeições regulares com proteína e hidratos e fala com um médico ou nutricionista se tiveres perdido peso sem querer."
+  },
+  {
+   "id": "cintura_risco",
+   "area": "alimentacao",
+   "priority": 2,
+   "when": {
+    "any": [
+     {
+      "k": "whr",
+      "op": ">=",
+      "v": 0.9
+     }
+    ]
+   },
+   "title": "A cintura conta muito",
+   "text": "A relação cintura-anca está acima do ideal, o que está ligado a mais gordura abdominal. Passos diários, sono e menos álcool e açúcar costumam mexer nesta medida antes do resto."
+  },
+  {
+   "id": "sono_baixo",
+   "area": "sono",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "habit_sono_rate",
+      "op": "<",
+      "v": 0.5
+     }
+    ]
+   },
+   "title": "Dorme mais para render mais",
+   "text": "Na maioria das noites não chegas às 7 horas. Escolhe uma hora de deitar fixa e põe um alarme 30 minutos antes como sinal para desligar ecrãs."
+  },
+  {
+   "id": "sono_fome",
+   "area": "sono",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "habit_sono_rate",
+      "op": "<",
+      "v": 0.6
+     },
+     {
+      "k": "goal",
+      "op": "==",
+      "v": "Perder gordura"
+     }
+    ]
+   },
+   "title": "Pouco sono, mais fome",
+   "text": "Noites curtas aumentam o apetite e a vontade de doces no dia seguinte. Melhorar o sono pode ser a forma mais fácil de controlar a fome."
+  },
+  {
+   "id": "sono_rotina",
+   "area": "sono",
+   "priority": 3,
+   "when": {},
+   "title": "Quarto escuro, fresco e calmo",
+   "text": "Um quarto entre 17 e 19 °C, escuro e sem notificações ajuda a adormecer. Evita café depois das 15h."
+  },
+  {
+   "id": "stress_respiracao",
+   "area": "stress",
+   "priority": 3,
+   "when": {
+    "all": [
+     {
+      "k": "habit_sono_rate",
+      "op": "<",
+      "v": 0.6
+     }
+    ]
+   },
+   "title": "Dois minutos para baixar o stress",
+   "text": "Antes de dormir, faz 10 respirações lentas: inspira 4 segundos, expira 6. Expirar devagar ajuda o corpo a abrandar."
+  },
+  {
+   "id": "stress_treino_curto",
+   "area": "stress",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "adherence_14d",
+      "op": "<",
+      "v": 0.6
+     },
+     {
+      "k": "habit_sono_rate",
+      "op": "<",
+      "v": 0.6
+     }
+    ]
+   },
+   "title": "Semana pesada? Treino leve",
+   "text": "Com pouco sono e muito trabalho, um treino de 25 minutos a intensidade moderada recupera-te melhor do que um treino duro. Caminhar ao ar livre também conta."
+  },
+  {
+   "id": "agua_baixa",
+   "area": "hidratacao",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "habit_agua_rate",
+      "op": "<",
+      "v": 0.5
+     }
+    ]
+   },
+   "title": "Deixa a garrafa à vista",
+   "text": "Enche uma garrafa de manhã e deixa-a na secretária. Um copo de água em cada refeição já te aproxima muito do objetivo."
+  },
+  {
+   "id": "agua_treino",
+   "area": "hidratacao",
+   "priority": 3,
+   "when": {
+    "all": [
+     {
+      "k": "days_per_week",
+      "op": ">=",
+      "v": 4
+     }
+    ]
+   },
+   "title": "Hidrata-te à volta do treino",
+   "text": "Bebe um copo de água antes do treino e vai bebendo durante. Em dias quentes ou sessões acima de uma hora, junta uma pitada de sal ou come fruta depois."
+  },
+  {
+   "id": "passos_baixos",
+   "area": "consistencia",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "habit_passos_rate",
+      "op": "<",
+      "v": 0.5
+     }
+    ]
+   },
+   "title": "Mais passos sem ir ao ginásio",
+   "text": "Faz 10 minutos a pé depois do almoço e do jantar e atende chamadas a andar. Juntos, estes momentos dão facilmente mais 3000 passos."
+  },
+  {
+   "id": "passos_perda",
+   "area": "consistencia",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "goal",
+      "op": "==",
+      "v": "Perder gordura"
+     },
+     {
+      "k": "habit_passos_rate",
+      "op": "<",
+      "v": 0.7
+     }
+    ]
+   },
+   "title": "Os passos queimam mais que pensas",
+   "text": "O movimento do dia a dia gasta muitas vezes mais energia do que o treino. Sobe o teu objetivo de passos 1000 por semana até chegares aos 8000–10000."
+  },
+  {
+   "id": "proteina_baixa",
+   "area": "alimentacao",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "habit_proteina_rate",
+      "op": "<",
+      "v": 0.5
+     }
+    ]
+   },
+   "title": "Proteína em todas as refeições",
+   "text": "Começa pelo pequeno-almoço: ovos, iogurte grego, queijo fresco ou leite. Uma porção do tamanho da palma da mão por refeição é uma boa referência."
+  },
+  {
+   "id": "proteina_massa",
+   "area": "alimentacao",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "goal",
+      "op": "==",
+      "v": "Ganhar massa muscular"
+     }
+    ]
+   },
+   "title": "Proteína espalhada pelo dia",
+   "text": "Aponta para cerca de 1,6 g de proteína por kg de peso por dia, dividida por 3–4 refeições. Um lanche com proteína depois do treino ajuda a chegar lá."
+  },
+  {
+   "id": "proteina_vegetariano",
+   "area": "alimentacao",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "diet",
+      "op": "==",
+      "v": "Vegetariano"
+     }
+    ]
+   },
+   "title": "Proteína vegetariana fácil",
+   "text": "Ovos, iogurte grego, queijo fresco, grão, lentilhas e tofu cobrem bem as necessidades. Junta leguminosas com cereais na mesma refeição para melhorar a qualidade da proteína."
+  },
+  {
+   "id": "proteina_vegano",
+   "area": "alimentacao",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "diet",
+      "op": "==",
+      "v": "Vegano"
+     }
+    ]
+   },
+   "title": "Proteína vegana e B12",
+   "text": "Usa tofu, tempeh, seitan, edamame e leguminosas em todas as refeições e porções um pouco maiores. A vitamina B12 é essencial numa alimentação vegana: confirma a suplementação com o teu médico."
+  },
+  {
+   "id": "legumes_base",
+   "area": "alimentacao",
+   "priority": 3,
+   "when": {},
+   "title": "Meio prato de legumes",
+   "text": "Enche metade do prato com legumes ou começa com uma sopa de legumes. Saciam, têm poucas calorias e dão fibra para o intestino."
+  },
+  {
+   "id": "legumes_perda",
+   "area": "alimentacao",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "goal",
+      "op": "==",
+      "v": "Perder gordura"
+     }
+    ]
+   },
+   "title": "Sopa antes do prato",
+   "text": "Uma tigela de sopa de legumes antes do almoço e do jantar reduz naturalmente o que comes a seguir. É um truque muito português que funciona."
+  },
+  {
+   "id": "alcool",
+   "area": "alimentacao",
+   "priority": 2,
+   "when": {
+    "any": [
+     {
+      "k": "goal",
+      "op": "==",
+      "v": "Perder gordura"
+     },
+     {
+      "k": "plateau_weeks",
+      "op": ">=",
+      "v": 2
+     }
+    ]
+   },
+   "title": "Atenção ao álcool",
+   "text": "Um copo de vinho tem cerca de 120 kcal e uma imperial cerca de 100, e o álcool piora o sono. Define os dias em que bebes e alterna cada bebida com um copo de água."
+  },
+  {
+   "id": "fim_semana",
+   "area": "consistencia",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "plateau_weeks",
+      "op": ">=",
+      "v": 2
+     }
+    ]
+   },
+   "title": "O fim de semana conta",
+   "text": "Dois dias soltos podem anular o défice dos outros cinco. Mantém o pequeno-almoço e os passos normais ao fim de semana e escolhe uma refeição livre em vez do fim de semana inteiro."
+  },
+  {
+   "id": "comer_fora",
+   "area": "alimentacao",
+   "priority": 3,
+   "when": {},
+   "title": "Comer fora sem stress",
+   "text": "Escolhe um prato com proteína grelhada e pede salada ou legumes em vez de batata frita. Saltar o couvert e a sobremesa já faz grande diferença."
+  },
+  {
+   "id": "meal_prep",
+   "area": "alimentacao",
+   "priority": 2,
+   "when": {
+    "any": [
+     {
+      "k": "habit_proteina_rate",
+      "op": "<",
+      "v": 0.6
+     },
+     {
+      "k": "adherence_14d",
+      "op": "<",
+      "v": 0.6
+     }
+    ]
+   },
+   "title": "Prepara ao domingo",
+   "text": "Uma hora ao domingo chega para cozer arroz, assar frango ou tofu e lavar legumes para 3 dias. Quando a comida está pronta, as boas escolhas ficam fáceis."
+  },
+  {
+   "id": "aquecimento",
+   "area": "treino",
+   "priority": 3,
+   "when": {},
+   "title": "Aquece 5–8 minutos",
+   "text": "Começa com 3 minutos de movimento leve e depois 1–2 séries leves do primeiro exercício. Aquecer bem é a forma mais simples de evitar lesões."
+  },
+  {
+   "id": "idosos_forca_equilibrio",
+   "area": "treino",
+   "priority": 1,
+   "when": {
+    "all": [
+     {
+      "k": "age",
+      "op": ">=",
+      "v": 60
+     }
+    ]
+   },
+   "title": "Força e equilíbrio todas as semanas",
+   "text": "Depois dos 60, treinar força 2–3 vezes por semana e equilíbrio (por exemplo, apoio num pé junto a uma parede) reduz o risco de quedas. Levantar-se de uma cadeira sem as mãos é um ótimo exercício."
+  },
+  {
+   "id": "idosos_recuperacao",
+   "area": "recuperacao",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "age",
+      "op": ">=",
+      "v": 60
+     },
+     {
+      "k": "days_per_week",
+      "op": ">=",
+      "v": 4
+     }
+    ]
+   },
+   "title": "Intercala dias de recuperação",
+   "text": "Evita treinar força os mesmos músculos em dias seguidos. Nos outros dias, caminha ou faz mobilidade."
+  },
+  {
+   "id": "idosos_proteina",
+   "area": "alimentacao",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "age",
+      "op": ">=",
+      "v": 60
+     }
+    ]
+   },
+   "title": "Mais proteína com a idade",
+   "text": "Com a idade, o corpo aproveita pior a proteína. Garante uma boa porção ao pequeno-almoço, ao almoço e ao jantar, e não só ao jantar."
+  },
+  {
+   "id": "deload",
+   "area": "recuperacao",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "weeks_in_program",
+      "op": ">=",
+      "v": 6
+     },
+     {
+      "k": "adherence_14d",
+      "op": ">=",
+      "v": 0.8
+     }
+    ]
+   },
+   "title": "Semana mais leve a cada 6–8",
+   "text": "Se as cargas estagnaram, dormes pior ou tens as articulações doridas, faz uma semana com metade das séries e o mesmo peso. Voltas mais forte."
+  },
+  {
+   "id": "recuperacao_muitos_dias",
+   "area": "recuperacao",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "days_per_week",
+      "op": ">=",
+      "v": 6
+     },
+     {
+      "k": "level",
+      "op": "==",
+      "v": "Iniciante"
+     }
+    ]
+   },
+   "title": "Menos dias, mais resultados",
+   "text": "Para quem está a começar, 3–4 treinos por semana chegam e sobram. Nos outros dias, caminhada e mobilidade dão espaço ao corpo para se adaptar."
+  },
+  {
+   "id": "progressao",
+   "area": "treino",
+   "priority": 3,
+   "when": {
+    "all": [
+     {
+      "k": "weeks_in_program",
+      "op": ">=",
+      "v": 3
+     }
+    ]
+   },
+   "title": "Progride um pouco de cada vez",
+   "text": "Quando chegares ao topo das repetições indicadas em todas as séries, sobe a carga cerca de 2,5–5%. Regista sempre o que fizeste para saberes de onde partir."
+  },
+  {
+   "id": "casa_sem_material",
+   "area": "treino",
+   "priority": 3,
+   "when": {
+    "all": [
+     {
+      "k": "place",
+      "op": "==",
+      "v": "Em casa (sem material)"
+     },
+     {
+      "k": "weeks_in_program",
+      "op": ">=",
+      "v": 4
+     }
+    ]
+   },
+   "title": "Progredir sem pesos",
+   "text": "Sem material, progride descendo mais devagar (3–4 segundos), fazendo pausas no fundo ou passando a versões a uma perna. Uma mochila com livros também serve de carga."
+  },
+  {
+   "id": "condicao_fisica",
+   "area": "treino",
+   "priority": 2,
+   "when": {
+    "all": [
+     {
+      "k": "goal",
+      "op": "==",
+      "v": "Ganhar condição física"
+     }
+    ]
+   },
+   "title": "Mistura ritmo leve e intervalos",
+   "text": "A maior parte do cardio deve ser a um ritmo em que consegues conversar. Uma vez por semana, faz intervalos curtos mais intensos."
+  },
+  {
+   "id": "tonificar",
+   "area": "treino",
+   "priority": 3,
+   "when": {
+    "all": [
+     {
+      "k": "goal",
+      "op": "==",
+      "v": "Tonificar e manter"
+     }
+    ]
+   },
+   "title": "Tonificar é treinar força",
+   "text": "O aspeto definido vem de ganhar algum músculo e manter a gordura controlada. Treina perto da falha nas últimas séries em vez de fazer muitas repetições leves."
+  },
+  {
+   "id": "mulher_forca",
+   "area": "treino",
+   "priority": 3,
+   "when": {
+    "all": [
+     {
+      "k": "sex",
+      "op": "==",
+      "v": "Mulher"
+     },
+     {
+      "k": "weeks_in_program",
+      "op": "<",
+      "v": 6
+     }
+    ]
+   },
+   "title": "Pesos não te deixam enorme",
+   "text": "Treinar com cargas desafiantes dá forma ao corpo e protege os ossos, sobretudo a partir da menopausa. Não tenhas receio de pegar em mais peso."
+  },
+  {
+   "id": "mulher_ciclo",
+   "area": "recuperacao",
+   "priority": 3,
+   "when": {
+    "all": [
+     {
+      "k": "sex",
+      "op": "==",
+      "v": "Mulher"
+     },
+     {
+      "k": "age",
+      "op": "<",
+      "v": 50
+     }
+    ]
+   },
+   "title": "Ouve o teu ciclo",
+   "text": "É normal o peso oscilar 1–2 kg ao longo do ciclo menstrual por retenção de líquidos. Compara as pesagens com a mesma fase do mês anterior e ajusta a intensidade nos dias em que te sentes em baixo."
+  },
+  {
+   "id": "homem_cintura",
+   "area": "alimentacao",
+   "priority": 3,
+   "when": {
+    "all": [
+     {
+      "k": "sex",
+      "op": "==",
+      "v": "Homem"
+     },
+     {
+      "k": "whr",
+      "op": ">=",
+      "v": 0.95
+     }
+    ]
+   },
+   "title": "Gordura abdominal nos homens",
+   "text": "Nos homens, a gordura acumula-se primeiro na barriga. Mede a cintura a cada duas semanas: é um indicador melhor do que o peso."
+  },
+  {
+   "id": "intolerancias",
+   "area": "alimentacao",
+   "priority": 3,
+   "when": {
+    "all": [
+     {
+      "k": "intol_count",
+      "op": ">=",
+      "v": 2
+     }
+    ]
+   },
+   "title": "Variedade apesar das restrições",
+   "text": "Com várias intolerâncias, é fácil a alimentação ficar repetitiva. Usa as trocas sugeridas nas receitas e considera validar o plano com um nutricionista."
+  },
+  {
+   "id": "suplementos_opcionais",
+   "area": "alimentacao",
+   "priority": 3,
+   "when": {
+    "all": [
+     {
+      "k": "weeks_in_program",
+      "op": ">=",
+      "v": 8
+     },
+     {
+      "k": "goal",
+      "op": "in",
+      "v": [
+       "Ganhar massa muscular",
+       "Tonificar e manter"
+      ]
+     }
+    ]
+   },
+   "title": "Suplementos: só se fizer falta",
+   "text": "Whey é apenas uma forma prática de proteína, não é obrigatória. Creatina (3–5 g por dia) tem boa evidência para força, mas fala primeiro com o médico se tiveres problemas renais ou tomares medicação."
+  },
+  {
+   "id": "medidas_quinzenais",
+   "area": "motivacao",
+   "priority": 3,
+   "when": {
+    "all": [
+     {
+      "k": "weeks_in_program",
+      "op": ">=",
+      "v": 2
+     }
+    ]
+   },
+   "title": "Mede-te de duas em duas semanas",
+   "text": "Pesa-te de manhã, depois da casa de banho e antes de comer, e mede cintura e anca. Fotografias na mesma luz mostram progressos que a balança esconde."
+  },
+  {
+   "id": "gordura_corporal_alta",
+   "area": "treino",
+   "priority": 2,
+   "when": {
+    "any": [
+     {
+      "k": "bodyfat",
+      "op": ">=",
+      "v": 35
+     }
+    ]
+   },
+   "title": "Força primeiro, cardio depois",
+   "text": "Com mais gordura corporal, a prioridade é manter e ganhar músculo. Faz os exercícios de força no início da sessão e o cardio no fim ou noutro dia."
+  },
+  {
+   "id": "mobilidade_diaria",
+   "area": "recuperacao",
+   "priority": 3,
+   "when": {},
+   "title": "Cinco minutos de mobilidade",
+   "text": "Ao acordar ou antes de dormir, faz gato-vaca, abertura de anca e rotações de ombros. Pouco tempo, todos os dias, vale mais do que uma hora por mês."
+  }
+ ],
+ "condition_keys": [
+  "bmi",
+  "whr",
+  "bodyfat",
+  "age",
+  "sex",
+  "goal",
+  "level",
+  "place",
+  "days_per_week",
+  "adherence_14d",
+  "sessions_14d",
+  "weight_change_pct_per_week",
+  "waist_change_cm_14d",
+  "days_since_last_workout",
+  "streak_days",
+  "habit_agua_rate",
+  "habit_sono_rate",
+  "habit_passos_rate",
+  "habit_proteina_rate",
+  "limits_has_joelho",
+  "limits_has_costas",
+  "limits_has_ombro",
+  "screening_flagged",
+  "weeks_in_program",
+  "plateau_weeks",
+  "intol_count",
+  "diet"
+ ],
+ "weekly_tips": [
+  {
+   "title": "Uma coisa de cada vez",
+   "text": "Escolhe um só hábito para melhorar esta semana. Quando estiver automático, passa ao seguinte."
+  },
+  {
+   "title": "Agenda o treino",
+   "text": "Põe os treinos no calendário como se fossem reuniões. O que tem hora marcada acontece."
+  },
+  {
+   "title": "Pequeno-almoço com proteína",
+   "text": "Ovos mexidos, iogurte grego com fruta ou tosta com queijo fresco. Ficas saciado até ao almoço."
+  },
+  {
+   "title": "Caminhada depois de comer",
+   "text": "Dez minutos a pé depois das refeições ajudam a digestão e a controlar o açúcar no sangue."
+  },
+  {
+   "title": "Copo de água ao acordar",
+   "text": "Deixa um copo na mesa de cabeceira. É o primeiro hábito do dia, e o mais fácil."
+  },
+  {
+   "title": "Regista as cargas",
+   "text": "Sem registo não há progressão. Anota peso e repetições de cada série na app."
+  },
+  {
+   "title": "Lista de compras fixa",
+   "text": "Uma lista base com proteínas, legumes, fruta e hidratos simplifica o supermercado e evita compras por impulso."
+  },
+  {
+   "title": "Hora de deitar",
+   "text": "Escolhe uma hora para ir para a cama e cumpre-a cinco noites esta semana."
+  },
+  {
+   "title": "Fruta à vista",
+   "text": "Uma taça de fruta na bancada faz com que a petisques mais do que as bolachas na despensa."
+  },
+  {
+   "title": "Escadas sempre",
+   "text": "Esta semana, troca o elevador pelas escadas sempre que forem até três andares."
+  },
+  {
+   "title": "Come devagar",
+   "text": "Pousa os talheres entre garfadas. O corpo demora cerca de 20 minutos a sentir-se saciado."
+  },
+  {
+   "title": "Treino mínimo",
+   "text": "Define a tua versão de 15 minutos para os dias caóticos. Ter um plano B evita o zero."
+  },
+  {
+   "title": "Leguminosas duas vezes",
+   "text": "Grão, feijão ou lentilhas em duas refeições esta semana: proteína, fibra e baratos."
+  },
+  {
+   "title": "Postura no trabalho",
+   "text": "Levanta-te a cada 45 minutos, nem que seja para encher a garrafa de água."
+  },
+  {
+   "title": "Prato do restaurante",
+   "text": "Ao comer fora, pede primeiro a proteína e os legumes e só depois decide o resto."
+  },
+  {
+   "title": "Luz da manhã",
+   "text": "Apanha 10 minutos de luz natural de manhã. Ajuda a regular o sono à noite."
+  },
+  {
+   "title": "Snack planeado",
+   "text": "Leva um snack com proteína para o trabalho: iogurte, fruta com frutos secos, ou ovo cozido."
+  },
+  {
+   "title": "Revê a semana",
+   "text": "Ao domingo, olha para os teus registos durante 5 minutos: o que correu bem e o que mudas."
+  },
+  {
+   "title": "Bebidas com calorias",
+   "text": "Sumos, refrigerantes e cafés com açúcar somam depressa. Troca um por dia por água ou café simples."
+  },
+  {
+   "title": "Treina com alguém",
+   "text": "Combina um treino ou caminhada com um amigo. É mais difícil faltar quando alguém conta contigo."
+  },
+  {
+   "title": "Respira antes de comer",
+   "text": "Quando a vontade de petiscar aparecer, bebe água e espera 10 minutos. Muitas vezes é tédio, não fome."
+  },
+  {
+   "title": "Varia os legumes",
+   "text": "Experimenta um legume que não comes há muito tempo. Cores diferentes, nutrientes diferentes."
+  },
+  {
+   "title": "Alonga depois do treino",
+   "text": "Dois minutos a alongar os músculos que trabalhaste ajudam-te a relaxar e a terminar a sessão com calma."
+  },
+  {
+   "title": "Menos sal escondido",
+   "text": "Enchidos, molhos e snacks salgados levam muito sal. Tempera com ervas, alho e limão."
+  },
+  {
+   "title": "Celebra sem comida",
+   "text": "Marca uma recompensa para o próximo marco que não seja comida: roupa de treino, um livro, uma experiência."
+  },
+  {
+   "title": "Olha para trás",
+   "text": "Compara as tuas fotos e medidas com as do início. O progresso lento é o que fica."
+  }
+ ],
+ "motivation": [
+  "Não precisas de motivação todos os dias. Precisas de um plano que funcione nos dias em que ela falta.",
+  "Um treino feito vale mais do que o treino perfeito adiado.",
+  "Os resultados são o eco de semanas, não de dias.",
+  "Hoje basta cumprir o mínimo. Amanhã voltas ao normal.",
+  "Cada repetição bem feita é um voto na pessoa que queres ser.",
+  "Falhar um dia é normal. Falhar dois seguidos é o que se evita.",
+  "O corpo muda devagar. A cabeça muda primeiro.",
+  "Não compares o teu primeiro mês com o quinto ano de outra pessoa.",
+  "Se estiver difícil, simplifica. Não desistas.",
+  "Dormir bem também é treinar.",
+  "Ninguém se arrepende de ter ido treinar.",
+  "A consistência ganha sempre à intensidade.",
+  "Tens mais força do que no primeiro dia. Os registos não mentem.",
+  "Comer bem não é comer pouco. É comer com intenção.",
+  "Dez minutos contam. Começa por aí.",
+  "O progresso nem sempre aparece na balança. Olha para as medidas e para a energia.",
+  "Faz hoje o que o teu eu de daqui a três meses vai agradecer.",
+  "Não é preciso perfeição, é preciso regresso.",
+  "O treino de hoje é a base do treino de amanhã.",
+  "Cuidar de ti não é egoísmo, é manutenção."
+ ],
+ "plateau_protocol": [
+  "Confirma que é mesmo estagnação: pesa-te 3–4 manhãs por semana nas mesmas condições e compara as médias semanais, não pesagens soltas. Vê também a cintura e as fotos.",
+  "Revê as porções durante 7 dias: pesa ou mede os alimentos principais, azeite incluído, e regista tudo, também petiscos, bebidas e fins de semana.",
+  "Sobe o movimento antes de cortar comida: mais 1500–2000 passos por dia ou mais 20 minutos de caminhada.",
+  "Garante proteína em todas as refeições e meio prato de legumes, para manter o músculo e a saciedade.",
+  "Avalia sono e stress: com menos de 7 horas de sono ou uma fase muito exigente, prioriza a recuperação durante uma a duas semanas antes de mexer na dieta.",
+  "Se após 2 semanas continuar parado, reduz cerca de 100–200 kcal por dia (por exemplo, meia porção de hidratos ao jantar) e reavalia daqui a duas semanas. Nunca desças para dietas muito restritivas sem acompanhamento."
+ ],
+ "sources": [
+  {
+   "title": "WHO 2020 guidelines on physical activity and sedentary behaviour (Bull et al., Br J Sports Med)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/"
+  },
+  {
+   "title": "WHO – Physical activity fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+  },
+  {
+   "title": "EFSA – Dietary reference values for water, carbohydrates and fats (2010)",
+   "url": "https://www.efsa.europa.eu/en/press/news/nda100326"
+  },
+  {
+   "title": "Recommended Amount of Sleep for a Healthy Adult (AASM/SRS consensus)",
+   "url": "https://jcsm.aasm.org/doi/10.5664/jcsm.4758"
+  },
+  {
+   "title": "ISSN Position Stand: protein and exercise (Jäger et al., 2017)",
+   "url": "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8"
+  },
+  {
+   "title": "ISSN Position Stand: safety and efficacy of creatine supplementation (Kreider et al., 2017)",
+   "url": "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0173-z"
+  },
+  {
+   "title": "Saint-Maurice et al. 2020 – Daily step count and mortality (JAMA)",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2763292"
+  },
+  {
+   "title": "WHO – Waist circumference and waist–hip ratio: report of an expert consultation",
+   "url": "https://www.who.int/publications/i/item/9789241501491"
+  },
+  {
+   "title": "PAR-Q+ – Physical Activity Readiness Questionnaire",
+   "url": "https://eparmedx.com/"
+  },
+  {
+   "title": "Programa Nacional para a Promoção da Alimentação Saudável (DGS) – Roda dos Alimentos",
+   "url": "https://alimentacaosaudavel.dgs.pt/"
+  }
+ ]
+}

@@ -1,0 +1,5577 @@
+{
+ "version": 1,
+ "source_note": "Valores por 100 g (ou 100 ml) arredondados, alinhados com a Tabela da Composição de Alimentos do INSA (PortFIR); USDA/rótulos quando em falta. Macros das receitas calculados a partir dos alimentos × gramas (ingredientes em cru).",
+ "foods": [
+  {
+   "id": "peito_frango",
+   "name": "Peito de frango (cru)",
+   "kcal": 110,
+   "prot": 23,
+   "carb": 0,
+   "fat": 1.6,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": []
+  },
+  {
+   "id": "coxa_frango",
+   "name": "Coxa de frango sem pele (crua)",
+   "kcal": 120,
+   "prot": 19.5,
+   "carb": 0,
+   "fat": 4.6,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": []
+  },
+  {
+   "id": "peito_peru",
+   "name": "Peito de peru (cru)",
+   "kcal": 105,
+   "prot": 24,
+   "carb": 0,
+   "fat": 1,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": []
+  },
+  {
+   "id": "pato",
+   "name": "Peito de pato sem pele (cru)",
+   "kcal": 125,
+   "prot": 20,
+   "carb": 0,
+   "fat": 5,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": []
+  },
+  {
+   "id": "carne_vaca_magra",
+   "name": "Bife de vaca magro (cru)",
+   "kcal": 120,
+   "prot": 22,
+   "carb": 0,
+   "fat": 3.5,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": []
+  },
+  {
+   "id": "carne_picada_magra",
+   "name": "Carne picada de vaca magra 5% (crua)",
+   "kcal": 137,
+   "prot": 21,
+   "carb": 0,
+   "fat": 5.5,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": []
+  },
+  {
+   "id": "lombo_porco",
+   "name": "Lombo de porco (cru)",
+   "kcal": 140,
+   "prot": 21.5,
+   "carb": 0,
+   "fat": 6,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": []
+  },
+  {
+   "id": "chourico",
+   "name": "Chouriço de carne",
+   "kcal": 400,
+   "prot": 22,
+   "carb": 2,
+   "fat": 34,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": []
+  },
+  {
+   "id": "fiambre_peru",
+   "name": "Fiambre de peru",
+   "kcal": 105,
+   "prot": 18,
+   "carb": 2,
+   "fat": 2.5,
+   "fiber": 0,
+   "unit_g": 15,
+   "unit_name": "fatia",
+   "group": "proteina",
+   "allergens": []
+  },
+  {
+   "id": "pescada",
+   "name": "Pescada (crua)",
+   "kcal": 72,
+   "prot": 16.5,
+   "carb": 0,
+   "fat": 0.6,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": [
+    "fish"
+   ]
+  },
+  {
+   "id": "bacalhau_demolhado",
+   "name": "Bacalhau demolhado (cru)",
+   "kcal": 80,
+   "prot": 18.5,
+   "carb": 0,
+   "fat": 0.6,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": [
+    "fish"
+   ]
+  },
+  {
+   "id": "salmao",
+   "name": "Salmão (cru)",
+   "kcal": 200,
+   "prot": 20,
+   "carb": 0,
+   "fat": 13,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": [
+    "fish"
+   ]
+  },
+  {
+   "id": "dourada",
+   "name": "Dourada (crua)",
+   "kcal": 105,
+   "prot": 19.5,
+   "carb": 0,
+   "fat": 3,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": [
+    "fish"
+   ]
+  },
+  {
+   "id": "sardinha",
+   "name": "Sardinha (crua, parte edível)",
+   "kcal": 155,
+   "prot": 19,
+   "carb": 0,
+   "fat": 8.5,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": [
+    "fish"
+   ]
+  },
+  {
+   "id": "carapau",
+   "name": "Carapau (cru, parte edível)",
+   "kcal": 120,
+   "prot": 20,
+   "carb": 0,
+   "fat": 4.5,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": [
+    "fish"
+   ]
+  },
+  {
+   "id": "atum_lata",
+   "name": "Atum ao natural (escorrido)",
+   "kcal": 110,
+   "prot": 25,
+   "carb": 0,
+   "fat": 1,
+   "fiber": 0,
+   "unit_g": 56,
+   "unit_name": "lata",
+   "group": "proteina",
+   "allergens": [
+    "fish"
+   ]
+  },
+  {
+   "id": "polvo",
+   "name": "Polvo (cru)",
+   "kcal": 70,
+   "prot": 15,
+   "carb": 0,
+   "fat": 1,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": [
+    "shellfish"
+   ]
+  },
+  {
+   "id": "ameijoa",
+   "name": "Amêijoa (miolo)",
+   "kcal": 70,
+   "prot": 12,
+   "carb": 2.5,
+   "fat": 1,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": [
+    "shellfish"
+   ]
+  },
+  {
+   "id": "ovo",
+   "name": "Ovo inteiro",
+   "kcal": 145,
+   "prot": 12.6,
+   "carb": 0.5,
+   "fat": 10.4,
+   "fiber": 0,
+   "unit_g": 55,
+   "unit_name": "un",
+   "group": "proteina",
+   "allergens": [
+    "egg"
+   ]
+  },
+  {
+   "id": "clara_ovo",
+   "name": "Clara de ovo",
+   "kcal": 48,
+   "prot": 10.8,
+   "carb": 0.7,
+   "fat": 0.2,
+   "fiber": 0,
+   "unit_g": 33,
+   "unit_name": "clara",
+   "group": "proteina",
+   "allergens": [
+    "egg"
+   ]
+  },
+  {
+   "id": "tofu",
+   "name": "Tofu firme",
+   "kcal": 120,
+   "prot": 12,
+   "carb": 1.5,
+   "fat": 7.5,
+   "fiber": 0.5,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "proteina",
+   "allergens": [
+    "soy"
+   ]
+  },
+  {
+   "id": "whey",
+   "name": "Proteína whey (pó)",
+   "kcal": 380,
+   "prot": 75,
+   "carb": 8,
+   "fat": 5,
+   "fiber": 0,
+   "unit_g": 30,
+   "unit_name": "dose",
+   "group": "proteina",
+   "allergens": [
+    "lact"
+   ]
+  },
+  {
+   "id": "leite_meio_gordo",
+   "name": "Leite meio-gordo",
+   "kcal": 47,
+   "prot": 3.3,
+   "carb": 4.8,
+   "fat": 1.6,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "lacticinios",
+   "allergens": [
+    "lact"
+   ]
+  },
+  {
+   "id": "leite_magro",
+   "name": "Leite magro",
+   "kcal": 35,
+   "prot": 3.4,
+   "carb": 4.9,
+   "fat": 0.2,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "lacticinios",
+   "allergens": [
+    "lact"
+   ]
+  },
+  {
+   "id": "iogurte_natural",
+   "name": "Iogurte natural",
+   "kcal": 66,
+   "prot": 4.3,
+   "carb": 5.4,
+   "fat": 3,
+   "fiber": 0,
+   "unit_g": 125,
+   "unit_name": "un",
+   "group": "lacticinios",
+   "allergens": [
+    "lact"
+   ]
+  },
+  {
+   "id": "iogurte_magro",
+   "name": "Iogurte natural magro",
+   "kcal": 45,
+   "prot": 4.5,
+   "carb": 6,
+   "fat": 0.2,
+   "fiber": 0,
+   "unit_g": 125,
+   "unit_name": "un",
+   "group": "lacticinios",
+   "allergens": [
+    "lact"
+   ]
+  },
+  {
+   "id": "iogurte_grego_magro",
+   "name": "Iogurte grego magro natural",
+   "kcal": 60,
+   "prot": 10,
+   "carb": 4,
+   "fat": 0.2,
+   "fiber": 0,
+   "unit_g": 125,
+   "unit_name": "un",
+   "group": "lacticinios",
+   "allergens": [
+    "lact"
+   ]
+  },
+  {
+   "id": "kefir",
+   "name": "Kefir natural",
+   "kcal": 55,
+   "prot": 3.5,
+   "carb": 4.5,
+   "fat": 2.5,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "lacticinios",
+   "allergens": [
+    "lact"
+   ]
+  },
+  {
+   "id": "queijo_fresco_magro",
+   "name": "Queijo fresco magro",
+   "kcal": 90,
+   "prot": 11,
+   "carb": 3.5,
+   "fat": 3.5,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "lacticinios",
+   "allergens": [
+    "lact"
+   ]
+  },
+  {
+   "id": "requeijao",
+   "name": "Requeijão",
+   "kcal": 140,
+   "prot": 9.5,
+   "carb": 3.5,
+   "fat": 10,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "lacticinios",
+   "allergens": [
+    "lact"
+   ]
+  },
+  {
+   "id": "queijo_flamengo_light",
+   "name": "Queijo flamengo light",
+   "kcal": 270,
+   "prot": 29,
+   "carb": 0.5,
+   "fat": 17,
+   "fiber": 0,
+   "unit_g": 15,
+   "unit_name": "fatia",
+   "group": "lacticinios",
+   "allergens": [
+    "lact"
+   ]
+  },
+  {
+   "id": "queijo_feta",
+   "name": "Queijo feta",
+   "kcal": 265,
+   "prot": 14,
+   "carb": 4,
+   "fat": 21,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "lacticinios",
+   "allergens": [
+    "lact"
+   ]
+  },
+  {
+   "id": "mozzarella_light",
+   "name": "Mozzarella light",
+   "kcal": 165,
+   "prot": 20,
+   "carb": 1.5,
+   "fat": 9,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "lacticinios",
+   "allergens": [
+    "lact"
+   ]
+  },
+  {
+   "id": "bebida_soja",
+   "name": "Bebida de soja sem açúcar",
+   "kcal": 36,
+   "prot": 3.3,
+   "carb": 0.8,
+   "fat": 2,
+   "fiber": 0.5,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "lacticinios",
+   "allergens": [
+    "soy"
+   ]
+  },
+  {
+   "id": "bebida_amendoa",
+   "name": "Bebida de amêndoa sem açúcar",
+   "kcal": 14,
+   "prot": 0.5,
+   "carb": 0.3,
+   "fat": 1.1,
+   "fiber": 0.2,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "lacticinios",
+   "allergens": [
+    "nuts"
+   ]
+  },
+  {
+   "id": "bebida_aveia",
+   "name": "Bebida de aveia",
+   "kcal": 46,
+   "prot": 1,
+   "carb": 7,
+   "fat": 1.5,
+   "fiber": 0.8,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "lacticinios",
+   "allergens": [
+    "glut"
+   ]
+  },
+  {
+   "id": "iogurte_soja",
+   "name": "Iogurte de soja natural",
+   "kcal": 50,
+   "prot": 4,
+   "carb": 2.3,
+   "fat": 2.3,
+   "fiber": 0.9,
+   "unit_g": 125,
+   "unit_name": "un",
+   "group": "lacticinios",
+   "allergens": [
+    "soy"
+   ]
+  },
+  {
+   "id": "aveia",
+   "name": "Flocos de aveia",
+   "kcal": 372,
+   "prot": 13.5,
+   "carb": 60,
+   "fat": 7,
+   "fiber": 10,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "hidratos",
+   "allergens": [
+    "glut"
+   ]
+  },
+  {
+   "id": "pao_mistura",
+   "name": "Pão de mistura",
+   "kcal": 255,
+   "prot": 8.5,
+   "carb": 50,
+   "fat": 1.5,
+   "fiber": 4,
+   "unit_g": 60,
+   "unit_name": "pão",
+   "group": "hidratos",
+   "allergens": [
+    "glut"
+   ]
+  },
+  {
+   "id": "pao_integral",
+   "name": "Pão de forma integral",
+   "kcal": 245,
+   "prot": 10,
+   "carb": 41,
+   "fat": 3.5,
+   "fiber": 7,
+   "unit_g": 35,
+   "unit_name": "fatia",
+   "group": "hidratos",
+   "allergens": [
+    "glut"
+   ]
+  },
+  {
+   "id": "pao_centeio",
+   "name": "Pão de centeio",
+   "kcal": 225,
+   "prot": 7,
+   "carb": 42,
+   "fat": 1.5,
+   "fiber": 7,
+   "unit_g": 40,
+   "unit_name": "fatia",
+   "group": "hidratos",
+   "allergens": [
+    "glut"
+   ]
+  },
+  {
+   "id": "pao_sem_gluten",
+   "name": "Pão sem glúten",
+   "kcal": 250,
+   "prot": 3,
+   "carb": 45,
+   "fat": 6,
+   "fiber": 5,
+   "unit_g": 35,
+   "unit_name": "fatia",
+   "group": "hidratos",
+   "allergens": []
+  },
+  {
+   "id": "tortilha_integral",
+   "name": "Tortilha de trigo integral",
+   "kcal": 300,
+   "prot": 9,
+   "carb": 48,
+   "fat": 7,
+   "fiber": 6,
+   "unit_g": 40,
+   "unit_name": "un",
+   "group": "hidratos",
+   "allergens": [
+    "glut"
+   ]
+  },
+  {
+   "id": "tortitas_arroz",
+   "name": "Bolachas de arroz tufado",
+   "kcal": 385,
+   "prot": 8,
+   "carb": 80,
+   "fat": 3,
+   "fiber": 3,
+   "unit_g": 8,
+   "unit_name": "un",
+   "group": "hidratos",
+   "allergens": []
+  },
+  {
+   "id": "arroz",
+   "name": "Arroz agulha (cru)",
+   "kcal": 356,
+   "prot": 7.2,
+   "carb": 78,
+   "fat": 0.6,
+   "fiber": 1.4,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "hidratos",
+   "allergens": []
+  },
+  {
+   "id": "arroz_integral",
+   "name": "Arroz integral (cru)",
+   "kcal": 350,
+   "prot": 7.5,
+   "carb": 73,
+   "fat": 2.5,
+   "fiber": 3.5,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "hidratos",
+   "allergens": []
+  },
+  {
+   "id": "massa",
+   "name": "Massa / esparguete (crua)",
+   "kcal": 355,
+   "prot": 12,
+   "carb": 72,
+   "fat": 1.5,
+   "fiber": 3,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "hidratos",
+   "allergens": [
+    "glut"
+   ]
+  },
+  {
+   "id": "massa_integral",
+   "name": "Massa integral (crua)",
+   "kcal": 345,
+   "prot": 13,
+   "carb": 64,
+   "fat": 2.5,
+   "fiber": 8,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "hidratos",
+   "allergens": [
+    "glut"
+   ]
+  },
+  {
+   "id": "cuscuz",
+   "name": "Cuscuz (cru)",
+   "kcal": 360,
+   "prot": 12.5,
+   "carb": 72,
+   "fat": 1.5,
+   "fiber": 5,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "hidratos",
+   "allergens": [
+    "glut"
+   ]
+  },
+  {
+   "id": "quinoa",
+   "name": "Quinoa (crua)",
+   "kcal": 368,
+   "prot": 14,
+   "carb": 64,
+   "fat": 6,
+   "fiber": 7,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "hidratos",
+   "allergens": []
+  },
+  {
+   "id": "batata",
+   "name": "Batata (crua)",
+   "kcal": 80,
+   "prot": 2,
+   "carb": 17,
+   "fat": 0.1,
+   "fiber": 1.6,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "hidratos",
+   "allergens": []
+  },
+  {
+   "id": "batata_doce",
+   "name": "Batata-doce (crua)",
+   "kcal": 86,
+   "prot": 1.6,
+   "carb": 20,
+   "fat": 0.1,
+   "fiber": 3,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "hidratos",
+   "allergens": []
+  },
+  {
+   "id": "grao_cozido",
+   "name": "Grão-de-bico cozido (escorrido)",
+   "kcal": 125,
+   "prot": 7.5,
+   "carb": 17,
+   "fat": 2,
+   "fiber": 5.5,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "leguminosas",
+   "allergens": []
+  },
+  {
+   "id": "feijao_encarnado_cozido",
+   "name": "Feijão encarnado cozido (escorrido)",
+   "kcal": 105,
+   "prot": 7.5,
+   "carb": 14,
+   "fat": 0.5,
+   "fiber": 6.5,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "leguminosas",
+   "allergens": []
+  },
+  {
+   "id": "feijao_frade_cozido",
+   "name": "Feijão-frade cozido (escorrido)",
+   "kcal": 110,
+   "prot": 7.5,
+   "carb": 17,
+   "fat": 0.5,
+   "fiber": 5,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "leguminosas",
+   "allergens": []
+  },
+  {
+   "id": "lentilhas_secas",
+   "name": "Lentilhas (secas)",
+   "kcal": 330,
+   "prot": 24,
+   "carb": 49,
+   "fat": 1.3,
+   "fiber": 11,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "leguminosas",
+   "allergens": []
+  },
+  {
+   "id": "ervilhas",
+   "name": "Ervilhas (congeladas)",
+   "kcal": 75,
+   "prot": 5.5,
+   "carb": 9,
+   "fat": 0.5,
+   "fiber": 5.5,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "leguminosas",
+   "allergens": []
+  },
+  {
+   "id": "humus",
+   "name": "Húmus",
+   "kcal": 240,
+   "prot": 7,
+   "carb": 13,
+   "fat": 17,
+   "fiber": 6,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "leguminosas",
+   "allergens": []
+  },
+  {
+   "id": "azeite",
+   "name": "Azeite virgem extra",
+   "kcal": 900,
+   "prot": 0,
+   "carb": 0,
+   "fat": 100,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "gordura",
+   "allergens": []
+  },
+  {
+   "id": "manteiga",
+   "name": "Manteiga",
+   "kcal": 740,
+   "prot": 0.6,
+   "carb": 0.6,
+   "fat": 82,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "gordura",
+   "allergens": [
+    "lact"
+   ]
+  },
+  {
+   "id": "manteiga_amendoim",
+   "name": "Manteiga de amendoim 100%",
+   "kcal": 600,
+   "prot": 25,
+   "carb": 14,
+   "fat": 49,
+   "fiber": 7,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "gordura",
+   "allergens": [
+    "nuts"
+   ]
+  },
+  {
+   "id": "amendoas",
+   "name": "Amêndoas",
+   "kcal": 610,
+   "prot": 21,
+   "carb": 7,
+   "fat": 53,
+   "fiber": 12,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "gordura",
+   "allergens": [
+    "nuts"
+   ]
+  },
+  {
+   "id": "nozes",
+   "name": "Nozes",
+   "kcal": 690,
+   "prot": 15,
+   "carb": 4,
+   "fat": 66,
+   "fiber": 6,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "gordura",
+   "allergens": [
+    "nuts"
+   ]
+  },
+  {
+   "id": "abacate",
+   "name": "Abacate (polpa)",
+   "kcal": 160,
+   "prot": 2,
+   "carb": 2,
+   "fat": 15,
+   "fiber": 6.7,
+   "unit_g": 150,
+   "unit_name": "un",
+   "group": "gordura",
+   "allergens": []
+  },
+  {
+   "id": "sementes_chia",
+   "name": "Sementes de chia",
+   "kcal": 490,
+   "prot": 17,
+   "carb": 8,
+   "fat": 31,
+   "fiber": 34,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "gordura",
+   "allergens": []
+  },
+  {
+   "id": "azeitonas",
+   "name": "Azeitonas",
+   "kcal": 145,
+   "prot": 1,
+   "carb": 1,
+   "fat": 15,
+   "fiber": 3,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "gordura",
+   "allergens": []
+  },
+  {
+   "id": "leite_coco_light",
+   "name": "Leite de coco light",
+   "kcal": 75,
+   "prot": 0.7,
+   "carb": 2.5,
+   "fat": 7,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "gordura",
+   "allergens": []
+  },
+  {
+   "id": "banana",
+   "name": "Banana",
+   "kcal": 95,
+   "prot": 1.2,
+   "carb": 21,
+   "fat": 0.3,
+   "fiber": 2,
+   "unit_g": 120,
+   "unit_name": "un",
+   "group": "fruta",
+   "allergens": []
+  },
+  {
+   "id": "maca",
+   "name": "Maçã",
+   "kcal": 55,
+   "prot": 0.3,
+   "carb": 12,
+   "fat": 0.3,
+   "fiber": 2,
+   "unit_g": 150,
+   "unit_name": "un",
+   "group": "fruta",
+   "allergens": []
+  },
+  {
+   "id": "pera",
+   "name": "Pera",
+   "kcal": 50,
+   "prot": 0.4,
+   "carb": 11,
+   "fat": 0.3,
+   "fiber": 2.5,
+   "unit_g": 150,
+   "unit_name": "un",
+   "group": "fruta",
+   "allergens": []
+  },
+  {
+   "id": "laranja",
+   "name": "Laranja",
+   "kcal": 45,
+   "prot": 0.9,
+   "carb": 9,
+   "fat": 0.2,
+   "fiber": 2,
+   "unit_g": 150,
+   "unit_name": "un",
+   "group": "fruta",
+   "allergens": []
+  },
+  {
+   "id": "kiwi",
+   "name": "Kiwi",
+   "kcal": 55,
+   "prot": 1,
+   "carb": 10,
+   "fat": 0.5,
+   "fiber": 2.5,
+   "unit_g": 75,
+   "unit_name": "un",
+   "group": "fruta",
+   "allergens": []
+  },
+  {
+   "id": "morangos",
+   "name": "Morangos",
+   "kcal": 35,
+   "prot": 0.7,
+   "carb": 6,
+   "fat": 0.4,
+   "fiber": 2,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "fruta",
+   "allergens": []
+  },
+  {
+   "id": "mirtilos",
+   "name": "Mirtilos",
+   "kcal": 57,
+   "prot": 0.7,
+   "carb": 12,
+   "fat": 0.3,
+   "fiber": 2.4,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "fruta",
+   "allergens": []
+  },
+  {
+   "id": "frutos_vermelhos",
+   "name": "Frutos vermelhos (congelados)",
+   "kcal": 45,
+   "prot": 1,
+   "carb": 8,
+   "fat": 0.3,
+   "fiber": 4,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "fruta",
+   "allergens": []
+  },
+  {
+   "id": "ananas",
+   "name": "Ananás",
+   "kcal": 50,
+   "prot": 0.5,
+   "carb": 11,
+   "fat": 0.1,
+   "fiber": 1.2,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "fruta",
+   "allergens": []
+  },
+  {
+   "id": "manga",
+   "name": "Manga",
+   "kcal": 60,
+   "prot": 0.8,
+   "carb": 13,
+   "fat": 0.4,
+   "fiber": 1.6,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "fruta",
+   "allergens": []
+  },
+  {
+   "id": "sumo_limao",
+   "name": "Sumo de limão",
+   "kcal": 25,
+   "prot": 0.4,
+   "carb": 7,
+   "fat": 0.1,
+   "fiber": 0.3,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "fruta",
+   "allergens": []
+  },
+  {
+   "id": "brocolos",
+   "name": "Brócolos",
+   "kcal": 35,
+   "prot": 3,
+   "carb": 4,
+   "fat": 0.4,
+   "fiber": 2.8,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "espinafres",
+   "name": "Espinafres",
+   "kcal": 23,
+   "prot": 2.9,
+   "carb": 1.5,
+   "fat": 0.4,
+   "fiber": 2.2,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "cenoura",
+   "name": "Cenoura",
+   "kcal": 35,
+   "prot": 0.8,
+   "carb": 7,
+   "fat": 0.2,
+   "fiber": 2.8,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "tomate",
+   "name": "Tomate",
+   "kcal": 20,
+   "prot": 0.9,
+   "carb": 3.5,
+   "fat": 0.2,
+   "fiber": 1.2,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "tomate_pelado",
+   "name": "Tomate pelado (lata)",
+   "kcal": 22,
+   "prot": 1,
+   "carb": 4,
+   "fat": 0.2,
+   "fiber": 1,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "cebola",
+   "name": "Cebola",
+   "kcal": 35,
+   "prot": 1.1,
+   "carb": 7,
+   "fat": 0.1,
+   "fiber": 1.7,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "alho",
+   "name": "Alho",
+   "kcal": 120,
+   "prot": 6,
+   "carb": 24,
+   "fat": 0.5,
+   "fiber": 2,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "alface",
+   "name": "Alface / mistura de salada",
+   "kcal": 15,
+   "prot": 1.3,
+   "carb": 1.5,
+   "fat": 0.2,
+   "fiber": 1.4,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "pepino",
+   "name": "Pepino",
+   "kcal": 13,
+   "prot": 0.6,
+   "carb": 2,
+   "fat": 0.1,
+   "fiber": 0.6,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "pimento",
+   "name": "Pimento",
+   "kcal": 25,
+   "prot": 0.9,
+   "carb": 4.5,
+   "fat": 0.3,
+   "fiber": 1.8,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "courgette",
+   "name": "Courgette",
+   "kcal": 17,
+   "prot": 1.2,
+   "carb": 2.2,
+   "fat": 0.3,
+   "fiber": 1.1,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "cogumelos",
+   "name": "Cogumelos",
+   "kcal": 25,
+   "prot": 3,
+   "carb": 0.5,
+   "fat": 0.3,
+   "fiber": 1.5,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "couve",
+   "name": "Couve (portuguesa/lombarda)",
+   "kcal": 30,
+   "prot": 2.5,
+   "carb": 3.5,
+   "fat": 0.4,
+   "fiber": 3,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "feijao_verde",
+   "name": "Feijão-verde",
+   "kcal": 30,
+   "prot": 1.8,
+   "carb": 4.5,
+   "fat": 0.2,
+   "fiber": 3,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "abobora",
+   "name": "Abóbora",
+   "kcal": 30,
+   "prot": 1,
+   "carb": 6,
+   "fat": 0.1,
+   "fiber": 1.5,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "alho_frances",
+   "name": "Alho-francês",
+   "kcal": 30,
+   "prot": 1.5,
+   "carb": 5,
+   "fat": 0.3,
+   "fiber": 1.8,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "legumes",
+   "allergens": []
+  },
+  {
+   "id": "mel",
+   "name": "Mel",
+   "kcal": 320,
+   "prot": 0.3,
+   "carb": 80,
+   "fat": 0,
+   "fiber": 0,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "outros",
+   "allergens": []
+  },
+  {
+   "id": "canela",
+   "name": "Canela em pó",
+   "kcal": 250,
+   "prot": 4,
+   "carb": 27,
+   "fat": 1.2,
+   "fiber": 53,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "outros",
+   "allergens": []
+  },
+  {
+   "id": "cacau_po",
+   "name": "Cacau em pó magro sem açúcar",
+   "kcal": 360,
+   "prot": 22,
+   "carb": 13,
+   "fat": 11,
+   "fiber": 33,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "outros",
+   "allergens": []
+  },
+  {
+   "id": "chocolate_negro",
+   "name": "Chocolate negro 70%",
+   "kcal": 580,
+   "prot": 8,
+   "carb": 33,
+   "fat": 42,
+   "fiber": 11,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "outros",
+   "allergens": []
+  },
+  {
+   "id": "molho_soja",
+   "name": "Molho de soja",
+   "kcal": 55,
+   "prot": 8,
+   "carb": 5,
+   "fat": 0.1,
+   "fiber": 0.8,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "outros",
+   "allergens": [
+    "soy",
+    "glut"
+   ]
+  },
+  {
+   "id": "doce_fruta",
+   "name": "Doce de fruta sem açúcar adicionado",
+   "kcal": 140,
+   "prot": 0.5,
+   "carb": 34,
+   "fat": 0.2,
+   "fiber": 1.5,
+   "unit_g": null,
+   "unit_name": null,
+   "group": "outros",
+   "allergens": []
+  }
+ ],
+ "recipes": [
+  {
+   "id": "r_papas_aveia",
+   "cat": "pa",
+   "name": "Papas de aveia com banana e canela",
+   "time_min": 10,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "aveia",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "leite_meio_gordo",
+     "g": 250,
+     "display": "250 ml"
+    },
+    {
+     "food": "banana",
+     "g": 120,
+     "display": "1 un (120 g)"
+    },
+    {
+     "food": "canela",
+     "g": 2,
+     "display": "q.b."
+    }
+   ],
+   "steps": [
+    "Num tacho, junta a aveia e o leite.",
+    "Leva a lume médio e mexe 4–5 minutos até engrossar.",
+    "Esmaga metade da banana e envolve nas papas.",
+    "Serve com a restante banana às rodelas e polvilha com canela."
+   ],
+   "tips": "Faz na véspera e aquece no micro-ondas com um pouco de leite.",
+   "kcal": 422,
+   "prot": 17,
+   "carb": 68,
+   "fat": 8,
+   "fiber": 8,
+   "allergens": [
+    "lact",
+    "glut"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "aveia",
+    "fruta",
+    "laticinios"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1702648982253-8b851013e81f?auto=format&fit=crop&w=800&q=80",
+    "author": "Victoria V",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/a-bowl-of-oatmeal-with-fruit-and-nuts-RF4uFHkCQ0s"
+   }
+  },
+  {
+   "id": "r_papas_aveia_vegan",
+   "cat": "pa",
+   "name": "Papas de aveia com bebida de soja e frutos vermelhos",
+   "time_min": 10,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "aveia",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "bebida_soja",
+     "g": 250,
+     "display": "250 ml"
+    },
+    {
+     "food": "frutos_vermelhos",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "sementes_chia",
+     "g": 10,
+     "display": "1 c. sopa (10 g)"
+    }
+   ],
+   "steps": [
+    "Coze a aveia na bebida de soja, em lume médio, mexendo 4–5 minutos.",
+    "Junta as sementes de chia e deixa repousar 2 minutos.",
+    "Aquece os frutos vermelhos 1 minuto no micro-ondas.",
+    "Serve as papas com os frutos por cima."
+   ],
+   "tips": "Escolhe bebida de soja enriquecida em cálcio.",
+   "kcal": 370,
+   "prot": 18,
+   "carb": 41,
+   "fat": 12,
+   "fiber": 14,
+   "allergens": [
+    "glut",
+    "soy"
+   ],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "aveia",
+    "fruta"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1497888329096-51c27beff665?auto=format&fit=crop&w=800&q=80",
+    "author": "Brooke Lark",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/two-bowls-of-oatmeal-with-fruits-W9OKrxBqiZA"
+   }
+  },
+  {
+   "id": "r_aveia_vespera",
+   "cat": "pa",
+   "name": "Aveia de véspera com iogurte e maçã",
+   "time_min": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "aveia",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "iogurte_natural",
+     "g": 125,
+     "display": "1 un (125 g)"
+    },
+    {
+     "food": "leite_meio_gordo",
+     "g": 100,
+     "display": "100 ml"
+    },
+    {
+     "food": "maca",
+     "g": 150,
+     "display": "1 un (150 g)"
+    },
+    {
+     "food": "nozes",
+     "g": 10,
+     "display": "2 nozes (10 g)"
+    },
+    {
+     "food": "canela",
+     "g": 1,
+     "display": "q.b."
+    }
+   ],
+   "steps": [
+    "Num frasco, mistura a aveia, o iogurte e o leite.",
+    "Rala metade da maçã para dentro e junta canela.",
+    "Fecha e guarda no frigorífico durante a noite.",
+    "De manhã, junta a restante maçã aos cubos e as nozes partidas."
+   ],
+   "tips": "Dura até 2 dias no frigorífico: prepara dois frascos de uma vez.",
+   "kcal": 432,
+   "prot": 16,
+   "carb": 54,
+   "fat": 15,
+   "fiber": 8,
+   "allergens": [
+    "lact",
+    "glut",
+    "nuts"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "aveia",
+    "fruta",
+    "laticinios"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1638777742192-3cccddaea89f?auto=format&fit=crop&w=800&q=80",
+    "author": "Cosmin Ursea",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/a-person-holding-a-jar-of-food-with-a-wooden-spoon-in-it-UdRSs4L5atQ"
+   }
+  },
+  {
+   "id": "r_tosta_ovos_mexidos",
+   "cat": "pa",
+   "name": "Pão de mistura com ovos mexidos e tomate",
+   "time_min": 10,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "pao_mistura",
+     "g": 60,
+     "display": "1 pão (60 g)"
+    },
+    {
+     "food": "ovo",
+     "g": 110,
+     "display": "2 un (110 g)"
+    },
+    {
+     "food": "azeite",
+     "g": 3,
+     "display": "1 fio (3 g)"
+    },
+    {
+     "food": "tomate",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "laranja",
+     "g": 150,
+     "display": "1 un (150 g)"
+    }
+   ],
+   "steps": [
+    "Bate os ovos com uma pitada de sal e pimenta.",
+    "Aquece uma frigideira antiaderente com o azeite em lume brando.",
+    "Junta os ovos e mexe devagar até ficarem cremosos.",
+    "Torra o pão, serve com os ovos e o tomate às rodelas.",
+    "Come a laranja como sobremesa."
+   ],
+   "tips": "Lume brando dá ovos cremosos sem precisar de natas ou manteiga.",
+   "kcal": 423,
+   "prot": 21,
+   "carb": 47,
+   "fat": 16,
+   "fiber": 6,
+   "allergens": [
+    "glut",
+    "egg"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "ovos",
+    "pao",
+    "fruta"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1687630433865-f86f07be989a?auto=format&fit=crop&w=800&q=80",
+    "author": "Imad 786",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/a-bowl-of-scrambled-eggs-next-to-a-slice-of-bread-qla1_604R4c"
+   }
+  },
+  {
+   "id": "r_tosta_abacate_ovo",
+   "cat": "pa",
+   "name": "Tosta de abacate com ovo escalfado",
+   "time_min": 12,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "pao_integral",
+     "g": 70,
+     "display": "2 fatias (70 g)"
+    },
+    {
+     "food": "abacate",
+     "g": 60,
+     "display": "½ abacate pequeno (60 g)"
+    },
+    {
+     "food": "ovo",
+     "g": 55,
+     "display": "1 un (55 g)"
+    },
+    {
+     "food": "tomate",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "sumo_limao",
+     "g": 5,
+     "display": "1 c. chá"
+    }
+   ],
+   "steps": [
+    "Torra as fatias de pão.",
+    "Esmaga o abacate com o sumo de limão, sal e pimenta.",
+    "Escalfa o ovo 3 minutos em água a ferver com um fio de vinagre.",
+    "Barra o pão com o abacate, junta o tomate e põe o ovo por cima."
+   ],
+   "kcal": 358,
+   "prot": 16,
+   "carb": 32,
+   "fat": 17,
+   "fiber": 10,
+   "allergens": [
+    "glut",
+    "egg"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "ovos",
+    "pao"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/4062617/pexels-photo-4062617.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Vincent Rivaud",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/4062617/"
+   }
+  },
+  {
+   "id": "r_tosta_mista_leve",
+   "cat": "pa",
+   "name": "Tosta mista leve com kiwi",
+   "time_min": 8,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "pao_integral",
+     "g": 70,
+     "display": "2 fatias (70 g)"
+    },
+    {
+     "food": "fiambre_peru",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "queijo_flamengo_light",
+     "g": 30,
+     "display": "2 fatias (30 g)"
+    },
+    {
+     "food": "kiwi",
+     "g": 75,
+     "display": "1 un (75 g)"
+    }
+   ],
+   "steps": [
+    "Monta o pão com o fiambre de peru e o queijo.",
+    "Leva à tostadeira ou a uma frigideira antiaderente 2–3 minutos de cada lado.",
+    "Serve com o kiwi descascado."
+   ],
+   "tips": "Pede fiambre com mais de 90% de carne e pouco sal.",
+   "kcal": 336,
+   "prot": 24,
+   "carb": 37,
+   "fat": 9,
+   "fiber": 7,
+   "allergens": [
+    "lact",
+    "glut"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "pao",
+    "carne",
+    "laticinios",
+    "fruta"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/15110224/pexels-photo-15110224.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "MikeGz",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/15110224/"
+   }
+  },
+  {
+   "id": "r_iogurte_granola",
+   "cat": "pa",
+   "name": "Iogurte grego com morangos, aveia e nozes",
+   "time_min": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "iogurte_grego_magro",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "morangos",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "aveia",
+     "g": 30,
+     "display": "30 g"
+    },
+    {
+     "food": "nozes",
+     "g": 10,
+     "display": "2 nozes (10 g)"
+    },
+    {
+     "food": "mel",
+     "g": 10,
+     "display": "1 c. chá (10 g)"
+    }
+   ],
+   "steps": [
+    "Torra a aveia numa frigideira seca 2–3 minutos, até cheirar a tostado.",
+    "Põe o iogurte numa taça.",
+    "Junta os morangos às metades, a aveia e as nozes partidas.",
+    "Termina com um fio de mel."
+   ],
+   "tips": "A aveia torrada faz de granola sem açúcar adicionado.",
+   "kcal": 338,
+   "prot": 21,
+   "carb": 38,
+   "fat": 9,
+   "fiber": 6,
+   "allergens": [
+    "lact",
+    "glut",
+    "nuts"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "laticinios",
+    "fruta",
+    "aveia"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/566564/pexels-photo-566564.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Foodie Factor",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/566564/"
+   }
+  },
+  {
+   "id": "r_panquecas_aveia",
+   "cat": "pa",
+   "name": "Panquecas de aveia e banana",
+   "time_min": 15,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "aveia",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "ovo",
+     "g": 55,
+     "display": "1 un (55 g)"
+    },
+    {
+     "food": "clara_ovo",
+     "g": 66,
+     "display": "2 claras (66 g)"
+    },
+    {
+     "food": "banana",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "mirtilos",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "azeite",
+     "g": 2,
+     "display": "q.b. para untar"
+    }
+   ],
+   "steps": [
+    "Tritura a aveia, o ovo, as claras e a banana até ficar uma massa lisa.",
+    "Unta levemente uma frigideira antiaderente e aquece em lume médio.",
+    "Deita colheradas de massa e coze 1–2 minutos de cada lado.",
+    "Serve com os mirtilos por cima."
+   ],
+   "tips": "Sem leite nem farinha de trigo: só aveia, ovo e banana.",
+   "kcal": 402,
+   "prot": 21,
+   "carb": 52,
+   "fat": 11,
+   "fiber": 7,
+   "allergens": [
+    "glut",
+    "egg"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "aveia",
+    "ovos",
+    "fruta"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=800&q=80",
+    "author": "nikldn",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/baked-pancake-with-blueberry-and-slice-of-banan-qp7WA8AV2x0"
+   }
+  },
+  {
+   "id": "r_omelete_claras_espinafres",
+   "cat": "pa",
+   "name": "Omelete de claras e espinafres com pão de centeio",
+   "time_min": 10,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "clara_ovo",
+     "g": 132,
+     "display": "4 claras (132 g)"
+    },
+    {
+     "food": "ovo",
+     "g": 55,
+     "display": "1 un (55 g)"
+    },
+    {
+     "food": "espinafres",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "queijo_fresco_magro",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "pao_centeio",
+     "g": 40,
+     "display": "1 fatia (40 g)"
+    },
+    {
+     "food": "azeite",
+     "g": 3,
+     "display": "1 fio (3 g)"
+    },
+    {
+     "food": "laranja",
+     "g": 150,
+     "display": "1 un (150 g)"
+    }
+   ],
+   "steps": [
+    "Salteia os espinafres 1 minuto com o azeite.",
+    "Bate as claras com o ovo, tempera e deita sobre os espinafres.",
+    "Quando estiver quase firme, junta o queijo fresco esfarelado e dobra ao meio.",
+    "Serve com o pão e a laranja."
+   ],
+   "kcal": 377,
+   "prot": 31,
+   "carb": 34,
+   "fat": 12,
+   "fiber": 7,
+   "allergens": [
+    "lact",
+    "glut",
+    "egg"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "ovos",
+    "legumes",
+    "pao"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/25748211/pexels-photo-25748211.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Helin Gezer",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/25748211/"
+   }
+  },
+  {
+   "id": "r_batido_banana_aveia",
+   "cat": "pa",
+   "name": "Batido de banana, aveia e manteiga de amendoim",
+   "time_min": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "leite_magro",
+     "g": 250,
+     "display": "250 ml"
+    },
+    {
+     "food": "banana",
+     "g": 120,
+     "display": "1 un (120 g)"
+    },
+    {
+     "food": "aveia",
+     "g": 30,
+     "display": "30 g"
+    },
+    {
+     "food": "manteiga_amendoim",
+     "g": 15,
+     "display": "1 c. sopa (15 g)"
+    }
+   ],
+   "steps": [
+    "Põe tudo no copo da varinha ou liquidificadora.",
+    "Tritura até ficar homogéneo.",
+    "Bebe logo, ou leva num termo."
+   ],
+   "tips": "Bom para quem treina de manhã e tem pouco tempo.",
+   "kcal": 403,
+   "prot": 18,
+   "carb": 58,
+   "fat": 10,
+   "fiber": 6,
+   "allergens": [
+    "lact",
+    "glut",
+    "nuts"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "aveia",
+    "fruta",
+    "laticinios"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/4051777/pexels-photo-4051777.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Alleksana",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/4051777/"
+   }
+  },
+  {
+   "id": "r_pao_requeijao",
+   "cat": "pa",
+   "name": "Pão de centeio com requeijão, tomate e oregãos",
+   "time_min": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "pao_centeio",
+     "g": 80,
+     "display": "2 fatias (80 g)"
+    },
+    {
+     "food": "requeijao",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "tomate",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "kiwi",
+     "g": 75,
+     "display": "1 un (75 g)"
+    }
+   ],
+   "steps": [
+    "Torra ligeiramente as fatias de pão.",
+    "Barra com o requeijão.",
+    "Põe o tomate às rodelas, oregãos e pimenta.",
+    "Acompanha com o kiwi."
+   ],
+   "kcal": 349,
+   "prot": 15,
+   "carb": 47,
+   "fat": 10,
+   "fiber": 8,
+   "allergens": [
+    "lact",
+    "glut"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "pao",
+    "laticinios",
+    "fruta"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_tofu_mexido",
+   "cat": "pa",
+   "name": "Tofu mexido com espinafres e pão de mistura",
+   "time_min": 12,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "tofu",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "cebola",
+     "g": 30,
+     "display": "30 g"
+    },
+    {
+     "food": "espinafres",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "azeite",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    },
+    {
+     "food": "pao_mistura",
+     "g": 60,
+     "display": "1 pão (60 g)"
+    }
+   ],
+   "steps": [
+    "Pica a cebola e aloura no azeite.",
+    "Esfarela o tofu com um garfo e junta à frigideira com açafrão-da-índia, sal e pimenta.",
+    "Salteia 4 minutos e junta os espinafres até murcharem.",
+    "Serve com o pão torrado."
+   ],
+   "tips": "O açafrão-da-índia dá cor; uma pitada de sal negro (kala namak) dá sabor a ovo.",
+   "kcal": 398,
+   "prot": 25,
+   "carb": 35,
+   "fat": 17,
+   "fiber": 5,
+   "allergens": [
+    "glut",
+    "soy"
+   ],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "tofu",
+    "pao",
+    "legumes"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_pao_manteiga_amendoim",
+   "cat": "pa",
+   "name": "Pão integral com manteiga de amendoim e banana",
+   "time_min": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "pao_integral",
+     "g": 70,
+     "display": "2 fatias (70 g)"
+    },
+    {
+     "food": "manteiga_amendoim",
+     "g": 15,
+     "display": "1 c. sopa (15 g)"
+    },
+    {
+     "food": "banana",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "bebida_soja",
+     "g": 200,
+     "display": "200 ml"
+    }
+   ],
+   "steps": [
+    "Torra o pão.",
+    "Barra com a manteiga de amendoim.",
+    "Cobre com rodelas de banana e uma pitada de canela.",
+    "Acompanha com um copo de bebida de soja."
+   ],
+   "tips": "Escolhe manteiga de amendoim 100% amendoim, sem açúcar nem óleo de palma.",
+   "kcal": 428,
+   "prot": 19,
+   "carb": 53,
+   "fat": 14,
+   "fiber": 9,
+   "allergens": [
+    "glut",
+    "nuts",
+    "soy"
+   ],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "pao",
+    "fruta"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_taca_iogurte_soja",
+   "cat": "pa",
+   "name": "Taça de iogurte de soja com kiwi, chia e amêndoas",
+   "time_min": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "iogurte_soja",
+     "g": 250,
+     "display": "2 un (250 g)"
+    },
+    {
+     "food": "kiwi",
+     "g": 150,
+     "display": "2 un (150 g)"
+    },
+    {
+     "food": "sementes_chia",
+     "g": 10,
+     "display": "1 c. sopa (10 g)"
+    },
+    {
+     "food": "amendoas",
+     "g": 15,
+     "display": "≈12 amêndoas (15 g)"
+    }
+   ],
+   "steps": [
+    "Deita os iogurtes numa taça.",
+    "Junta o kiwi aos cubos.",
+    "Polvilha com chia e amêndoas laminadas."
+   ],
+   "kcal": 348,
+   "prot": 16,
+   "carb": 23,
+   "fat": 18,
+   "fiber": 11,
+   "allergens": [
+    "nuts",
+    "soy"
+   ],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "fruta"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/6823328/pexels-photo-6823328.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Antoni Shkraba",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/6823328/"
+   }
+  },
+  {
+   "id": "r_ovos_batata_doce",
+   "cat": "pa",
+   "name": "Ovos mexidos com batata-doce e espinafres",
+   "time_min": 15,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "ovo",
+     "g": 110,
+     "display": "2 un (110 g)"
+    },
+    {
+     "food": "batata_doce",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "espinafres",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "azeite",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    }
+   ],
+   "steps": [
+    "Corta a batata-doce em cubos pequenos e coze 6 minutos no micro-ondas tapada (ou 10 minutos em água).",
+    "Aloura-a na frigideira com o azeite.",
+    "Junta os espinafres e, quando murcharem, os ovos batidos.",
+    "Mexe em lume brando até os ovos ficarem cremosos."
+   ],
+   "tips": "Coze batata-doce para a semana e o pequeno-almoço fica pronto em 5 minutos.",
+   "kcal": 345,
+   "prot": 18,
+   "carb": 31,
+   "fat": 17,
+   "fiber": 6,
+   "allergens": [
+    "egg"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "ovos",
+    "batata",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1787761460248-672823a370dc?auto=format&fit=crop&w=800&q=80",
+    "author": "David Marquez",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/breakfast-scrambled-eggs-with-potatoes-vAnifeu2vW4"
+   }
+  },
+  {
+   "id": "r_queijo_fresco_tostas",
+   "cat": "pa",
+   "name": "Tostas integrais com queijo fresco, tomate e pera",
+   "time_min": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "pao_integral",
+     "g": 70,
+     "display": "2 fatias (70 g)"
+    },
+    {
+     "food": "queijo_fresco_magro",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "tomate",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "pera",
+     "g": 150,
+     "display": "1 un (150 g)"
+    }
+   ],
+   "steps": [
+    "Torra o pão.",
+    "Cobre com fatias de queijo fresco e tomate.",
+    "Tempera com oregãos e pimenta.",
+    "Come a pera no fim."
+   ],
+   "kcal": 352,
+   "prot": 19,
+   "carb": 52,
+   "fat": 7,
+   "fiber": 10,
+   "allergens": [
+    "lact",
+    "glut"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "pao",
+    "laticinios",
+    "fruta"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_l_iogurte_morangos",
+   "cat": "lanche",
+   "name": "Iogurte natural com morangos e chia",
+   "time_min": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "iogurte_natural",
+     "g": 125,
+     "display": "1 un (125 g)"
+    },
+    {
+     "food": "morangos",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "sementes_chia",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    }
+   ],
+   "steps": [
+    "Corta os morangos.",
+    "Junta-os ao iogurte.",
+    "Polvilha com as sementes de chia."
+   ],
+   "kcal": 160,
+   "prot": 7,
+   "carb": 16,
+   "fat": 6,
+   "fiber": 5,
+   "allergens": [
+    "lact"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "laticinios",
+    "fruta"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/8257438/pexels-photo-8257438.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Valeriya Kobzar",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/8257438/"
+   }
+  },
+  {
+   "id": "r_l_maca_manteiga_amendoim",
+   "cat": "lanche",
+   "name": "Maçã com manteiga de amendoim",
+   "time_min": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "maca",
+     "g": 150,
+     "display": "1 un (150 g)"
+    },
+    {
+     "food": "manteiga_amendoim",
+     "g": 15,
+     "display": "1 c. sopa (15 g)"
+    }
+   ],
+   "steps": [
+    "Corta a maçã em gomos.",
+    "Serve com a manteiga de amendoim para molhar."
+   ],
+   "tips": "Polvilha canela para mais sabor sem açúcar.",
+   "kcal": 172,
+   "prot": 4,
+   "carb": 20,
+   "fat": 8,
+   "fiber": 4,
+   "allergens": [
+    "nuts"
+   ],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "fruta"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1642339800118-eb551cfa1434?auto=format&fit=crop&w=800&q=80",
+    "author": "Aasiya Khan",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/a-white-plate-topped-with-sliced-apples-and-a-bowl-of-peanut-butter-F-ReDCrjQbo"
+   }
+  },
+  {
+   "id": "r_l_queijo_fresco_tomate",
+   "cat": "lanche",
+   "name": "Queijo fresco com tomate e oregãos",
+   "time_min": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "queijo_fresco_magro",
+     "g": 125,
+     "display": "125 g"
+    },
+    {
+     "food": "tomate",
+     "g": 120,
+     "display": "120 g"
+    },
+    {
+     "food": "azeite",
+     "g": 3,
+     "display": "1 fio (3 g)"
+    }
+   ],
+   "steps": [
+    "Corta o queijo e o tomate em fatias.",
+    "Tempera com oregãos, pimenta e um fio de azeite."
+   ],
+   "kcal": 164,
+   "prot": 15,
+   "carb": 9,
+   "fat": 8,
+   "fiber": 1,
+   "allergens": [
+    "lact"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "laticinios",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/4198142/pexels-photo-4198142.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Karolina Grabowska (Kaboompics)",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/4198142/"
+   }
+  },
+  {
+   "id": "r_l_humus_cenoura",
+   "cat": "lanche",
+   "name": "Húmus com palitos de cenoura e pepino",
+   "time_min": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "humus",
+     "g": 60,
+     "display": "3 c. sopa (60 g)"
+    },
+    {
+     "food": "cenoura",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "pepino",
+     "g": 100,
+     "display": "100 g"
+    }
+   ],
+   "steps": [
+    "Descasca e corta a cenoura e o pepino em palitos.",
+    "Serve com o húmus para molhar."
+   ],
+   "tips": "Leva para o trabalho numa caixa com o húmus no fundo.",
+   "kcal": 192,
+   "prot": 6,
+   "carb": 17,
+   "fat": 10,
+   "fiber": 7,
+   "allergens": [],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "leguminosas",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1637949907734-d5583aa35b41?auto=format&fit=crop&w=800&q=80",
+    "author": "Ludovic Avice",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/a-bowl-of-hummus-with-chickpeas-on-the-side-rvhyL02EAWo"
+   }
+  },
+  {
+   "id": "r_l_tosta_atum",
+   "cat": "lanche",
+   "name": "Tosta integral com atum e tomate",
+   "time_min": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "pao_integral",
+     "g": 70,
+     "display": "2 fatias (70 g)"
+    },
+    {
+     "food": "atum_lata",
+     "g": 56,
+     "display": "1 lata (56 g)"
+    },
+    {
+     "food": "tomate",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "alface",
+     "g": 20,
+     "display": "20 g"
+    }
+   ],
+   "steps": [
+    "Escorre bem o atum e esmaga-o com pimenta e sumo de limão.",
+    "Torra o pão.",
+    "Monta com alface, tomate e o atum."
+   ],
+   "kcal": 246,
+   "prot": 22,
+   "carb": 31,
+   "fat": 3,
+   "fiber": 6,
+   "allergens": [
+    "glut",
+    "fish"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "peixe",
+    "pao"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1779914942318-494c24cd8530?auto=format&fit=crop&w=800&q=80",
+    "author": "Csaba Lévai",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/tuna-salad-on-toast-with-sliced-radishes-Sjvt8ubS6JY"
+   }
+  },
+  {
+   "id": "r_l_batido_morango",
+   "cat": "lanche",
+   "name": "Batido de morango e iogurte",
+   "time_min": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "leite_magro",
+     "g": 150,
+     "display": "150 ml"
+    },
+    {
+     "food": "iogurte_natural",
+     "g": 125,
+     "display": "1 un (125 g)"
+    },
+    {
+     "food": "morangos",
+     "g": 120,
+     "display": "120 g"
+    }
+   ],
+   "steps": [
+    "Põe tudo no copo da varinha.",
+    "Tritura até ficar cremoso.",
+    "Serve fresco (podes usar morangos congelados)."
+   ],
+   "kcal": 177,
+   "prot": 11,
+   "carb": 21,
+   "fat": 5,
+   "fiber": 2,
+   "allergens": [
+    "lact"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "laticinios",
+    "fruta"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_l_requeijao_morangos",
+   "cat": "lanche",
+   "name": "Requeijão com morangos e aveia",
+   "time_min": 4,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "requeijao",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "morangos",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "aveia",
+     "g": 15,
+     "display": "15 g"
+    },
+    {
+     "food": "mel",
+     "g": 5,
+     "display": "1 c. chá rasa (5 g)"
+    }
+   ],
+   "steps": [
+    "Põe o requeijão numa taça.",
+    "Junta os morangos e a aveia.",
+    "Termina com o mel."
+   ],
+   "kcal": 247,
+   "prot": 12,
+   "carb": 22,
+   "fat": 11,
+   "fiber": 4,
+   "allergens": [
+    "lact",
+    "glut"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "laticinios",
+    "fruta",
+    "aveia"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/4397312/pexels-photo-4397312.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Antoni Shkraba",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/4397312/"
+   }
+  },
+  {
+   "id": "r_l_bolachas_arroz_amendoim",
+   "cat": "lanche",
+   "name": "Bolachas de arroz com manteiga de amendoim e banana",
+   "time_min": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "tortitas_arroz",
+     "g": 16,
+     "display": "2 un (16 g)"
+    },
+    {
+     "food": "manteiga_amendoim",
+     "g": 15,
+     "display": "1 c. sopa (15 g)"
+    },
+    {
+     "food": "banana",
+     "g": 60,
+     "display": "½ un (60 g)"
+    }
+   ],
+   "steps": [
+    "Barra as bolachas com a manteiga de amendoim.",
+    "Cobre com rodelas de banana."
+   ],
+   "kcal": 209,
+   "prot": 6,
+   "carb": 28,
+   "fat": 8,
+   "fiber": 3,
+   "allergens": [
+    "nuts"
+   ],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "fruta",
+    "arroz"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/13392726/pexels-photo-13392726.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Mabel Amber",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/13392726/"
+   }
+  },
+  {
+   "id": "r_l_ovos_cozidos",
+   "cat": "lanche",
+   "name": "Ovos cozidos com tomate cherry",
+   "time_min": 12,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "ovo",
+     "g": 110,
+     "display": "2 un (110 g)"
+    },
+    {
+     "food": "tomate",
+     "g": 120,
+     "display": "120 g"
+    }
+   ],
+   "steps": [
+    "Coze os ovos 10 minutos em água a ferver.",
+    "Arrefece-os em água fria e descasca.",
+    "Serve com tomate cherry, sal e oregãos."
+   ],
+   "tips": "Coze 6 ovos de uma vez: duram 5 dias no frigorífico, com casca.",
+   "kcal": 184,
+   "prot": 15,
+   "carb": 5,
+   "fat": 12,
+   "fiber": 1,
+   "allergens": [
+    "egg"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "ovos",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1577111064880-4601019411fe?auto=format&fit=crop&w=800&q=80",
+    "author": "Faris Mohammed",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/two-sliced-boiled-eggs-pVO700FnVH8"
+   }
+  },
+  {
+   "id": "r_l_grao_torrado",
+   "cat": "lanche",
+   "name": "Grão torrado com especiarias",
+   "time_min": 30,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "grao_cozido",
+     "g": 120,
+     "display": "120 g"
+    },
+    {
+     "food": "azeite",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    }
+   ],
+   "steps": [
+    "Escorre e seca bem o grão com papel de cozinha.",
+    "Envolve no azeite com pimentão-doce, cominhos e uma pitada de sal.",
+    "Leva ao forno a 200 °C durante 25–30 minutos, mexendo a meio.",
+    "Deixa arrefecer para ficar estaladiço."
+   ],
+   "tips": "Guarda num frasco fechado até 3 dias.",
+   "kcal": 195,
+   "prot": 9,
+   "carb": 20,
+   "fat": 7,
+   "fiber": 7,
+   "allergens": [],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "leguminosas"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/10111848/pexels-photo-10111848.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Engin Akyurt",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/10111848/"
+   }
+  },
+  {
+   "id": "r_l_pao_peru",
+   "cat": "lanche",
+   "name": "Pão de mistura com fiambre de peru e alface",
+   "time_min": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "pao_mistura",
+     "g": 60,
+     "display": "1 pão (60 g)"
+    },
+    {
+     "food": "fiambre_peru",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "alface",
+     "g": 15,
+     "display": "15 g"
+    },
+    {
+     "food": "tomate",
+     "g": 30,
+     "display": "30 g"
+    }
+   ],
+   "steps": [
+    "Abre o pão.",
+    "Recheia com alface, tomate e fiambre de peru."
+   ],
+   "kcal": 203,
+   "prot": 13,
+   "carb": 32,
+   "fat": 2,
+   "fiber": 3,
+   "allergens": [
+    "glut"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "pao",
+    "carne"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_l_frutos_secos_fruta",
+   "cat": "lanche",
+   "name": "Pera com nozes e amêndoas",
+   "time_min": 2,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "pera",
+     "g": 150,
+     "display": "1 un (150 g)"
+    },
+    {
+     "food": "nozes",
+     "g": 10,
+     "display": "2 nozes (10 g)"
+    },
+    {
+     "food": "amendoas",
+     "g": 10,
+     "display": "≈8 amêndoas (10 g)"
+    }
+   ],
+   "steps": [
+    "Lava a pera.",
+    "Acompanha com os frutos secos (sem sal nem açúcar)."
+   ],
+   "tips": "Um punhado pequeno chega: os frutos secos são muito calóricos.",
+   "kcal": 205,
+   "prot": 4,
+   "carb": 18,
+   "fat": 12,
+   "fiber": 6,
+   "allergens": [
+    "nuts"
+   ],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "fruta"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1543158181-1274e5362710?auto=format&fit=crop&w=800&q=80",
+    "author": "Maksim Shutov",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/mix-of-nuts-and-dried-cranberries-pUa1On18Jno"
+   }
+  },
+  {
+   "id": "r_l_smoothie_verde",
+   "cat": "lanche",
+   "name": "Smoothie verde de espinafres, banana e kiwi",
+   "time_min": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "espinafres",
+     "g": 30,
+     "display": "1 mão-cheia (30 g)"
+    },
+    {
+     "food": "banana",
+     "g": 120,
+     "display": "1 un (120 g)"
+    },
+    {
+     "food": "kiwi",
+     "g": 75,
+     "display": "1 un (75 g)"
+    },
+    {
+     "food": "bebida_amendoa",
+     "g": 200,
+     "display": "200 ml"
+    },
+    {
+     "food": "sementes_chia",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    }
+   ],
+   "steps": [
+    "Põe tudo na liquidificadora.",
+    "Tritura até ficar liso.",
+    "Bebe de imediato."
+   ],
+   "tips": "Usa banana congelada para ficar mais cremoso.",
+   "kcal": 215,
+   "prot": 5,
+   "carb": 34,
+   "fat": 5,
+   "fiber": 7,
+   "allergens": [
+    "nuts"
+   ],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "fruta",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1639428134482-c14811a73e41?auto=format&fit=crop&w=800&q=80",
+    "author": "Maja Vujic",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/a-glass-of-green-smoothie-with-bananas-and-oranges-7UGP-9j5L0E"
+   }
+  },
+  {
+   "id": "r_l_tosta_abacate_tomate",
+   "cat": "lanche",
+   "name": "Tosta de centeio com abacate e tomate",
+   "time_min": 5,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "pao_centeio",
+     "g": 40,
+     "display": "1 fatia (40 g)"
+    },
+    {
+     "food": "abacate",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "tomate",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "sumo_limao",
+     "g": 5,
+     "display": "1 c. chá"
+    }
+   ],
+   "steps": [
+    "Torra o pão.",
+    "Esmaga o abacate com limão, sal e pimenta.",
+    "Barra o pão e cobre com tomate."
+   ],
+   "kcal": 181,
+   "prot": 4,
+   "carb": 20,
+   "fat": 8,
+   "fiber": 7,
+   "allergens": [
+    "glut"
+   ],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "pao",
+    "legumes"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_l_iogurte_grego_mel_noz",
+   "cat": "lanche",
+   "name": "Iogurte grego magro com morangos, mel e noz",
+   "time_min": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "iogurte_grego_magro",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "morangos",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "nozes",
+     "g": 10,
+     "display": "2 nozes (10 g)"
+    },
+    {
+     "food": "mel",
+     "g": 5,
+     "display": "1 c. chá rasa (5 g)"
+    }
+   ],
+   "steps": [
+    "Põe o iogurte numa taça.",
+    "Junta os morangos e as nozes partidas.",
+    "Termina com um fio de mel."
+   ],
+   "kcal": 196,
+   "prot": 17,
+   "carb": 14,
+   "fat": 7,
+   "fiber": 2,
+   "allergens": [
+    "lact",
+    "nuts"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "laticinios",
+    "fruta"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/29516115/pexels-photo-29516115.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Enisa Halidi",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/29516115/"
+   }
+  },
+  {
+   "id": "r_l_bolachas_arroz_queijo_peru",
+   "cat": "lanche",
+   "name": "Bolachas de arroz com queijo fresco e peru",
+   "time_min": 3,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "tortitas_arroz",
+     "g": 24,
+     "display": "3 un (24 g)"
+    },
+    {
+     "food": "queijo_fresco_magro",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "fiambre_peru",
+     "g": 30,
+     "display": "2 fatias (30 g)"
+    },
+    {
+     "food": "tomate",
+     "g": 30,
+     "display": "30 g"
+    }
+   ],
+   "steps": [
+    "Cobre as bolachas com queijo fresco.",
+    "Junta o fiambre de peru e rodelas de tomate."
+   ],
+   "kcal": 184,
+   "prot": 14,
+   "carb": 23,
+   "fat": 4,
+   "fiber": 1,
+   "allergens": [
+    "lact"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "laticinios",
+    "carne",
+    "arroz"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_bacalhau_bras",
+   "cat": "prato",
+   "name": "Bacalhau à Brás leve",
+   "time_min": 30,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "bacalhau_demolhado",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "batata",
+     "g": 200,
+     "display": "200 g"
+    },
+    {
+     "food": "ovo",
+     "g": 110,
+     "display": "2 un (110 g)"
+    },
+    {
+     "food": "cebola",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "azeite",
+     "g": 10,
+     "display": "1 c. sopa (10 g)"
+    },
+    {
+     "food": "azeitonas",
+     "g": 15,
+     "display": "4 un (15 g)"
+    },
+    {
+     "food": "alface",
+     "g": 50,
+     "display": "50 g"
+    }
+   ],
+   "steps": [
+    "Corta a batata em palha fina, envolve em metade do azeite e leva ao forno a 200 °C, 15–20 minutos, mexendo até dourar.",
+    "Aloura a cebola às meias-luas no restante azeite.",
+    "Junta o bacalhau desfiado e salteia 3 minutos.",
+    "Envolve a batata e, fora do lume, os ovos batidos, mexendo até ficarem cremosos.",
+    "Serve com salsa, azeitonas e salada."
+   ],
+   "tips": "A batata no forno em vez de frita poupa muito óleo.",
+   "kcal": 587,
+   "prot": 47,
+   "carb": 41,
+   "fat": 25,
+   "fiber": 6,
+   "allergens": [
+    "egg",
+    "fish"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "peixe",
+    "ovos",
+    "batata"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_frango_assado_legumes",
+   "cat": "prato",
+   "name": "Frango assado com batata e legumes",
+   "time_min": 50,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "coxa_frango",
+     "g": 180,
+     "display": "180 g"
+    },
+    {
+     "food": "batata",
+     "g": 200,
+     "display": "200 g"
+    },
+    {
+     "food": "cenoura",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "cebola",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "courgette",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "azeite",
+     "g": 10,
+     "display": "1 c. sopa (10 g)"
+    }
+   ],
+   "steps": [
+    "Tempera o frango com alho, limão, louro, pimentão-doce e pouco sal.",
+    "Corta a batata e os legumes em pedaços.",
+    "Põe tudo num tabuleiro, rega com o azeite e um pouco de vinho branco ou água.",
+    "Assa a 200 °C durante 40–45 minutos, virando a meio."
+   ],
+   "tips": "Tira a pele do frango antes de comer.",
+   "kcal": 525,
+   "prot": 41,
+   "carb": 45,
+   "fat": 19,
+   "fiber": 7,
+   "allergens": [],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "frango",
+    "batata",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/6210933/pexels-photo-6210933.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Tim Douglas",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/6210933/"
+   }
+  },
+  {
+   "id": "r_sopa_peru_arroz",
+   "cat": "prato",
+   "name": "Sopa de legumes e bife de peru com arroz",
+   "time_min": 40,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "abobora",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "cenoura",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "cebola",
+     "g": 30,
+     "display": "30 g"
+    },
+    {
+     "food": "alho_frances",
+     "g": 30,
+     "display": "30 g"
+    },
+    {
+     "food": "couve",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "batata",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "azeite",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    },
+    {
+     "food": "peito_peru",
+     "g": 130,
+     "display": "130 g"
+    },
+    {
+     "food": "arroz",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "alface",
+     "g": 30,
+     "display": "30 g"
+    }
+   ],
+   "steps": [
+    "Coze a abóbora, a cenoura, a cebola, o alho-francês e a batata em água com pouco sal; tritura.",
+    "Junta a couve às tiras e coze mais 5 minutos; no fim, um fio de azeite.",
+    "Coze o arroz.",
+    "Grelha o bife de peru temperado com alho e limão.",
+    "Serve primeiro a sopa e depois o peru com arroz e salada."
+   ],
+   "tips": "Faz uma panela de sopa para 4–5 dias.",
+   "kcal": 513,
+   "prot": 40,
+   "carb": 69,
+   "fat": 7,
+   "fiber": 7,
+   "allergens": [],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "sopa",
+    "carne",
+    "arroz",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1643786661490-966f1877effa?auto=format&fit=crop&w=800&q=80",
+    "author": "Elena Leya",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/two-bowls-of-soup-with-peas-carrots-and-broccoli-RHLtemkEAaM"
+   }
+  },
+  {
+   "id": "r_dourada_batata_murro",
+   "cat": "prato",
+   "name": "Dourada grelhada com batata a murro e brócolos",
+   "time_min": 40,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "dourada",
+     "g": 200,
+     "display": "200 g"
+    },
+    {
+     "food": "batata",
+     "g": 250,
+     "display": "250 g"
+    },
+    {
+     "food": "brocolos",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "azeite",
+     "g": 10,
+     "display": "1 c. sopa (10 g)"
+    },
+    {
+     "food": "alho",
+     "g": 5,
+     "display": "1 dente"
+    }
+   ],
+   "steps": [
+    "Assa as batatas pequenas com casca a 200 °C durante 30–35 minutos.",
+    "Dá-lhes um murro, rega com metade do azeite e o alho picado.",
+    "Grelha a dourada temperada com sal grosso e limão.",
+    "Coze os brócolos a vapor 5 minutos e tempera com o restante azeite."
+   ],
+   "kcal": 558,
+   "prot": 49,
+   "carb": 50,
+   "fat": 17,
+   "fiber": 8,
+   "allergens": [
+    "fish"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "peixe",
+    "batata",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/38706535/pexels-photo-38706535.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Anthony Rahayel",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/38706535/"
+   }
+  },
+  {
+   "id": "r_feijoada_magra",
+   "cat": "prato",
+   "name": "Feijoada magra",
+   "time_min": 40,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "feijao_encarnado_cozido",
+     "g": 180,
+     "display": "180 g"
+    },
+    {
+     "food": "lombo_porco",
+     "g": 90,
+     "display": "90 g"
+    },
+    {
+     "food": "chourico",
+     "g": 10,
+     "display": "2 rodelas (10 g)"
+    },
+    {
+     "food": "cenoura",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "couve",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "cebola",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "tomate_pelado",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "azeite",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    },
+    {
+     "food": "arroz",
+     "g": 40,
+     "display": "40 g"
+    }
+   ],
+   "steps": [
+    "Refoga a cebola e o alho no azeite, junta o tomate.",
+    "Acrescenta o lombo aos cubos e o chouriço, deixa alourar.",
+    "Junta a cenoura às rodelas, a couve e um pouco de água; estufa 15 minutos.",
+    "Junta o feijão escorrido e deixa apurar 5 minutos.",
+    "Serve com o arroz branco."
+   ],
+   "tips": "Pouco chouriço chega para dar sabor; o resto é carne magra.",
+   "kcal": 605,
+   "prot": 41,
+   "carb": 67,
+   "fat": 15,
+   "fiber": 17,
+   "allergens": [],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "leguminosas",
+    "carne",
+    "arroz"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/19870149/pexels-photo-19870149.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "boryslav",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/19870149/"
+   }
+  },
+  {
+   "id": "r_arroz_pato",
+   "cat": "prato",
+   "name": "Arroz de pato leve",
+   "time_min": 50,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "pato",
+     "g": 130,
+     "display": "130 g"
+    },
+    {
+     "food": "arroz",
+     "g": 70,
+     "display": "70 g"
+    },
+    {
+     "food": "cebola",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "cenoura",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "chourico",
+     "g": 10,
+     "display": "2 rodelas (10 g)"
+    },
+    {
+     "food": "azeite",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    },
+    {
+     "food": "alface",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "tomate",
+     "g": 50,
+     "display": "50 g"
+    }
+   ],
+   "steps": [
+    "Coze o peito de pato sem pele com cebola, cenoura, louro e pouco sal; desfia e guarda o caldo.",
+    "Desengordura o caldo e usa-o para cozer o arroz.",
+    "Num tabuleiro, põe metade do arroz, o pato, o resto do arroz e as rodelas de chouriço.",
+    "Leva ao forno a 200 °C, 10–15 minutos, até tostar.",
+    "Serve com salada."
+   ],
+   "tips": "Desengordurar o caldo (frio, a gordura fica à superfície) corta muitas calorias.",
+   "kcal": 542,
+   "prot": 35,
+   "carb": 63,
+   "fat": 16,
+   "fiber": 4,
+   "allergens": [],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "carne",
+    "arroz"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_pescada_cozida",
+   "cat": "prato",
+   "name": "Pescada cozida com todos",
+   "time_min": 30,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "pescada",
+     "g": 200,
+     "display": "200 g"
+    },
+    {
+     "food": "batata",
+     "g": 200,
+     "display": "200 g"
+    },
+    {
+     "food": "ovo",
+     "g": 55,
+     "display": "1 un (55 g)"
+    },
+    {
+     "food": "brocolos",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "cenoura",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "azeite",
+     "g": 10,
+     "display": "1 c. sopa (10 g)"
+    }
+   ],
+   "steps": [
+    "Coze as batatas e a cenoura em água temperada.",
+    "Junta o ovo e, 5 minutos depois, os brócolos.",
+    "Nos últimos 8 minutos coze a pescada.",
+    "Escorre tudo e tempera com azeite e alho picado."
+   ],
+   "kcal": 537,
+   "prot": 48,
+   "carb": 44,
+   "fat": 18,
+   "fiber": 8,
+   "allergens": [
+    "egg",
+    "fish"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "peixe",
+    "batata",
+    "legumes",
+    "ovos"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/15186039/pexels-photo-15186039.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Eduardo Krajan",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/15186039/"
+   }
+  },
+  {
+   "id": "r_salmao_batata_doce",
+   "cat": "prato",
+   "name": "Salmão no forno com batata-doce e brócolos",
+   "time_min": 35,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "salmao",
+     "g": 130,
+     "display": "130 g"
+    },
+    {
+     "food": "batata_doce",
+     "g": 200,
+     "display": "200 g"
+    },
+    {
+     "food": "brocolos",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "azeite",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    },
+    {
+     "food": "sumo_limao",
+     "g": 5,
+     "display": "1 c. chá"
+    }
+   ],
+   "steps": [
+    "Corta a batata-doce em gomos, rega com o azeite e assa a 200 °C durante 15 minutos.",
+    "Junta o salmão temperado com limão e endro e os brócolos.",
+    "Assa mais 12–15 minutos."
+   ],
+   "kcal": 531,
+   "prot": 34,
+   "carb": 46,
+   "fat": 23,
+   "fiber": 10,
+   "allergens": [
+    "fish"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "peixe",
+    "batata",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/31890213/pexels-photo-31890213.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Kaleef Lawal",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/31890213/"
+   }
+  },
+  {
+   "id": "r_bife_arroz_salada",
+   "cat": "prato",
+   "name": "Bife de vaca grelhado com arroz e salada",
+   "time_min": 25,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "carne_vaca_magra",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "arroz",
+     "g": 70,
+     "display": "70 g"
+    },
+    {
+     "food": "alface",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "tomate",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "cebola",
+     "g": 20,
+     "display": "20 g"
+    },
+    {
+     "food": "azeite",
+     "g": 10,
+     "display": "1 c. sopa (10 g)"
+    }
+   ],
+   "steps": [
+    "Coze o arroz.",
+    "Tempera o bife com alho e pimenta; grelha numa frigideira bem quente 2–3 minutos de cada lado.",
+    "Prepara a salada de alface, tomate e cebola.",
+    "Tempera a salada com o azeite e vinagre."
+   ],
+   "kcal": 554,
+   "prot": 40,
+   "carb": 60,
+   "fat": 16,
+   "fiber": 3,
+   "allergens": [],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "carne",
+    "arroz",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=80",
+    "author": "Tim Toomey",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/grilled-meat-on-white-ceramic-plate-pe9dvM1rQkM"
+   }
+  },
+  {
+   "id": "r_massa_atum_tomate",
+   "cat": "prato",
+   "name": "Massa integral com atum e tomate",
+   "time_min": 20,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "massa_integral",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "atum_lata",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "tomate_pelado",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "cebola",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "courgette",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "azeite",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    }
+   ],
+   "steps": [
+    "Coze a massa.",
+    "Refoga a cebola e a courgette no azeite.",
+    "Junta o tomate e deixa apurar 8 minutos com oregãos.",
+    "Envolve o atum escorrido e a massa."
+   ],
+   "kcal": 473,
+   "prot": 34,
+   "carb": 62,
+   "fat": 8,
+   "fiber": 10,
+   "allergens": [
+    "glut",
+    "fish"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "massa",
+    "peixe"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_esparguete_bolonhesa",
+   "cat": "prato",
+   "name": "Esparguete à bolonhesa com carne magra",
+   "time_min": 30,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "massa",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "carne_picada_magra",
+     "g": 120,
+     "display": "120 g"
+    },
+    {
+     "food": "tomate_pelado",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "cebola",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "cenoura",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "azeite",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    }
+   ],
+   "steps": [
+    "Refoga a cebola e a cenoura raladas no azeite.",
+    "Junta a carne e deixa alourar, desfazendo-a.",
+    "Acrescenta o tomate, louro e oregãos; apura 15 minutos.",
+    "Coze o esparguete e serve com o molho."
+   ],
+   "tips": "A cenoura ralada no molho adoça sem açúcar e aumenta os legumes.",
+   "kcal": 554,
+   "prot": 37,
+   "carb": 69,
+   "fat": 13,
+   "fiber": 6,
+   "allergens": [
+    "glut"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "massa",
+    "carne"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/21906876/pexels-photo-21906876.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "PainBao",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/21906876/"
+   }
+  },
+  {
+   "id": "r_caril_grao",
+   "cat": "prato",
+   "name": "Caril de grão com espinafres e arroz",
+   "time_min": 30,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "grao_cozido",
+     "g": 200,
+     "display": "200 g"
+    },
+    {
+     "food": "leite_coco_light",
+     "g": 80,
+     "display": "80 ml"
+    },
+    {
+     "food": "espinafres",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "tomate_pelado",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "cebola",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "arroz",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "azeite",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    }
+   ],
+   "steps": [
+    "Coze o arroz.",
+    "Refoga a cebola, alho e gengibre no azeite; junta 1 c. sopa de caril em pó.",
+    "Acrescenta o tomate e o leite de coco; deixa ferver 5 minutos.",
+    "Junta o grão e os espinafres e cozinha mais 5 minutos."
+   ],
+   "kcal": 618,
+   "prot": 23,
+   "carb": 90,
+   "fat": 15,
+   "fiber": 15,
+   "allergens": [],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "leguminosas",
+    "arroz",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/9287035/pexels-photo-9287035.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "drmkhawarnazir",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/9287035/"
+   }
+  },
+  {
+   "id": "r_tofu_salteado",
+   "cat": "prato",
+   "name": "Tofu salteado com legumes e arroz integral",
+   "time_min": 30,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "tofu",
+     "g": 180,
+     "display": "180 g"
+    },
+    {
+     "food": "arroz_integral",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "brocolos",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "pimento",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "cenoura",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "molho_soja",
+     "g": 10,
+     "display": "2 c. chá (10 g)"
+    },
+    {
+     "food": "azeite",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    }
+   ],
+   "steps": [
+    "Coze o arroz integral.",
+    "Corta o tofu em cubos, seca-o e aloura na frigideira com o azeite.",
+    "Junta os legumes cortados e salteia 5 minutos em lume forte.",
+    "Rega com o molho de soja e serve com o arroz."
+   ],
+   "tips": "Para sem glúten, usa tamari em vez de molho de soja.",
+   "kcal": 549,
+   "prot": 31,
+   "carb": 58,
+   "fat": 21,
+   "fiber": 9,
+   "allergens": [
+    "glut",
+    "soy"
+   ],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "tofu",
+    "arroz",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/6120238/pexels-photo-6120238.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Alesia Kozik",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/6120238/"
+   }
+  },
+  {
+   "id": "r_lentilhas_estufadas",
+   "cat": "prato",
+   "name": "Lentilhas estufadas com legumes e arroz",
+   "time_min": 35,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "lentilhas_secas",
+     "g": 70,
+     "display": "70 g"
+    },
+    {
+     "food": "arroz",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "cenoura",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "cebola",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "tomate_pelado",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "courgette",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "azeite",
+     "g": 7,
+     "display": "½ c. sopa (7 g)"
+    }
+   ],
+   "steps": [
+    "Refoga a cebola e o alho no azeite.",
+    "Junta a cenoura, a courgette e o tomate.",
+    "Acrescenta as lentilhas lavadas e água a cobrir; coze 20 minutos.",
+    "Serve com o arroz."
+   ],
+   "tips": "Lentilhas vermelhas cozem em 15 minutos e não precisam de demolhar.",
+   "kcal": 543,
+   "prot": 23,
+   "carb": 86,
+   "fat": 9,
+   "fiber": 13,
+   "allergens": [],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "leguminosas",
+    "arroz",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/35763746/pexels-photo-35763746.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Vural Yavas",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/35763746/"
+   }
+  },
+  {
+   "id": "r_omelete_cogumelos",
+   "cat": "prato",
+   "name": "Omelete de cogumelos com batata cozida e salada",
+   "time_min": 25,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "ovo",
+     "g": 165,
+     "display": "3 un (165 g)"
+    },
+    {
+     "food": "cogumelos",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "batata",
+     "g": 200,
+     "display": "200 g"
+    },
+    {
+     "food": "alface",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "tomate",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "azeite",
+     "g": 7,
+     "display": "½ c. sopa (7 g)"
+    }
+   ],
+   "steps": [
+    "Coze as batatas.",
+    "Salteia os cogumelos laminados com alho num pouco de azeite.",
+    "Junta os ovos batidos e coze em lume brando até firmar.",
+    "Serve com as batatas e a salada temperada com o restante azeite."
+   ],
+   "kcal": 511,
+   "prot": 29,
+   "carb": 39,
+   "fat": 25,
+   "fiber": 6,
+   "allergens": [
+    "egg"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "ovos",
+    "batata",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/27359373/pexels-photo-27359373.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Ali Dashti",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/27359373/"
+   }
+  },
+  {
+   "id": "r_frango_ervilhas",
+   "cat": "prato",
+   "name": "Frango estufado com ervilhas e cenoura",
+   "time_min": 35,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "peito_frango",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "ervilhas",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "cenoura",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "cebola",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "tomate_pelado",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "batata",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "azeite",
+     "g": 7,
+     "display": "½ c. sopa (7 g)"
+    }
+   ],
+   "steps": [
+    "Refoga a cebola e o alho no azeite.",
+    "Junta o frango aos cubos e deixa alourar.",
+    "Acrescenta o tomate, a cenoura e a batata em cubos e um pouco de água; estufa 15 minutos.",
+    "Junta as ervilhas e cozinha mais 5 minutos."
+   ],
+   "kcal": 476,
+   "prot": 45,
+   "carb": 45,
+   "fat": 10,
+   "fiber": 11,
+   "allergens": [],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "frango",
+    "batata",
+    "legumes"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_porco_alentejana",
+   "cat": "prato",
+   "name": "Carne de porco à alentejana leve",
+   "time_min": 45,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "lombo_porco",
+     "g": 120,
+     "display": "120 g"
+    },
+    {
+     "food": "ameijoa",
+     "g": 60,
+     "display": "300 g com casca (60 g de miolo)"
+    },
+    {
+     "food": "batata",
+     "g": 200,
+     "display": "200 g"
+    },
+    {
+     "food": "azeite",
+     "g": 10,
+     "display": "1 c. sopa (10 g)"
+    },
+    {
+     "food": "alho",
+     "g": 5,
+     "display": "1 dente"
+    },
+    {
+     "food": "alface",
+     "g": 50,
+     "display": "50 g"
+    }
+   ],
+   "steps": [
+    "Marina o lombo aos cubos em alho, pimentão-doce, louro e vinho branco (1 hora ou de véspera).",
+    "Corta a batata em cubos, envolve em metade do azeite e assa a 200 °C durante 30 minutos.",
+    "Salteia a carne no restante azeite até alourar.",
+    "Junta as amêijoas, tapa e deixa abrir.",
+    "Envolve a batata e polvilha com coentros."
+   ],
+   "tips": "Batata assada em vez de frita: o mesmo sabor com muito menos gordura.",
+   "kcal": 474,
+   "prot": 38,
+   "carb": 37,
+   "fat": 18,
+   "fiber": 4,
+   "allergens": [
+    "shellfish"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "carne",
+    "batata"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_sardinhas_assadas",
+   "cat": "prato",
+   "name": "Sardinhas assadas com batata cozida e salada de pimentos",
+   "time_min": 30,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "sardinha",
+     "g": 180,
+     "display": "4 sardinhas (≈180 g edível)"
+    },
+    {
+     "food": "batata",
+     "g": 200,
+     "display": "200 g"
+    },
+    {
+     "food": "pimento",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "tomate",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "cebola",
+     "g": 20,
+     "display": "20 g"
+    },
+    {
+     "food": "azeite",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    }
+   ],
+   "steps": [
+    "Coze as batatas com casca.",
+    "Assa as sardinhas na grelha ou no forno, com sal grosso.",
+    "Assa ou grelha o pimento, pela e corta em tiras.",
+    "Junta o tomate e a cebola e tempera a salada com o azeite."
+   ],
+   "kcal": 527,
+   "prot": 40,
+   "carb": 42,
+   "fat": 21,
+   "fiber": 6,
+   "allergens": [
+    "fish"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "peixe",
+    "batata",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/19227811/pexels-photo-19227811.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "pixamd",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/19227811/"
+   }
+  },
+  {
+   "id": "r_polvo_lagareiro",
+   "cat": "prato",
+   "name": "Polvo à lagareiro leve",
+   "time_min": 60,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "polvo",
+     "g": 250,
+     "display": "250 g"
+    },
+    {
+     "food": "batata",
+     "g": 200,
+     "display": "200 g"
+    },
+    {
+     "food": "brocolos",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "alho",
+     "g": 10,
+     "display": "2 dentes"
+    },
+    {
+     "food": "azeite",
+     "g": 12,
+     "display": "1 c. sopa cheia (12 g)"
+    }
+   ],
+   "steps": [
+    "Coze o polvo (de preferência congelado) com uma cebola, 40–50 minutos, até estar macio.",
+    "Assa as batatas pequenas com casca e dá-lhes um murro.",
+    "Põe o polvo num tabuleiro, rega com o azeite e o alho laminado e leva ao forno 10 minutos.",
+    "Serve com as batatas e os brócolos cozidos."
+   ],
+   "tips": "Medir o azeite (em vez de regar a olho) é o que torna este prato leve.",
+   "kcal": 490,
+   "prot": 45,
+   "carb": 40,
+   "fat": 15,
+   "fiber": 6,
+   "allergens": [
+    "shellfish"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "peixe",
+    "batata",
+    "legumes"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_bacalhau_grao",
+   "cat": "prato",
+   "name": "Bacalhau com grão, couve e ovo",
+   "time_min": 30,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "bacalhau_demolhado",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "grao_cozido",
+     "g": 120,
+     "display": "120 g"
+    },
+    {
+     "food": "batata",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "ovo",
+     "g": 55,
+     "display": "1 un (55 g)"
+    },
+    {
+     "food": "couve",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "cebola",
+     "g": 30,
+     "display": "30 g"
+    },
+    {
+     "food": "azeite",
+     "g": 10,
+     "display": "1 c. sopa (10 g)"
+    }
+   ],
+   "steps": [
+    "Coze as batatas e o ovo; junta a couve nos últimos 5 minutos.",
+    "Coze o bacalhau 6–8 minutos.",
+    "Aquece o grão.",
+    "Serve tudo e tempera com o azeite, alho e cebola picada."
+   ],
+   "kcal": 548,
+   "prot": 48,
+   "carb": 42,
+   "fat": 19,
+   "fiber": 11,
+   "allergens": [
+    "egg",
+    "fish"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "peixe",
+    "leguminosas",
+    "ovos",
+    "batata"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_arroz_frango",
+   "cat": "prato",
+   "name": "Arroz de frango com legumes",
+   "time_min": 35,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "peito_frango",
+     "g": 140,
+     "display": "140 g"
+    },
+    {
+     "food": "arroz",
+     "g": 70,
+     "display": "70 g"
+    },
+    {
+     "food": "ervilhas",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "cenoura",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "pimento",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "cebola",
+     "g": 30,
+     "display": "30 g"
+    },
+    {
+     "food": "tomate_pelado",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "azeite",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    }
+   ],
+   "steps": [
+    "Refoga a cebola e o pimento no azeite.",
+    "Junta o frango aos cubos e deixa alourar.",
+    "Acrescenta o tomate, a cenoura e o arroz; envolve.",
+    "Junta o dobro de água a ferver e coze 12 minutos; junta as ervilhas a meio."
+   ],
+   "kcal": 537,
+   "prot": 42,
+   "carb": 69,
+   "fat": 8,
+   "fiber": 7,
+   "allergens": [],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "frango",
+    "arroz",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/8996122/pexels-photo-8996122.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "I Own My Food Art",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/8996122/"
+   }
+  },
+  {
+   "id": "r_salada_grao_atum_ovo",
+   "cat": "prato",
+   "name": "Salada de grão, atum, ovo e feijão-verde",
+   "time_min": 20,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "grao_cozido",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "atum_lata",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "ovo",
+     "g": 55,
+     "display": "1 un (55 g)"
+    },
+    {
+     "food": "feijao_verde",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "tomate",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "cebola",
+     "g": 20,
+     "display": "20 g"
+    },
+    {
+     "food": "alface",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "azeite",
+     "g": 10,
+     "display": "1 c. sopa (10 g)"
+    }
+   ],
+   "steps": [
+    "Coze o ovo (10 min) e o feijão-verde (6 min).",
+    "Corta o tomate e a cebola.",
+    "Junta o grão, o atum escorrido e os legumes.",
+    "Tempera com o azeite, vinagre e salsa."
+   ],
+   "tips": "Boa para levar na marmita: tempera só na hora.",
+   "kcal": 502,
+   "prot": 41,
+   "carb": 35,
+   "fat": 20,
+   "fiber": 13,
+   "allergens": [
+    "egg",
+    "fish"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "leguminosas",
+    "peixe",
+    "ovos",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/6544221/pexels-photo-6544221.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Alesia Kozik",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/6544221/"
+   }
+  },
+  {
+   "id": "r_massa_legumes_grao",
+   "cat": "prato",
+   "name": "Massa integral com legumes salteados e grão",
+   "time_min": 25,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "massa_integral",
+     "g": 75,
+     "display": "75 g"
+    },
+    {
+     "food": "grao_cozido",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "courgette",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "pimento",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "tomate",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "cebola",
+     "g": 30,
+     "display": "30 g"
+    },
+    {
+     "food": "azeite",
+     "g": 8,
+     "display": "2 c. chá (8 g)"
+    }
+   ],
+   "steps": [
+    "Coze a massa.",
+    "Salteia a cebola, o pimento e a courgette no azeite.",
+    "Junta o tomate aos cubos e o grão; aquece 3 minutos.",
+    "Envolve a massa e tempera com manjericão."
+   ],
+   "kcal": 518,
+   "prot": 20,
+   "carb": 76,
+   "fat": 13,
+   "fiber": 15,
+   "allergens": [
+    "glut"
+   ],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "massa",
+    "leguminosas",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/769969/pexels-photo-769969.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Jane T D.",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/769969/"
+   }
+  },
+  {
+   "id": "r_hamburguer_frango_bd",
+   "cat": "prato",
+   "name": "Hambúrguer caseiro de frango com batata-doce assada",
+   "time_min": 35,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "peito_frango",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "clara_ovo",
+     "g": 33,
+     "display": "1 clara (33 g)"
+    },
+    {
+     "food": "cebola",
+     "g": 20,
+     "display": "20 g"
+    },
+    {
+     "food": "batata_doce",
+     "g": 250,
+     "display": "250 g"
+    },
+    {
+     "food": "alface",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "tomate",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "azeite",
+     "g": 7,
+     "display": "½ c. sopa (7 g)"
+    }
+   ],
+   "steps": [
+    "Corta a batata-doce em palitos, envolve em metade do azeite e assa a 200 °C durante 25 minutos.",
+    "Pica o frango com a cebola, a clara, salsa, sal e pimenta.",
+    "Molda 2 hambúrgueres e grelha-os 4–5 minutos de cada lado com o restante azeite.",
+    "Serve com a batata-doce e salada."
+   ],
+   "kcal": 484,
+   "prot": 43,
+   "carb": 54,
+   "fat": 10,
+   "fiber": 9,
+   "allergens": [
+    "egg"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "frango",
+    "batata",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1745792714512-77cffdb16020?auto=format&fit=crop&w=800&q=80",
+    "author": "Edward Hagenauer",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/sweet-potato-fries-with-a-side-of-dipping-sauce-C8oDYfOzaPE"
+   }
+  },
+  {
+   "id": "r_empadao_lentilhas",
+   "cat": "prato",
+   "name": "Empadão de lentilhas e cogumelos",
+   "time_min": 45,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "lentilhas_secas",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "batata",
+     "g": 250,
+     "display": "250 g"
+    },
+    {
+     "food": "leite_magro",
+     "g": 50,
+     "display": "50 ml"
+    },
+    {
+     "food": "cebola",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "cenoura",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "tomate_pelado",
+     "g": 80,
+     "display": "80 g"
+    },
+    {
+     "food": "cogumelos",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "azeite",
+     "g": 7,
+     "display": "½ c. sopa (7 g)"
+    }
+   ],
+   "steps": [
+    "Coze as batatas e faz puré com o leite e noz-moscada.",
+    "Refoga a cebola, a cenoura e os cogumelos no azeite.",
+    "Junta o tomate e as lentilhas cozidas; apura 10 minutos.",
+    "Num pirex, põe o recheio e cobre com o puré.",
+    "Leva ao forno a 200 °C durante 15 minutos."
+   ],
+   "tips": "Para versão vegana usa bebida de soja no puré.",
+   "kcal": 543,
+   "prot": 25,
+   "carb": 84,
+   "fat": 9,
+   "fiber": 14,
+   "allergens": [
+    "lact"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "leguminosas",
+    "batata",
+    "legumes"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_carapau_grelhado",
+   "cat": "prato",
+   "name": "Carapau grelhado com batata e salada",
+   "time_min": 30,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "carapau",
+     "g": 200,
+     "display": "200 g"
+    },
+    {
+     "food": "batata",
+     "g": 200,
+     "display": "200 g"
+    },
+    {
+     "food": "alface",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "tomate",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "pepino",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "azeite",
+     "g": 7,
+     "display": "½ c. sopa (7 g)"
+    }
+   ],
+   "steps": [
+    "Coze as batatas.",
+    "Grelha os carapaus temperados com sal grosso.",
+    "Prepara a salada e tempera com o azeite e vinagre."
+   ],
+   "tips": "O carapau é barato, da época e rico em ómega-3.",
+   "kcal": 497,
+   "prot": 46,
+   "carb": 39,
+   "fat": 17,
+   "fiber": 5,
+   "allergens": [
+    "fish"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "peixe",
+    "batata",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/16024082/pexels-photo-16024082.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Antigoni Pavlaki",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/16024082/"
+   }
+  },
+  {
+   "id": "r_wrap_frango",
+   "cat": "prato",
+   "name": "Wraps integrais de frango e legumes",
+   "time_min": 20,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "tortilha_integral",
+     "g": 80,
+     "display": "2 un (80 g)"
+    },
+    {
+     "food": "peito_frango",
+     "g": 130,
+     "display": "130 g"
+    },
+    {
+     "food": "alface",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "tomate",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "pimento",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "iogurte_magro",
+     "g": 40,
+     "display": "3 c. sopa (40 g)"
+    },
+    {
+     "food": "azeite",
+     "g": 3,
+     "display": "1 fio (3 g)"
+    }
+   ],
+   "steps": [
+    "Corta o frango em tiras, tempera com pimentão-doce e cominhos e salteia no azeite.",
+    "Mistura o iogurte com limão, alho e salsa para o molho.",
+    "Aquece as tortilhas.",
+    "Recheia com alface, tomate, pimento, frango e molho; enrola."
+   ],
+   "kcal": 458,
+   "prot": 40,
+   "carb": 46,
+   "fat": 11,
+   "fiber": 7,
+   "allergens": [
+    "lact",
+    "glut"
+   ],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "frango",
+    "pao",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1778168199427-4e839943d20f?auto=format&fit=crop&w=800&q=80",
+    "author": "Yosia Cahyana",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/three-meat-and-lettuce-wraps-stacked-on-a-table-UmnvfuGPIuE"
+   }
+  },
+  {
+   "id": "r_jardineira",
+   "cat": "prato",
+   "name": "Jardineira leve de vaca",
+   "time_min": 60,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "carne_vaca_magra",
+     "g": 140,
+     "display": "140 g"
+    },
+    {
+     "food": "batata",
+     "g": 180,
+     "display": "180 g"
+    },
+    {
+     "food": "cenoura",
+     "g": 70,
+     "display": "70 g"
+    },
+    {
+     "food": "ervilhas",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "cebola",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "tomate_pelado",
+     "g": 60,
+     "display": "60 g"
+    },
+    {
+     "food": "azeite",
+     "g": 7,
+     "display": "½ c. sopa (7 g)"
+    }
+   ],
+   "steps": [
+    "Refoga a cebola e o alho no azeite.",
+    "Junta a carne aos cubos e deixa alourar.",
+    "Acrescenta o tomate, louro, um pouco de vinho e água; estufa 30 minutos.",
+    "Junta a batata e a cenoura e coze 15 minutos; as ervilhas no fim."
+   ],
+   "kcal": 472,
+   "prot": 39,
+   "carb": 46,
+   "fat": 13,
+   "fiber": 9,
+   "allergens": [],
+   "diet": [
+    "omnivoro"
+   ],
+   "likes": [
+    "carne",
+    "batata",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.pexels.com/photos/5531292/pexels-photo-5531292.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "author": "Rachel Claire",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/5531292/"
+   }
+  },
+  {
+   "id": "r_c_iogurte_canela",
+   "cat": "ceia",
+   "name": "Iogurte natural com canela e noz",
+   "time_min": 2,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "iogurte_natural",
+     "g": 125,
+     "display": "1 un (125 g)"
+    },
+    {
+     "food": "nozes",
+     "g": 8,
+     "display": "1 noz e meia (8 g)"
+    },
+    {
+     "food": "canela",
+     "g": 1,
+     "display": "q.b."
+    }
+   ],
+   "steps": [
+    "Polvilha o iogurte com canela.",
+    "Junta a noz partida."
+   ],
+   "kcal": 140,
+   "prot": 7,
+   "carb": 7,
+   "fat": 9,
+   "fiber": 1,
+   "allergens": [
+    "lact",
+    "nuts"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "laticinios"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_c_bebida_soja_cacau",
+   "cat": "ceia",
+   "name": "Bebida de soja quente com cacau e canela",
+   "time_min": 4,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "bebida_soja",
+     "g": 250,
+     "display": "250 ml"
+    },
+    {
+     "food": "cacau_po",
+     "g": 8,
+     "display": "1 c. sopa (8 g)"
+    },
+    {
+     "food": "canela",
+     "g": 1,
+     "display": "q.b."
+    }
+   ],
+   "steps": [
+    "Aquece a bebida de soja.",
+    "Dissolve o cacau e a canela, mexendo bem.",
+    "Se quiseres, adoça com adoçante."
+   ],
+   "kcal": 121,
+   "prot": 10,
+   "carb": 3,
+   "fat": 6,
+   "fiber": 4,
+   "allergens": [
+    "soy"
+   ],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1607196707151-2db8b71294ba?auto=format&fit=crop&w=800&q=80",
+    "author": "Katya Azimova",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/white-ceramic-mug-with-brown-and-white-liquid-inside-AHIS5FUW0gk"
+   }
+  },
+  {
+   "id": "r_c_requeijao_kiwi",
+   "cat": "ceia",
+   "name": "Requeijão com kiwi e canela",
+   "time_min": 2,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "requeijao",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "kiwi",
+     "g": 75,
+     "display": "1 un (75 g)"
+    },
+    {
+     "food": "canela",
+     "g": 1,
+     "display": "q.b."
+    }
+   ],
+   "steps": [
+    "Põe o requeijão numa taça.",
+    "Junta o kiwi aos cubos e polvilha com canela."
+   ],
+   "kcal": 184,
+   "prot": 10,
+   "carb": 11,
+   "fat": 10,
+   "fiber": 2,
+   "allergens": [
+    "lact"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "laticinios",
+    "fruta"
+   ],
+   "image": null
+  },
+  {
+   "id": "r_c_creme_abobora",
+   "cat": "ceia",
+   "name": "Creme de abóbora e cenoura",
+   "time_min": 30,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "abobora",
+     "g": 150,
+     "display": "150 g"
+    },
+    {
+     "food": "cenoura",
+     "g": 50,
+     "display": "50 g"
+    },
+    {
+     "food": "cebola",
+     "g": 30,
+     "display": "30 g"
+    },
+    {
+     "food": "batata",
+     "g": 40,
+     "display": "40 g"
+    },
+    {
+     "food": "azeite",
+     "g": 5,
+     "display": "1 c. chá (5 g)"
+    }
+   ],
+   "steps": [
+    "Coze os legumes em água com pouco sal, 20 minutos.",
+    "Tritura até ficar cremoso.",
+    "Junta o azeite em cru e serve uma tigela."
+   ],
+   "tips": "Faz o dobro e congela em doses.",
+   "kcal": 150,
+   "prot": 3,
+   "carb": 21,
+   "fat": 5,
+   "fiber": 5,
+   "allergens": [],
+   "diet": [
+    "vegano",
+    "vegetariano"
+   ],
+   "likes": [
+    "sopa",
+    "legumes"
+   ],
+   "image": {
+    "url": "https://images.unsplash.com/photo-1757489345059-31d51e241a3e?auto=format&fit=crop&w=800&q=80",
+    "author": "Elena Leya",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/creamy-pumpkin-soup-with-parsley-and-bread-JELuDsF96tA"
+   }
+  },
+  {
+   "id": "r_c_queijo_fresco_pera",
+   "cat": "ceia",
+   "name": "Queijo fresco com pera",
+   "time_min": 2,
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "queijo_fresco_magro",
+     "g": 100,
+     "display": "100 g"
+    },
+    {
+     "food": "pera",
+     "g": 100,
+     "display": "100 g"
+    }
+   ],
+   "steps": [
+    "Corta o queijo e a pera em fatias.",
+    "Polvilha com canela, se gostares."
+   ],
+   "kcal": 140,
+   "prot": 11,
+   "carb": 14,
+   "fat": 4,
+   "fiber": 2,
+   "allergens": [
+    "lact"
+   ],
+   "diet": [
+    "vegetariano"
+   ],
+   "likes": [
+    "laticinios",
+    "fruta"
+   ],
+   "image": null
+  }
+ ],
+ "rules": {
+  "macro_split": {
+   "Perder gordura": {
+    "prot_g_per_kg": 1.8,
+    "fat_pct": 0.3,
+    "kcal_factor": 0.85,
+    "note": "Défice moderado (≈15%) e proteína alta para preservar músculo."
+   },
+   "Ganhar massa muscular": {
+    "prot_g_per_kg": 1.8,
+    "fat_pct": 0.25,
+    "kcal_factor": 1.1,
+    "note": "Excedente ligeiro (≈10%); o resto das calorias vem dos hidratos para suportar o treino."
+   },
+   "Tonificar e manter": {
+    "prot_g_per_kg": 1.6,
+    "fat_pct": 0.3,
+    "kcal_factor": 1.0,
+    "note": "Calorias de manutenção com proteína suficiente para recuperar do treino."
+   },
+   "Ganhar condição física": {
+    "prot_g_per_kg": 1.4,
+    "fat_pct": 0.27,
+    "kcal_factor": 1.0,
+    "note": "Mais hidratos para treinos de resistência; proteína moderada."
+   }
+  },
+  "macro_notes": "Proteína em g/kg de peso corporal; gordura em % das calorias totais; os hidratos ficam com as calorias restantes. Mínimo prático de gordura: 0,6 g/kg.",
+  "meal_split": {
+   "3": [
+    [
+     "Pequeno-almoço",
+     "08:00",
+     "pa",
+     0.3
+    ],
+    [
+     "Almoço",
+     "13:00",
+     "prato",
+     0.4
+    ],
+    [
+     "Jantar",
+     "20:00",
+     "prato",
+     0.3
+    ]
+   ],
+   "4": [
+    [
+     "Pequeno-almoço",
+     "08:00",
+     "pa",
+     0.25
+    ],
+    [
+     "Almoço",
+     "13:00",
+     "prato",
+     0.35
+    ],
+    [
+     "Lanche",
+     "16:30",
+     "lanche",
+     0.12
+    ],
+    [
+     "Jantar",
+     "20:00",
+     "prato",
+     0.28
+    ]
+   ],
+   "5": [
+    [
+     "Pequeno-almoço",
+     "08:00",
+     "pa",
+     0.25
+    ],
+    [
+     "Lanche da manhã",
+     "10:30",
+     "lanche",
+     0.1
+    ],
+    [
+     "Almoço",
+     "13:00",
+     "prato",
+     0.3
+    ],
+    [
+     "Lanche",
+     "16:30",
+     "lanche",
+     0.1
+    ],
+    [
+     "Jantar",
+     "20:00",
+     "prato",
+     0.25
+    ]
+   ],
+   "6": [
+    [
+     "Pequeno-almoço",
+     "08:00",
+     "pa",
+     0.2
+    ],
+    [
+     "Lanche da manhã",
+     "10:30",
+     "lanche",
+     0.1
+    ],
+    [
+     "Almoço",
+     "13:00",
+     "prato",
+     0.28
+    ],
+    [
+     "Lanche",
+     "16:30",
+     "lanche",
+     0.12
+    ],
+    [
+     "Jantar",
+     "20:00",
+     "prato",
+     0.22
+    ],
+    [
+     "Ceia",
+     "22:30",
+     "ceia",
+     0.08
+    ]
+   ]
+  },
+  "equivalents": [
+   {
+    "group": "proteina",
+    "text": "100 g de peito de frango (cru) = 120 g de pescada ou bacalhau demolhado = 100 g de lombo de porco = 90 g de atum ao natural escorrido (≈1½ lata) = 3 ovos = 180 g de tofu firme"
+   },
+   {
+    "group": "ovos",
+    "text": "1 ovo = 2 claras (em proteína) = 30 g de fiambre de peru = 30 g de peito de frango"
+   },
+   {
+    "group": "hidratos",
+    "text": "40 g de arroz ou massa (crus) ≈ 120 g cozidos = 180 g de batata = 150 g de batata-doce = 60 g de pão = 50 g de flocos de aveia"
+   },
+   {
+    "group": "pao",
+    "text": "1 pão de mistura (60 g) = 2 fatias de pão de forma integral (70 g) = 2 fatias de pão de centeio (80 g) = 4 bolachas de arroz (32 g) = 40 g de flocos de aveia"
+   },
+   {
+    "group": "leguminosas",
+    "text": "150 g de grão ou feijão cozidos (≈5 c. sopa cheias) = 45 g de lentilhas secas = 140 g de ervilhas"
+   },
+   {
+    "group": "proteina_vegetal",
+    "text": "150 g de tofu firme = 75 g de lentilhas secas = 240 g de feijão ou grão cozidos = 500 ml de bebida de soja"
+   },
+   {
+    "group": "lacticinios",
+    "text": "250 ml de leite meio-gordo = 2 iogurtes naturais (250 g) = 1 iogurte grego magro (150 g) = 100 g de queijo fresco magro = 250 ml de bebida de soja enriquecida em cálcio"
+   },
+   {
+    "group": "fruta",
+    "text": "1 maçã ou pera média (150 g) = 1 laranja = 1 banana pequena (100 g) = 2 kiwis = 200 g de morangos = 1 chávena de frutos vermelhos (130 g)"
+   },
+   {
+    "group": "gordura",
+    "text": "1 c. chá de azeite (5 g) = 30 g de abacate = 8 amêndoas (10 g) = 1 noz e meia (7 g) = 1 c. chá cheia de manteiga de amendoim (10 g)"
+   },
+   {
+    "group": "legumes",
+    "text": "1 prato de salada crua (≈100 g) = 1 chávena de legumes cozidos = 1 tigela de sopa de legumes (300 ml): podes repetir à vontade"
+   },
+   {
+    "group": "lanche",
+    "text": "≈150–200 kcal: 1 iogurte natural + 1 peça de fruta = 1 pão pequeno com fiambre de peru = 20 g de frutos secos + 1 peça de fruta pequena = 3 bolachas de arroz com queijo fresco"
+   }
+  ],
+  "advice": [
+   "Monta o prato assim: metade com legumes ou salada, um quarto com proteína (carne, peixe, ovos ou leguminosas) e um quarto com hidratos (arroz, massa, batata ou pão).",
+   "Começa o almoço e o jantar com uma sopa de legumes: sacia, dá fibra e ajuda a comer menos do resto.",
+   "Inclui proteína em todas as refeições principais: ajuda na saciedade e na recuperação do treino.",
+   "Come peixe pelo menos 2–3 vezes por semana, incluindo peixe gordo como sardinha, cavala, carapau ou salmão.",
+   "Leguminosas (feijão, grão, lentilhas, ervilhas) 3 ou mais vezes por semana: são baratas, têm proteína e muita fibra.",
+   "Bebe água ao longo do dia (cerca de 1,5–2 L, mais nos dias de treino ou de calor). Deixa refrigerantes e sumos para ocasiões especiais.",
+   "Usa ervas aromáticas, alho, limão e especiarias para temperar e reduz o sal. O objetivo é menos de 5 g de sal por dia, ou seja, uma colher de chá rasa, contando com o pão e os enchidos.",
+   "O azeite é a melhor gordura para cozinhar e temperar, mas mede-o: 1 colher de sopa tem cerca de 90 kcal.",
+   "Prefere grelhados, cozidos, estufados e assados no forno. Guarda os fritos e os molhos com natas para ocasiões especiais.",
+   "Se bebes álcool, bebe pouco e não todos os dias. Um copo de vinho ou uma imperial tem 100–150 kcal e prejudica a recuperação muscular.",
+   "Nos rótulos, compara por 100 g: tem pouco açúcar se tiver menos de 5 g, pouca gordura saturada se tiver menos de 1,5 g e pouco sal se tiver menos de 0,3 g. A lista de ingredientes vem por ordem de quantidade.",
+   "Prepara a semana ao domingo: uma panela de sopa, arroz ou massa cozidos, leguminosas escorridas, ovos cozidos e legumes lavados e cortados. Guarda tudo em caixas no frigorífico até 3–4 dias.",
+   "Fruta inteira em vez de sumo: 2–3 peças por dia, de preferência da época.",
+   "Mantém horários regulares e evita passar mais de 4–5 horas sem comer se isso te leva a petiscar descontroladamente.",
+   "Depois do treino, faz uma refeição ou um lanche com proteína e hidratos, por exemplo iogurte com fruta e aveia, ou pão com ovo."
+  ],
+  "scaling": "Ajusta cada receita às calorias-alvo da refeição multiplicando os gramas de todos os ingredientes pelo mesmo fator, entre 0,6× e 1,8×. Fora deste intervalo, escolhe outra receita ou junta um acompanhamento (fruta, pão, sopa). Arredonda os gramas a múltiplos de 5 (azeite, mel, sementes e especiarias ao grama). Alimentos contados em unidades (ovos, pão, fruta, iogurtes, latas) arredondam à unidade inteira, ou à meia unidade na fruta e no abacate. Depois de arredondar, recalcula os macros."
+ }
+}

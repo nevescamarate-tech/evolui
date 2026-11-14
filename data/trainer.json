@@ -1,0 +1,3483 @@
+{
+ "version": 1,
+ "source_notes": {
+  "images": "free-exercise-db (github.com/yuhonas/free-exercise-db), Unlicense / domínio público",
+  "videos": "IDs obtidos de resultados reais de pesquisa no YouTube; youtube_channel só preenchido quando o nome do canal aparece no título"
+ },
+ "exercises": [
+  {
+   "id": "flexoes_joelhos",
+   "name": "Flexões de joelhos",
+   "group": "peito",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "peso corporal (tapete)",
+   "muscles": "Peitoral, tríceps, deltoide anterior",
+   "images": [],
+   "img_source": null,
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Apoia as mãos no chão um pouco mais afastadas do que os ombros e os joelhos num tapete.",
+    "Alinha cabeça, tronco e ancas numa linha reta desde os joelhos.",
+    "Desce o peito até ficar a poucos centímetros do chão, com os cotovelos a cerca de 45° do tronco.",
+    "Empurra o chão até esticares os braços, sem perder o alinhamento."
+   ],
+   "cues": [
+    "Aperta os glúteos e a barriga durante toda a série.",
+    "Pensa em afastar o chão de ti."
+   ],
+   "mistakes": [
+    "Deixar as ancas ficarem para trás (rabo no ar).",
+    "Abrir os cotovelos a 90° do tronco."
+   ],
+   "avoid_if": [
+    "punho"
+   ],
+   "alternative_if_limited": "supino_chao_halteres",
+   "regression": null,
+   "progression": "flexoes_inclinadas",
+   "default_reps": "8 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "flexoes_inclinadas",
+   "name": "Flexões inclinadas (mãos na mesa ou banco)",
+   "group": "peito",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "mesa estável, bancada ou banco",
+   "muscles": "Peitoral, tríceps, deltoide anterior",
+   "images": [
+    "img/ex/flexoes_inclinadas-0.jpg",
+    "img/ex/flexoes_inclinadas-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "WQmzziT1QNc",
+   "youtube_title": "(Peito|Chest) Flexões inclinadas",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Apoia as mãos na borda de uma mesa firme ou banco, à largura dos ombros ou um pouco mais.",
+    "Afasta os pés para trás até o corpo ficar em linha reta, apoiado nas pontas dos pés.",
+    "Desce o peito até à borda, com os cotovelos a apontar ligeiramente para trás.",
+    "Empurra até esticares os braços e repete."
+   ],
+   "cues": [
+    "Quanto mais alta a superfície, mais fácil fica.",
+    "Mantém o pescoço alinhado, olha para a borda."
+   ],
+   "mistakes": [
+    "Usar uma cadeira ou mesa que desliza ou abana.",
+    "Deixar a lombar descair."
+   ],
+   "avoid_if": [
+    "punho"
+   ],
+   "alternative_if_limited": "supino_chao_halteres",
+   "regression": "flexoes_joelhos",
+   "progression": "flexoes",
+   "default_reps": "10 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "flexoes",
+   "name": "Flexões",
+   "group": "peito",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "peso corporal",
+   "muscles": "Peitoral, tríceps, deltoide anterior, core",
+   "images": [
+    "img/ex/flexoes-0.jpg",
+    "img/ex/flexoes-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "xgqFpfoQEEs",
+   "youtube_title": "COMO FAZER FLEXÃO DE BRAÇO CORRETAMENTE - Fisioprev com Isabella Leoni",
+   "youtube_channel": "Fisioprev",
+   "youtube_lang": "pt",
+   "steps": [
+    "Coloca as mãos no chão um pouco mais afastadas do que os ombros e estica as pernas para trás.",
+    "Contrai a barriga e os glúteos para o corpo ficar numa prancha.",
+    "Desce de forma controlada até o peito quase tocar no chão.",
+    "Empurra o chão e volta a esticar os braços, mantendo o corpo em bloco."
+   ],
+   "cues": [
+    "Cotovelos a 45° do tronco, como uma seta e não um T.",
+    "Desce em 2 segundos, sobe em 1."
+   ],
+   "mistakes": [
+    "Lombar a descair ou ancas no ar.",
+    "Fazer só meio movimento."
+   ],
+   "avoid_if": [
+    "punho",
+    "ombro"
+   ],
+   "alternative_if_limited": "supino_chao_halteres",
+   "regression": "flexoes_inclinadas",
+   "progression": "flexoes_declinadas",
+   "default_reps": "8 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "flexoes_declinadas",
+   "name": "Flexões declinadas (pés na cadeira)",
+   "group": "peito",
+   "places": [
+    "casa_sem",
+    "casa_halteres"
+   ],
+   "level": 3,
+   "equipment": "cadeira ou banco estável",
+   "muscles": "Peitoral superior, deltoide anterior, tríceps",
+   "images": [
+    "img/ex/flexoes_declinadas-0.jpg",
+    "img/ex/flexoes_declinadas-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "-8ut3kEJSNs",
+   "youtube_title": "(Peito|Chest) Flexões declinadas",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Apoia as pontas dos pés numa cadeira encostada à parede e as mãos no chão.",
+    "Alinha o corpo, da cabeça aos calcanhares.",
+    "Desce o peito em direção ao chão com controlo.",
+    "Empurra até esticares os braços."
+   ],
+   "cues": [
+    "Aperta a barriga para a lombar não arquear.",
+    "Começa com um apoio baixo (degrau) antes da cadeira."
+   ],
+   "mistakes": [
+    "Deixar a cabeça cair para a frente.",
+    "Cadeira solta que pode escorregar."
+   ],
+   "avoid_if": [
+    "punho",
+    "ombro"
+   ],
+   "alternative_if_limited": "supino_chao_halteres",
+   "regression": "flexoes",
+   "progression": null,
+   "default_reps": "6 a 10",
+   "is_timed": false
+  },
+  {
+   "id": "supino_chao_halteres",
+   "name": "Supino no chão com halteres",
+   "group": "peito",
+   "places": [
+    "casa_halteres"
+   ],
+   "level": 1,
+   "equipment": "halteres",
+   "muscles": "Peitoral, tríceps, deltoide anterior",
+   "images": [
+    "img/ex/supino_chao_halteres-0.jpg",
+    "img/ex/supino_chao_halteres-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Deita-te de costas no chão com os joelhos fletidos e um halter em cada mão.",
+    "Começa com os braços esticados por cima do peito, palmas viradas para os pés.",
+    "Desce os halteres até os braços tocarem suavemente no chão.",
+    "Empurra de volta para cima até esticares os braços."
+   ],
+   "cues": [
+    "Cotovelos a cerca de 45° do tronco.",
+    "Pausa leve com os braços no chão, sem ressaltar."
+   ],
+   "mistakes": [
+    "Bater com os cotovelos no chão.",
+    "Deixar os punhos dobrar para trás."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": "flexoes_joelhos",
+   "progression": "supino_halteres",
+   "default_reps": "10 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "supino_halteres",
+   "name": "Supino com halteres",
+   "group": "peito",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "halteres e banco",
+   "muscles": "Peitoral, tríceps, deltoide anterior",
+   "images": [
+    "img/ex/supino_halteres-0.jpg",
+    "img/ex/supino_halteres-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "6ZIhvCgP9sE",
+   "youtube_title": "(Peito|Chest) Supino horizontal com halteres",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Senta-te no banco com os halteres nas coxas e deita-te levando-os junto ao peito.",
+    "Assenta os pés no chão e junta ligeiramente as omoplatas.",
+    "Empurra os halteres para cima até esticares os braços sobre o peito.",
+    "Desce devagar até os halteres ficarem ao lado do peito e repete."
+   ],
+   "cues": [
+    "Punhos direitos, por cima dos cotovelos.",
+    "Expira a empurrar, inspira a descer."
+   ],
+   "mistakes": [
+    "Descer demasiado e forçar o ombro.",
+    "Tirar as ancas do banco."
+   ],
+   "avoid_if": [
+    "ombro"
+   ],
+   "alternative_if_limited": "supino_chao_halteres",
+   "regression": "supino_chao_halteres",
+   "progression": "supino_inclinado_halteres",
+   "default_reps": "8 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "supino_inclinado_halteres",
+   "name": "Supino inclinado com halteres",
+   "group": "peito",
+   "places": [
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "halteres e banco inclinável",
+   "muscles": "Peitoral superior, deltoide anterior, tríceps",
+   "images": [
+    "img/ex/supino_inclinado_halteres-0.jpg",
+    "img/ex/supino_inclinado_halteres-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "01nIbG027Nc",
+   "youtube_title": "(Peito|Chest) Supino inclinado com halteres",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Regula o banco para 30° a 45° e senta-te com as costas bem apoiadas.",
+    "Leva os halteres à altura dos ombros, palmas para a frente.",
+    "Empurra para cima e ligeiramente para dentro até esticares os braços.",
+    "Desce com controlo até à altura do peito superior."
+   ],
+   "cues": [
+    "Omoplatas encostadas ao banco.",
+    "Inclinação moderada: acima de 45° passa a ser mais ombro."
+   ],
+   "mistakes": [
+    "Banco demasiado inclinado.",
+    "Arquear muito a lombar para empurrar."
+   ],
+   "avoid_if": [
+    "ombro"
+   ],
+   "alternative_if_limited": "supino_maquina",
+   "regression": "supino_halteres",
+   "progression": null,
+   "default_reps": "8 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "aberturas_halteres",
+   "name": "Aberturas com halteres",
+   "group": "peito",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "halteres e banco (ou chão)",
+   "muscles": "Peitoral, deltoide anterior",
+   "images": [
+    "img/ex/aberturas_halteres-0.jpg",
+    "img/ex/aberturas_halteres-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "6qSwM1xM5xc",
+   "youtube_title": "Como fazer o Supino e o Crucifixo com Halter",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Deita-te no banco com os halteres esticados sobre o peito, palmas viradas uma para a outra.",
+    "Dobra ligeiramente os cotovelos e mantém esse ângulo.",
+    "Abre os braços em arco até sentires o peito a esticar, sem passar a linha dos ombros.",
+    "Fecha o arco, como se abraçasses uma árvore, até voltar ao início."
+   ],
+   "cues": [
+    "Usa pesos leves: é um exercício de controlo.",
+    "Os cotovelos ficam sempre ligeiramente dobrados."
+   ],
+   "mistakes": [
+    "Descer demasiado e forçar o ombro.",
+    "Transformar o movimento num supino."
+   ],
+   "avoid_if": [
+    "ombro"
+   ],
+   "alternative_if_limited": "supino_chao_halteres",
+   "regression": "supino_chao_halteres",
+   "progression": null,
+   "default_reps": "10 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "supino_maquina",
+   "name": "Supino na máquina",
+   "group": "peito",
+   "places": [
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "máquina de supino",
+   "muscles": "Peitoral, tríceps, deltoide anterior",
+   "images": [
+    "img/ex/supino_maquina-0.jpg",
+    "img/ex/supino_maquina-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "97BGDU2NtzU",
+   "youtube_title": "(Peito|Chest) Supino sentado na máquina",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Regula o banco para as pegas ficarem à altura do meio do peito.",
+    "Senta-te com as costas encostadas e agarra as pegas.",
+    "Empurra até quase esticares os braços, sem bloquear os cotovelos.",
+    "Volta devagar até sentires um ligeiro alongamento no peito."
+   ],
+   "cues": [
+    "Costas e cabeça sempre no encosto.",
+    "Ombros para baixo, longe das orelhas."
+   ],
+   "mistakes": [
+    "Banco mal regulado (pegas demasiado altas).",
+    "Deixar o peso cair de uma vez."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "supino_halteres",
+   "default_reps": "10 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "remada_halter_unilateral",
+   "name": "Remada unilateral com halter",
+   "group": "costas",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "halter e banco (ou cadeira)",
+   "muscles": "Dorsal, romboides, bíceps, deltoide posterior",
+   "images": [
+    "img/ex/remada_halter_unilateral-0.jpg",
+    "img/ex/remada_halter_unilateral-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "r2Qu8ytw3m0",
+   "youtube_title": "(Costas|Back) Remada individual com haltere",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Apoia a mão e o joelho do mesmo lado num banco (ou a mão numa cadeira, com os pés no chão).",
+    "Segura o halter com o braço esticado, costas direitas e paralelas ao chão.",
+    "Puxa o halter em direção à anca, levando o cotovelo para trás junto ao corpo.",
+    "Desce devagar até esticar o braço e repete. Troca de lado."
+   ],
+   "cues": [
+    "Pensa em levar o cotovelo ao bolso de trás.",
+    "Não rodes o tronco para puxar."
+   ],
+   "mistakes": [
+    "Encolher o ombro em direção à orelha.",
+    "Arredondar as costas."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": "remada_mochila",
+   "progression": "remada_curvada_halteres",
+   "default_reps": "10 a 12 por lado",
+   "is_timed": false
+  },
+  {
+   "id": "remada_mochila",
+   "name": "Remada com mochila",
+   "group": "costas",
+   "places": [
+    "casa_sem"
+   ],
+   "level": 1,
+   "equipment": "mochila com livros ou garrafas, cadeira",
+   "muscles": "Dorsal, romboides, bíceps",
+   "images": [
+    "img/ex/remada_mochila-0.jpg",
+    "img/ex/remada_mochila-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Enche uma mochila com livros ou garrafas de água e fecha-a bem.",
+    "Apoia uma mão no assento de uma cadeira e afasta os pés, costas direitas.",
+    "Puxa a mochila pela alça até à anca, cotovelo junto ao corpo.",
+    "Desce devagar e repete. Troca de lado."
+   ],
+   "cues": [
+    "Aperta a omoplata no topo durante 1 segundo.",
+    "Barriga contraída para proteger a lombar."
+   ],
+   "mistakes": [
+    "Puxar com balanço do tronco.",
+    "Usar uma mochila com alças fracas."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "remada_invertida_mesa",
+   "default_reps": "12 a 15 por lado",
+   "is_timed": false
+  },
+  {
+   "id": "remada_curvada_halteres",
+   "name": "Remada curvada com halteres",
+   "group": "costas",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "halteres",
+   "muscles": "Dorsal, romboides, trapézio médio, bíceps",
+   "images": [
+    "img/ex/remada_curvada_halteres-0.jpg",
+    "img/ex/remada_curvada_halteres-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "TBl6aK2ZzMo",
+   "youtube_title": "(Costas|Back) Remada com halteres",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "De pé, com um halter em cada mão, dobra ligeiramente os joelhos.",
+    "Inclina o tronco à frente a partir da anca até ficar a cerca de 45°, costas direitas.",
+    "Puxa os dois halteres em direção às ancas, juntando as omoplatas.",
+    "Desce com controlo até esticar os braços."
+   ],
+   "cues": [
+    "Coluna neutra: peito aberto e olhar para o chão à tua frente.",
+    "O tronco não sobe enquanto puxas."
+   ],
+   "mistakes": [
+    "Arredondar a lombar.",
+    "Usar impulso das pernas."
+   ],
+   "avoid_if": [
+    "costas"
+   ],
+   "alternative_if_limited": "remada_halter_unilateral",
+   "regression": "remada_halter_unilateral",
+   "progression": null,
+   "default_reps": "8 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "remada_invertida_mesa",
+   "name": "Remada invertida (mesa ou barra)",
+   "group": "costas",
+   "places": [
+    "casa_sem",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "mesa robusta (em casa) ou barra/Smith (ginásio)",
+   "muscles": "Dorsal, romboides, bíceps, core",
+   "images": [
+    "img/ex/remada_invertida_mesa-0.jpg",
+    "img/ex/remada_invertida_mesa-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "VpLubqQiMtk",
+   "youtube_title": "Treinando em casa - Remada invertida",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Deita-te debaixo de uma mesa muito estável e agarra a borda com as duas mãos (no ginásio, usa uma barra à altura da cintura).",
+    "Estica o corpo em linha reta com os calcanhares no chão (ou dobra os joelhos para facilitar).",
+    "Puxa o peito em direção à borda, juntando as omoplatas.",
+    "Desce devagar até esticar os braços."
+   ],
+   "cues": [
+    "Corpo rígido como uma tábua.",
+    "Com joelhos dobrados é mais fácil; pernas esticadas, mais difícil."
+   ],
+   "mistakes": [
+    "Usar uma mesa leve ou de vidro que pode virar.",
+    "Deixar as ancas descair."
+   ],
+   "avoid_if": [
+    "ombro"
+   ],
+   "alternative_if_limited": "remada_mochila",
+   "regression": "remada_mochila",
+   "progression": null,
+   "default_reps": "8 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "superman",
+   "name": "Superman",
+   "group": "costas",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "tapete",
+   "muscles": "Eretores da coluna, glúteos, deltoide posterior",
+   "images": [
+    "img/ex/superman-0.jpg",
+    "img/ex/superman-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "_kY519rZBR4",
+   "youtube_title": "Extensão Lombar no solo (Superman) - Nível I",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Deita-te de barriga para baixo com os braços esticados à frente.",
+    "Contrai os glúteos e levanta ao mesmo tempo braços, peito e pernas uns centímetros.",
+    "Mantém 2 segundos em cima, a olhar para o chão.",
+    "Desce devagar e repete."
+   ],
+   "cues": [
+    "Altura pequena chega: o objetivo é ativar, não dobrar ao máximo.",
+    "Pescoço alinhado, sem levantar o queixo."
+   ],
+   "mistakes": [
+    "Arquear em excesso a lombar.",
+    "Fazer o movimento aos solavancos."
+   ],
+   "avoid_if": [
+    "costas"
+   ],
+   "alternative_if_limited": "remada_mochila",
+   "regression": null,
+   "progression": null,
+   "default_reps": "10 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "puxada_frontal",
+   "name": "Puxada frontal na polia",
+   "group": "costas",
+   "places": [
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "máquina de puxada (polia alta)",
+   "muscles": "Dorsal, bíceps, romboides",
+   "images": [
+    "img/ex/puxada_frontal-0.jpg",
+    "img/ex/puxada_frontal-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "Xn-fIQw08q4",
+   "youtube_title": "Puxada Pela Frente c/ Pegada Aberta - Exercício para Costas",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Regula o apoio das coxas e agarra a barra um pouco mais aberto do que os ombros.",
+    "Inclina o tronco ligeiramente para trás, peito aberto.",
+    "Puxa a barra até à parte de cima do peito, levando os cotovelos para baixo.",
+    "Sobe a barra devagar até esticar os braços."
+   ],
+   "cues": [
+    "Puxa com os cotovelos, não com as mãos.",
+    "Ombros afastados das orelhas."
+   ],
+   "mistakes": [
+    "Puxar a barra por trás da cabeça.",
+    "Balançar o tronco para trás para ajudar."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "elevacoes",
+   "default_reps": "10 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "remada_sentada_cabo",
+   "name": "Remada sentada no cabo",
+   "group": "costas",
+   "places": [
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "polia baixa com triângulo",
+   "muscles": "Dorsal, romboides, trapézio médio, bíceps",
+   "images": [
+    "img/ex/remada_sentada_cabo-0.jpg",
+    "img/ex/remada_sentada_cabo-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "5zvxMuf378g",
+   "youtube_title": "Remada Baixa no Cabo (Seated Cable Row) - Execução Técnica Padrão",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Senta-te com os pés nos apoios e joelhos ligeiramente dobrados.",
+    "Agarra o triângulo com os braços esticados e o tronco direito.",
+    "Puxa até ao umbigo, juntando as omoplatas.",
+    "Volta devagar até esticar os braços, sem arredondar as costas."
+   ],
+   "cues": [
+    "Peito alto durante todo o movimento.",
+    "Pausa de 1 segundo com as omoplatas juntas."
+   ],
+   "mistakes": [
+    "Balançar o tronco para a frente e para trás.",
+    "Encolher os ombros."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "remada_curvada_halteres",
+   "default_reps": "10 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "elevacoes",
+   "name": "Elevações na barra",
+   "group": "costas",
+   "places": [
+    "ginasio"
+   ],
+   "level": 3,
+   "equipment": "barra fixa",
+   "muscles": "Dorsal, bíceps, romboides, core",
+   "images": [
+    "img/ex/elevacoes-0.jpg",
+    "img/ex/elevacoes-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "pw3W32YgIy0",
+   "youtube_title": "Técnica de pul up (barra fixa) para iniciantes e avançados.",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Agarra a barra com as palmas para a frente, um pouco mais aberto do que os ombros.",
+    "Fica pendurado com os braços esticados e a barriga contraída.",
+    "Puxa o corpo até o queixo passar a barra, levando os cotovelos em direção às costelas.",
+    "Desce com controlo até esticar os braços."
+   ],
+   "cues": [
+    "Começa o movimento baixando os ombros.",
+    "Se ainda não consegues, usa a máquina assistida ou elástico."
+   ],
+   "mistakes": [
+    "Balançar as pernas para ganhar impulso.",
+    "Fazer só meia repetição em cima."
+   ],
+   "avoid_if": [
+    "ombro"
+   ],
+   "alternative_if_limited": "puxada_frontal",
+   "regression": "puxada_frontal",
+   "progression": null,
+   "default_reps": "5 a 8",
+   "is_timed": false
+  },
+  {
+   "id": "press_ombros_halteres",
+   "name": "Press de ombros com halteres",
+   "group": "ombro",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "halteres (sentado ou em pé)",
+   "muscles": "Deltoide anterior e médio, tríceps",
+   "images": [
+    "img/ex/press_ombros_halteres-0.jpg",
+    "img/ex/press_ombros_halteres-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "IDOZyXHq7aI",
+   "youtube_title": "DESENVOLVIMENTO COM HALTERES SENTADO (DETALHES)",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Senta-te com as costas apoiadas e os halteres à altura dos ombros, palmas para a frente.",
+    "Contrai a barriga e mantém os pés firmes no chão.",
+    "Empurra os halteres para cima até quase se tocarem por cima da cabeça.",
+    "Desce devagar até à altura das orelhas."
+   ],
+   "cues": [
+    "Cotovelos ligeiramente à frente do corpo, não totalmente abertos.",
+    "Não arqueies a lombar."
+   ],
+   "mistakes": [
+    "Inclinar o tronco para trás para empurrar.",
+    "Bater os halteres em cima."
+   ],
+   "avoid_if": [
+    "ombro"
+   ],
+   "alternative_if_limited": "elevacoes_laterais",
+   "regression": "press_ombros_mochila",
+   "progression": null,
+   "default_reps": "8 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "press_ombros_mochila",
+   "name": "Press de ombros com mochila",
+   "group": "ombro",
+   "places": [
+    "casa_sem"
+   ],
+   "level": 1,
+   "equipment": "mochila com peso",
+   "muscles": "Deltoide anterior e médio, tríceps",
+   "images": [],
+   "img_source": null,
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Senta-te numa cadeira com as costas direitas e segura a mochila pelas laterais, à altura do queixo.",
+    "Contrai a barriga.",
+    "Empurra a mochila por cima da cabeça até esticares os braços.",
+    "Desce devagar até à altura do queixo."
+   ],
+   "cues": [
+    "Mochila bem fechada e com o peso arrumado no fundo.",
+    "Costelas para baixo, sem arquear."
+   ],
+   "mistakes": [
+    "Arquear a lombar.",
+    "Deixar a mochila cair à frente da cara."
+   ],
+   "avoid_if": [
+    "ombro"
+   ],
+   "alternative_if_limited": "elevacoes_y_t",
+   "regression": null,
+   "progression": "flexoes_pike",
+   "default_reps": "10 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "flexoes_pike",
+   "name": "Flexões em pico (pike)",
+   "group": "ombro",
+   "places": [
+    "casa_sem",
+    "casa_halteres"
+   ],
+   "level": 2,
+   "equipment": "peso corporal",
+   "muscles": "Deltoide anterior e médio, tríceps, trapézio",
+   "images": [],
+   "img_source": null,
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Põe-te em posição de flexão e leva as ancas para cima, formando um V invertido.",
+    "Mãos à largura dos ombros, cabeça entre os braços.",
+    "Dobra os cotovelos e leva o topo da cabeça em direção ao chão, à frente das mãos.",
+    "Empurra de volta até esticares os braços."
+   ],
+   "cues": [
+    "Quanto mais perto os pés estiverem das mãos, mais difícil.",
+    "Desce devagar e controla a cabeça."
+   ],
+   "mistakes": [
+    "Transformar o movimento numa flexão normal (ancas a descer).",
+    "Abrir demasiado os cotovelos."
+   ],
+   "avoid_if": [
+    "ombro",
+    "punho"
+   ],
+   "alternative_if_limited": "elevacoes_y_t",
+   "regression": "press_ombros_mochila",
+   "progression": null,
+   "default_reps": "6 a 10",
+   "is_timed": false
+  },
+  {
+   "id": "elevacoes_y_t",
+   "name": "Elevações em Y e T deitado",
+   "group": "ombro",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "tapete",
+   "muscles": "Deltoide posterior, trapézio médio e inferior, romboides",
+   "images": [],
+   "img_source": null,
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Deita-te de barriga para baixo com a testa apoiada numa toalha dobrada.",
+    "Estica os braços em Y (diagonal acima da cabeça), polegares para cima.",
+    "Levanta os braços uns centímetros, juntando as omoplatas, e desce. Faz as repetições.",
+    "Repete com os braços abertos em T (para os lados)."
+   ],
+   "cues": [
+    "Movimento pequeno e lento.",
+    "Ombros afastados das orelhas."
+   ],
+   "mistakes": [
+    "Levantar a cabeça e o peito em vez dos braços.",
+    "Usar balanço."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "aberturas_invertidas",
+   "default_reps": "8 a 10 de cada",
+   "is_timed": false
+  },
+  {
+   "id": "elevacoes_laterais",
+   "name": "Elevações laterais com halteres",
+   "group": "ombro",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "halteres leves",
+   "muscles": "Deltoide médio",
+   "images": [
+    "img/ex/elevacoes_laterais-0.jpg",
+    "img/ex/elevacoes_laterais-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "gURBTU9VSJg",
+   "youtube_title": "Como fazer a elevação lateral com halteres",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "De pé, halteres ao lado do corpo e cotovelos ligeiramente dobrados.",
+    "Inclina o tronco um pouco à frente e contrai a barriga.",
+    "Levanta os braços para os lados até à altura dos ombros.",
+    "Desce devagar em 2 a 3 segundos."
+   ],
+   "cues": [
+    "Leva os cotovelos para fora, não as mãos para cima.",
+    "Peso leve: técnica antes de carga."
+   ],
+   "mistakes": [
+    "Encolher os ombros (trapézio a fazer o trabalho).",
+    "Balançar o corpo."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "12 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "aberturas_invertidas",
+   "name": "Aberturas invertidas (deltoide posterior)",
+   "group": "ombro",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "halteres leves e banco ou cadeira",
+   "muscles": "Deltoide posterior, romboides, trapézio médio",
+   "images": [
+    "img/ex/aberturas_invertidas-0.jpg",
+    "img/ex/aberturas_invertidas-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "-riiVfD9Qw4",
+   "youtube_title": "Crucifixo Invertido com Halteres",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Senta-te na ponta do banco e inclina o tronco à frente, com o peito perto das coxas.",
+    "Segura os halteres por baixo das pernas, palmas viradas uma para a outra.",
+    "Abre os braços para os lados, cotovelos ligeiramente dobrados, até à altura dos ombros.",
+    "Desce devagar."
+   ],
+   "cues": [
+    "Junta as omoplatas no topo.",
+    "Pescoço relaxado, olhar para o chão."
+   ],
+   "mistakes": [
+    "Usar pesos demasiado pesados e balançar.",
+    "Levantar o tronco durante o movimento."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": "elevacoes_y_t",
+   "progression": null,
+   "default_reps": "12 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "face_pull",
+   "name": "Face pull na polia",
+   "group": "ombro",
+   "places": [
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "polia alta com corda",
+   "muscles": "Deltoide posterior, trapézio médio, rotadores externos",
+   "images": [
+    "img/ex/face_pull-0.jpg",
+    "img/ex/face_pull-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "9nXPH5VHc3c",
+   "youtube_title": "Face pulls na polia c/ corda",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Coloca a polia à altura da cara com a corda.",
+    "Agarra as pontas da corda com as palmas para baixo e recua um passo.",
+    "Puxa a corda em direção à cara, abrindo as mãos para os lados das orelhas.",
+    "Volta devagar até esticar os braços."
+   ],
+   "cues": [
+    "Cotovelos altos, à altura dos ombros.",
+    "Termina como se mostrasses os bíceps."
+   ],
+   "mistakes": [
+    "Usar demasiado peso e inclinar o corpo para trás.",
+    "Puxar para o pescoço em vez da cara."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "12 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "curl_halteres",
+   "name": "Curl de bíceps com halteres",
+   "group": "biceps",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "halteres",
+   "muscles": "Bíceps, braquial",
+   "images": [
+    "img/ex/curl_halteres-0.jpg",
+    "img/ex/curl_halteres-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "wSTb9m9aZqg",
+   "youtube_title": "(Bíceps|Biceps) Curls em pé (halteres)",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "De pé, halteres ao lado do corpo com as palmas para a frente.",
+    "Cotovelos colados ao tronco.",
+    "Dobra os cotovelos e sobe os halteres até aos ombros.",
+    "Desce devagar até esticar os braços."
+   ],
+   "cues": [
+    "Só os antebraços se mexem.",
+    "Desce em 2 a 3 segundos."
+   ],
+   "mistakes": [
+    "Balançar o corpo para levantar o peso.",
+    "Levar os cotovelos para a frente."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "curl_concentrado",
+   "default_reps": "10 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "curl_martelo",
+   "name": "Curl martelo",
+   "group": "biceps",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "halteres",
+   "muscles": "Braquial, braquiorradial, bíceps",
+   "images": [
+    "img/ex/curl_martelo-0.jpg",
+    "img/ex/curl_martelo-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "IUMDz5BQgCE",
+   "youtube_title": "(Bíceps|Biceps) Curl martelo sentado (halteres)",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Segura os halteres ao lado do corpo com as palmas viradas uma para a outra.",
+    "Cotovelos junto ao tronco.",
+    "Sobe os halteres até aos ombros, mantendo a pega neutra.",
+    "Desce com controlo."
+   ],
+   "cues": [
+    "Punhos firmes e direitos.",
+    "Podes alternar braços para mais controlo."
+   ],
+   "mistakes": [
+    "Usar impulso das costas.",
+    "Subir os ombros."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "10 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "curl_concentrado",
+   "name": "Curl concentrado",
+   "group": "biceps",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "halter e banco ou cadeira",
+   "muscles": "Bíceps",
+   "images": [
+    "img/ex/curl_concentrado-0.jpg",
+    "img/ex/curl_concentrado-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "9dN27nvpNoY",
+   "youtube_title": "Rosca concentrada - Personal Trainer: Bruna Rocha @personalbruna",
+   "youtube_channel": "Bruna Rocha (@personalbruna)",
+   "youtube_lang": "pt",
+   "steps": [
+    "Senta-te com as pernas afastadas e apoia o cotovelo na parte de dentro da coxa.",
+    "Deixa o braço esticado com o halter, palma para cima.",
+    "Sobe o halter até ao ombro, apertando o bíceps.",
+    "Desce devagar até esticar. Troca de braço."
+   ],
+   "cues": [
+    "O cotovelo não sai da coxa.",
+    "Aperta 1 segundo em cima."
+   ],
+   "mistakes": [
+    "Rodar o tronco para ajudar.",
+    "Não esticar o braço em baixo."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": "curl_halteres",
+   "progression": null,
+   "default_reps": "10 a 12 por braço",
+   "is_timed": false
+  },
+  {
+   "id": "curl_mochila",
+   "name": "Curl com mochila",
+   "group": "biceps",
+   "places": [
+    "casa_sem"
+   ],
+   "level": 1,
+   "equipment": "mochila com peso",
+   "muscles": "Bíceps, braquial",
+   "images": [],
+   "img_source": null,
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Segura a mochila pela alça de cima (ou com as duas mãos por baixo), braços esticados.",
+    "Cotovelos colados ao tronco.",
+    "Dobra os cotovelos e sobe a mochila até ao peito.",
+    "Desce devagar."
+   ],
+   "cues": [
+    "Ajusta o peso com livros ou garrafas.",
+    "Desce em 3 segundos para tornar mais difícil."
+   ],
+   "mistakes": [
+    "Balançar a mochila.",
+    "Inclinar o tronco para trás."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": "curl_toalha",
+   "progression": "remada_invertida_supinada",
+   "default_reps": "12 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "curl_toalha",
+   "name": "Curl com toalha e resistência da perna",
+   "group": "biceps",
+   "places": [
+    "casa_sem"
+   ],
+   "level": 1,
+   "equipment": "toalha e cadeira",
+   "muscles": "Bíceps, braquial",
+   "images": [],
+   "img_source": null,
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Senta-te numa cadeira e passa uma toalha por baixo de um pé.",
+    "Agarra as pontas da toalha com as palmas para cima, cotovelos junto ao corpo.",
+    "Puxa com os braços enquanto a perna faz força para baixo, criando resistência.",
+    "Controla a descida com a perna a puxar a toalha de volta."
+   ],
+   "cues": [
+    "Doseia a resistência com a perna: deve custar mas deixar o movimento fluir.",
+    "Movimento lento, 3 s a subir e 3 s a descer."
+   ],
+   "mistakes": [
+    "Resistência tão forte que o braço deixa de se mexer.",
+    "Arredondar as costas."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "curl_mochila",
+   "default_reps": "8 a 10",
+   "is_timed": false
+  },
+  {
+   "id": "remada_invertida_supinada",
+   "name": "Remada invertida com pega supinada",
+   "group": "biceps",
+   "places": [
+    "casa_sem",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "mesa robusta ou barra",
+   "muscles": "Bíceps, dorsal, romboides",
+   "images": [
+    "img/ex/remada_invertida_supinada-0.jpg",
+    "img/ex/remada_invertida_supinada-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Debaixo de uma mesa muito estável (ou barra baixa), agarra com as palmas viradas para ti.",
+    "Corpo em linha reta, calcanhares no chão (ou joelhos dobrados para facilitar).",
+    "Puxa o peito até à borda, mantendo os cotovelos junto ao corpo.",
+    "Desce devagar."
+   ],
+   "cues": [
+    "Pega estreita para dar mais trabalho aos bíceps.",
+    "Corpo rígido."
+   ],
+   "mistakes": [
+    "Mesa instável.",
+    "Ancas a descair."
+   ],
+   "avoid_if": [
+    "ombro"
+   ],
+   "alternative_if_limited": "curl_mochila",
+   "regression": "curl_mochila",
+   "progression": null,
+   "default_reps": "8 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "fundos_cadeira",
+   "name": "Fundos de tríceps na cadeira",
+   "group": "triceps",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "cadeira estável ou banco",
+   "muscles": "Tríceps, peitoral, deltoide anterior",
+   "images": [
+    "img/ex/fundos_cadeira-0.jpg",
+    "img/ex/fundos_cadeira-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "gAvstToO_hg",
+   "youtube_title": "Tríceps na Cadeira ou Chair Dips",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Senta-te na borda de uma cadeira encostada à parede e apoia as mãos ao lado das ancas.",
+    "Avança as ancas para fora da cadeira, joelhos dobrados e pés no chão.",
+    "Dobra os cotovelos para trás e desce até os braços fazerem cerca de 90°.",
+    "Empurra até esticares os braços."
+   ],
+   "cues": [
+    "Costas perto da cadeira.",
+    "Não desças abaixo de 90° nos cotovelos."
+   ],
+   "mistakes": [
+    "Descer demasiado e forçar a frente do ombro.",
+    "Abrir os cotovelos para os lados."
+   ],
+   "avoid_if": [
+    "ombro",
+    "punho"
+   ],
+   "alternative_if_limited": "kickback_triceps",
+   "regression": "flexoes_inclinadas_fechadas",
+   "progression": null,
+   "default_reps": "8 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "flexoes_inclinadas_fechadas",
+   "name": "Flexões inclinadas de mãos juntas",
+   "group": "triceps",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "mesa estável ou banco",
+   "muscles": "Tríceps, peitoral",
+   "images": [
+    "img/ex/flexoes_inclinadas_fechadas-0.jpg",
+    "img/ex/flexoes_inclinadas_fechadas-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Apoia as mãos na borda de uma mesa firme, à largura dos ombros ou mais juntas.",
+    "Afasta os pés até o corpo ficar em linha reta.",
+    "Desce o peito com os cotovelos a roçar o tronco.",
+    "Empurra até esticares os braços."
+   ],
+   "cues": [
+    "Cotovelos sempre colados ao corpo.",
+    "Mais alto = mais fácil."
+   ],
+   "mistakes": [
+    "Abrir os cotovelos.",
+    "Deixar as ancas descair."
+   ],
+   "avoid_if": [
+    "punho"
+   ],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "flexoes_fechadas",
+   "default_reps": "10 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "flexoes_fechadas",
+   "name": "Flexões fechadas (tríceps)",
+   "group": "triceps",
+   "places": [
+    "casa_sem",
+    "casa_halteres"
+   ],
+   "level": 2,
+   "equipment": "peso corporal",
+   "muscles": "Tríceps, peitoral, core",
+   "images": [
+    "img/ex/flexoes_fechadas-0.jpg",
+    "img/ex/flexoes_fechadas-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "K8wviuALXFM",
+   "youtube_title": "L&L Personal 360 (Treino de Tríceps) - Execução Flexões Fechadas",
+   "youtube_channel": "L&L Personal 360",
+   "youtube_lang": "pt",
+   "steps": [
+    "Em posição de flexão, coloca as mãos por baixo dos ombros.",
+    "Contrai a barriga e os glúteos.",
+    "Desce com os cotovelos colados ao tronco, a apontar para trás.",
+    "Empurra até esticares os braços."
+   ],
+   "cues": [
+    "Se custar muito, apoia os joelhos.",
+    "Cotovelos para trás, não para fora."
+   ],
+   "mistakes": [
+    "Juntar demasiado as mãos e forçar os punhos.",
+    "Lombar a descair."
+   ],
+   "avoid_if": [
+    "punho",
+    "ombro"
+   ],
+   "alternative_if_limited": "kickback_triceps",
+   "regression": "flexoes_inclinadas_fechadas",
+   "progression": null,
+   "default_reps": "6 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "extensao_triceps_cabeca",
+   "name": "Extensão de tríceps por cima da cabeça",
+   "group": "triceps",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "um halter",
+   "muscles": "Tríceps (porção longa)",
+   "images": [
+    "img/ex/extensao_triceps_cabeca-0.jpg",
+    "img/ex/extensao_triceps_cabeca-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "gB-QMYMlHLs",
+   "youtube_title": "Tríceps Francês com Halter Bilateral",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Sentado ou de pé, segura um halter com as duas mãos por cima da cabeça.",
+    "Mantém os cotovelos a apontar para a frente e perto da cabeça.",
+    "Dobra os cotovelos e desce o halter atrás da cabeça.",
+    "Estica os braços de volta para cima."
+   ],
+   "cues": [
+    "Só os antebraços se mexem.",
+    "Barriga contraída para não arquear."
+   ],
+   "mistakes": [
+    "Abrir os cotovelos para os lados.",
+    "Arquear a lombar."
+   ],
+   "avoid_if": [
+    "ombro"
+   ],
+   "alternative_if_limited": "kickback_triceps",
+   "regression": "kickback_triceps",
+   "progression": null,
+   "default_reps": "10 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "kickback_triceps",
+   "name": "Kickback de tríceps com halter",
+   "group": "triceps",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "halter e banco ou cadeira",
+   "muscles": "Tríceps",
+   "images": [
+    "img/ex/kickback_triceps-0.jpg",
+    "img/ex/kickback_triceps-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "6nfuyMCEsQs",
+   "youtube_title": "Tríceps Coice com Halteres",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Apoia uma mão e um joelho no banco, costas direitas.",
+    "Com o halter na outra mão, sobe o cotovelo até ao lado do tronco (braço paralelo ao chão).",
+    "Estica o braço para trás até ficar em linha reta.",
+    "Volta a dobrar devagar sem mexer o braço. Troca de lado."
+   ],
+   "cues": [
+    "O braço fica parado, só o antebraço se mexe.",
+    "Aperta 1 segundo com o braço esticado."
+   ],
+   "mistakes": [
+    "Balançar o halter.",
+    "Deixar o cotovelo descer."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "12 a 15 por braço",
+   "is_timed": false
+  },
+  {
+   "id": "triceps_polia",
+   "name": "Extensão de tríceps na polia (corda)",
+   "group": "triceps",
+   "places": [
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "polia alta com corda",
+   "muscles": "Tríceps",
+   "images": [
+    "img/ex/triceps_polia-0.jpg",
+    "img/ex/triceps_polia-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "9no0gaiGiV0",
+   "youtube_title": "(Tríceps|Triceps) Extensão com corda",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "De frente para a polia alta, agarra a corda com as palmas viradas uma para a outra.",
+    "Cotovelos colados ao tronco, ligeira inclinação à frente.",
+    "Empurra a corda para baixo até esticar os braços, afastando as pontas no fim.",
+    "Sobe devagar até os antebraços ficarem paralelos ao chão."
+   ],
+   "cues": [
+    "Cotovelos fixos ao lado do corpo.",
+    "Ombros para baixo."
+   ],
+   "mistakes": [
+    "Usar o peso do corpo para empurrar.",
+    "Deixar os cotovelos subir."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "10 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "agachamento_cadeira",
+   "name": "Agachamento à cadeira (sentar e levantar)",
+   "group": "quad",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "cadeira estável (opcional: halteres)",
+   "muscles": "Quadríceps, glúteos",
+   "images": [
+    "img/ex/agachamento_cadeira-0.jpg",
+    "img/ex/agachamento_cadeira-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "OChfJEp53QI",
+   "youtube_title": "Exercício de sentar e levantar da cadeira .",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Fica de pé à frente de uma cadeira encostada à parede, pés à largura das ancas.",
+    "Leva as ancas para trás e desce até tocares levemente no assento.",
+    "Sem relaxar, empurra o chão com os pés inteiros e levanta-te.",
+    "Estica as ancas em cima, apertando os glúteos."
+   ],
+   "cues": [
+    "Joelhos na direção dos pés.",
+    "Braços à frente ajudam no equilíbrio."
+   ],
+   "mistakes": [
+    "Deixar-se cair na cadeira.",
+    "Joelhos a fugir para dentro."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "agachamento_peso_corporal",
+   "default_reps": "10 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "agachamento_peso_corporal",
+   "name": "Agachamento com peso corporal",
+   "group": "quad",
+   "places": [
+    "casa_sem",
+    "casa_halteres"
+   ],
+   "level": 1,
+   "equipment": "peso corporal",
+   "muscles": "Quadríceps, glúteos, adutores",
+   "images": [
+    "img/ex/agachamento_peso_corporal-0.jpg",
+    "img/ex/agachamento_peso_corporal-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "8VBBA7meLGE",
+   "youtube_title": "Agachamento - SOLINCA FITNESS CHANNEL",
+   "youtube_channel": "Solinca Fitness Channel",
+   "youtube_lang": "pt",
+   "steps": [
+    "Pés à largura dos ombros, pontas ligeiramente para fora.",
+    "Leva as ancas para trás e para baixo, como se te fosses sentar.",
+    "Desce até as coxas ficarem paralelas ao chão (ou até onde controlares).",
+    "Empurra o chão e sobe até ficares direito."
+   ],
+   "cues": [
+    "Calcanhares sempre no chão.",
+    "Peito aberto e costas direitas."
+   ],
+   "mistakes": [
+    "Joelhos a fechar para dentro.",
+    "Levantar os calcanhares."
+   ],
+   "avoid_if": [
+    "joelho"
+   ],
+   "alternative_if_limited": "agachamento_cadeira",
+   "regression": "agachamento_cadeira",
+   "progression": "agachamento_goblet",
+   "default_reps": "12 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "agachamento_goblet",
+   "name": "Agachamento goblet",
+   "group": "quad",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "um halter ou kettlebell",
+   "muscles": "Quadríceps, glúteos, core",
+   "images": [
+    "img/ex/agachamento_goblet-0.jpg",
+    "img/ex/agachamento_goblet-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "ge1vdJRP0UA",
+   "youtube_title": "COMO FAZER AGACHAMENTO GOBLET (Agachamento frontal) - Fisioprev",
+   "youtube_channel": "Fisioprev",
+   "youtube_lang": "pt",
+   "steps": [
+    "Segura um halter na vertical junto ao peito, com as duas mãos.",
+    "Pés à largura dos ombros, pontas ligeiramente para fora.",
+    "Desce entre as pernas, mantendo o tronco o mais direito possível.",
+    "Sobe empurrando o chão com os pés inteiros."
+   ],
+   "cues": [
+    "Cotovelos por dentro dos joelhos em baixo.",
+    "Peso junto ao corpo."
+   ],
+   "mistakes": [
+    "Arredondar as costas em baixo.",
+    "Calcanhares a levantar."
+   ],
+   "avoid_if": [
+    "joelho"
+   ],
+   "alternative_if_limited": "agachamento_cadeira",
+   "regression": "agachamento_peso_corporal",
+   "progression": "agachamento_bulgaro",
+   "default_reps": "10 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "afundo_alternado",
+   "name": "Afundo alternado",
+   "group": "quad",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "peso corporal (opcional: halteres)",
+   "muscles": "Quadríceps, glúteos, isquiotibiais",
+   "images": [
+    "img/ex/afundo_alternado-0.jpg",
+    "img/ex/afundo_alternado-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "YN0wYRTOl4g",
+   "youtube_title": "Lunge - SOLINCA FITNESS CHANNEL",
+   "youtube_channel": "Solinca Fitness Channel",
+   "youtube_lang": "pt",
+   "steps": [
+    "De pé, mãos na cintura e pés à largura das ancas.",
+    "Dá um passo largo à frente e desce até os dois joelhos ficarem a cerca de 90°.",
+    "Empurra com o pé da frente para voltares à posição inicial.",
+    "Alterna as pernas."
+   ],
+   "cues": [
+    "Tronco direito, peso no calcanhar da frente.",
+    "Joelho de trás desce em direção ao chão."
+   ],
+   "mistakes": [
+    "Passo curto demais (joelho muito à frente).",
+    "Joelho da frente a fugir para dentro."
+   ],
+   "avoid_if": [
+    "joelho"
+   ],
+   "alternative_if_limited": "afundo_atras",
+   "regression": "afundo_atras",
+   "progression": "agachamento_bulgaro",
+   "default_reps": "8 a 10 por perna",
+   "is_timed": false
+  },
+  {
+   "id": "afundo_atras",
+   "name": "Afundo à retaguarda",
+   "group": "quad",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "peso corporal (opcional: halteres)",
+   "muscles": "Quadríceps, glúteos",
+   "images": [
+    "img/ex/afundo_atras-0.jpg",
+    "img/ex/afundo_atras-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "De pé, com ou sem halteres, pés à largura das ancas.",
+    "Dá um passo atrás e desce até o joelho de trás quase tocar no chão.",
+    "Empurra com o pé da frente para voltar à posição inicial.",
+    "Alterna ou faz todas as repetições de um lado."
+   ],
+   "cues": [
+    "Mais suave para os joelhos do que o afundo à frente.",
+    "Apoia uma mão numa parede se precisares de equilíbrio."
+   ],
+   "mistakes": [
+    "Tronco a cair à frente.",
+    "Passo muito curto."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": "agachamento_cadeira",
+   "progression": "afundo_alternado",
+   "default_reps": "8 a 10 por perna",
+   "is_timed": false
+  },
+  {
+   "id": "agachamento_bulgaro",
+   "name": "Agachamento búlgaro",
+   "group": "quad",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 3,
+   "equipment": "cadeira ou banco (opcional: halteres)",
+   "muscles": "Quadríceps, glúteos",
+   "images": [
+    "img/ex/agachamento_bulgaro-0.jpg",
+    "img/ex/agachamento_bulgaro-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "GtHuZtGTLrU",
+   "youtube_title": "Agachamento Búlgaro com apoio na cadeira",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Fica de costas para uma cadeira estável e apoia o peito de um pé no assento.",
+    "Afasta o pé da frente cerca de um passo grande.",
+    "Desce até a coxa da frente ficar quase paralela ao chão.",
+    "Sobe empurrando com o calcanhar da frente. Troca de perna."
+   ],
+   "cues": [
+    "Tronco ligeiramente inclinado à frente para mais glúteo.",
+    "Começa sem peso até dominares o equilíbrio."
+   ],
+   "mistakes": [
+    "Pé da frente demasiado perto da cadeira.",
+    "Joelho a fugir para dentro."
+   ],
+   "avoid_if": [
+    "joelho",
+    "anca"
+   ],
+   "alternative_if_limited": "afundo_atras",
+   "regression": "afundo_alternado",
+   "progression": null,
+   "default_reps": "8 a 10 por perna",
+   "is_timed": false
+  },
+  {
+   "id": "step_up",
+   "name": "Subida ao banco (step-up)",
+   "group": "quad",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "degrau, banco ou caixa estável (opcional: halteres)",
+   "muscles": "Quadríceps, glúteos",
+   "images": [
+    "img/ex/step_up-0.jpg",
+    "img/ex/step_up-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "66WViRO93qs",
+   "youtube_title": "Step up com halteres - Solinca Fitness Channel",
+   "youtube_channel": "Solinca Fitness Channel",
+   "youtube_lang": "pt",
+   "steps": [
+    "Fica de frente para um degrau ou banco estável (à altura do joelho ou mais baixo).",
+    "Põe o pé inteiro em cima.",
+    "Empurra com a perna de cima até ficares de pé no banco, sem impulso da perna de baixo.",
+    "Desce devagar com a mesma perna. Alterna ou troca no fim."
+   ],
+   "cues": [
+    "Em casa usa um degrau da escada, nunca uma cadeira com rodas.",
+    "Tronco ligeiramente à frente."
+   ],
+   "mistakes": [
+    "Impulsionar com a perna de baixo.",
+    "Superfície instável ou demasiado alta."
+   ],
+   "avoid_if": [
+    "joelho"
+   ],
+   "alternative_if_limited": "agachamento_cadeira",
+   "regression": "agachamento_cadeira",
+   "progression": "agachamento_bulgaro",
+   "default_reps": "8 a 10 por perna",
+   "is_timed": false
+  },
+  {
+   "id": "prensa",
+   "name": "Prensa de pernas",
+   "group": "quad",
+   "places": [
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "máquina de prensa",
+   "muscles": "Quadríceps, glúteos, isquiotibiais",
+   "images": [
+    "img/ex/prensa-0.jpg",
+    "img/ex/prensa-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "HIN899EE788",
+   "youtube_title": "LEG PRESS 45°: Como Fazer Corretamente e Ativar Mais Coxas e Glúteos",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Senta-te com as costas e a cabeça bem apoiadas.",
+    "Coloca os pés no meio da plataforma, à largura dos ombros.",
+    "Destrava e desce a plataforma até os joelhos fazerem cerca de 90°.",
+    "Empurra até quase esticar as pernas, sem bloquear os joelhos."
+   ],
+   "cues": [
+    "A lombar não sai do encosto.",
+    "Joelhos alinhados com os pés."
+   ],
+   "mistakes": [
+    "Descer tanto que as ancas levantam do banco.",
+    "Bloquear os joelhos em cima."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "agachamento_barra",
+   "default_reps": "10 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "agachamento_barra",
+   "name": "Agachamento com barra",
+   "group": "quad",
+   "places": [
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "barra e rack com seguranças",
+   "muscles": "Quadríceps, glúteos, adutores, core",
+   "images": [
+    "img/ex/agachamento_barra-0.jpg",
+    "img/ex/agachamento_barra-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "rM6SDUdl9fs",
+   "youtube_title": "Agachamento livre com barra - Como fazer corretamente",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Coloca a barra no rack à altura do peito e as seguranças um pouco abaixo da tua posição mais baixa.",
+    "Apoia a barra nos trapézios, tira-a do rack e recua dois passos.",
+    "Inspira, contrai a barriga e desce com as ancas para trás e para baixo.",
+    "Sobe empurrando o chão, mantendo o peito aberto."
+   ],
+   "cues": [
+    "Começa só com a barra.",
+    "Joelhos na direção dos pés."
+   ],
+   "mistakes": [
+    "Arredondar a lombar em baixo.",
+    "Treinar sem seguranças."
+   ],
+   "avoid_if": [
+    "joelho",
+    "costas"
+   ],
+   "alternative_if_limited": "prensa",
+   "regression": "agachamento_goblet",
+   "progression": null,
+   "default_reps": "6 a 10",
+   "is_timed": false
+  },
+  {
+   "id": "agachamento_isometrico_parede",
+   "name": "Agachamento isométrico na parede",
+   "group": "quad",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "parede",
+   "muscles": "Quadríceps, glúteos",
+   "images": [],
+   "img_source": null,
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Encosta as costas a uma parede e afasta os pés cerca de um passo.",
+    "Desliza para baixo até os joelhos ficarem entre 60° e 90°.",
+    "Mantém a posição a respirar normalmente.",
+    "Sobe devagar no fim do tempo."
+   ],
+   "cues": [
+    "Joelhos por cima dos tornozelos, não à frente.",
+    "Com dor no joelho, desce menos."
+   ],
+   "mistakes": [
+    "Prender a respiração.",
+    "Empurrar com as mãos nas coxas."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "agachamento_peso_corporal",
+   "default_reps": "20 a 45 s",
+   "is_timed": true
+  },
+  {
+   "id": "ponte_gluteos",
+   "name": "Ponte de glúteos",
+   "group": "post",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "tapete (opcional: halter na anca)",
+   "muscles": "Glúteos, isquiotibiais",
+   "images": [
+    "img/ex/ponte_gluteos-0.jpg",
+    "img/ex/ponte_gluteos-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "7wcZnLOojWc",
+   "youtube_title": "COMO FAZER ELEVAÇÃO DE QUADRIL EM CASA - TREINO PARA GLÚTEOS.",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Deita-te de costas, joelhos dobrados e pés no chão à largura das ancas.",
+    "Braços ao lado do corpo.",
+    "Empurra com os calcanhares e sobe as ancas até o corpo ficar em linha reta dos ombros aos joelhos.",
+    "Aperta os glúteos 2 segundos e desce devagar."
+   ],
+   "cues": [
+    "Força nos calcanhares.",
+    "Costelas para baixo, sem arquear a lombar no topo."
+   ],
+   "mistakes": [
+    "Subir demais e arquear as costas.",
+    "Empurrar com as pontas dos pés."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "ponte_unilateral",
+   "default_reps": "12 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "ponte_unilateral",
+   "name": "Ponte de glúteos unilateral",
+   "group": "post",
+   "places": [
+    "casa_sem",
+    "casa_halteres"
+   ],
+   "level": 2,
+   "equipment": "tapete",
+   "muscles": "Glúteos, isquiotibiais",
+   "images": [
+    "img/ex/ponte_unilateral-0.jpg",
+    "img/ex/ponte_unilateral-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "a2RAYuTW478",
+   "youtube_title": "Hip raise com uma perna - Solinca Fitness Channel",
+   "youtube_channel": "Solinca Fitness Channel",
+   "youtube_lang": "pt",
+   "steps": [
+    "Deita-te de costas com um pé no chão e a outra perna esticada no ar.",
+    "Empurra com o calcanhar de apoio e sobe as ancas.",
+    "Mantém as ancas niveladas, sem rodar.",
+    "Desce devagar. Troca de lado."
+   ],
+   "cues": [
+    "Aperta o glúteo da perna de apoio no topo.",
+    "Braços no chão para estabilizar."
+   ],
+   "mistakes": [
+    "Ancas a inclinar para um lado.",
+    "Arquear a lombar."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": "ponte_gluteos",
+   "progression": "hip_thrust",
+   "default_reps": "10 a 12 por perna",
+   "is_timed": false
+  },
+  {
+   "id": "pontape_gluteo",
+   "name": "Coice de glúteo em quatro apoios",
+   "group": "post",
+   "places": [
+    "casa_sem",
+    "casa_halteres"
+   ],
+   "level": 1,
+   "equipment": "tapete",
+   "muscles": "Glúteos",
+   "images": [
+    "img/ex/pontape_gluteo-0.jpg",
+    "img/ex/pontape_gluteo-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Põe-te em quatro apoios: mãos por baixo dos ombros, joelhos por baixo das ancas.",
+    "Contrai a barriga.",
+    "Leva um pé em direção ao teto, com o joelho dobrado a 90°, até a coxa ficar alinhada com o tronco.",
+    "Desce devagar sem pousar. Troca de lado."
+   ],
+   "cues": [
+    "A lombar não se mexe: só a anca trabalha.",
+    "Aperta o glúteo no topo."
+   ],
+   "mistakes": [
+    "Arquear as costas para subir mais.",
+    "Rodar a anca."
+   ],
+   "avoid_if": [
+    "punho"
+   ],
+   "alternative_if_limited": "ponte_gluteos",
+   "regression": null,
+   "progression": "ponte_unilateral",
+   "default_reps": "12 a 15 por perna",
+   "is_timed": false
+  },
+  {
+   "id": "peso_morto_romeno_halteres",
+   "name": "Peso morto romeno com halteres",
+   "group": "post",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "halteres",
+   "muscles": "Isquiotibiais, glúteos, eretores da coluna",
+   "images": [
+    "img/ex/peso_morto_romeno_halteres-0.jpg",
+    "img/ex/peso_morto_romeno_halteres-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "VivMQCl5Rwc",
+   "youtube_title": "(Isquiotibiais|Hamstrings) Peso morto romeno (Halteres)",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "De pé, halteres à frente das coxas e joelhos ligeiramente dobrados.",
+    "Leva as ancas para trás, deixando os halteres descer junto às pernas, costas direitas.",
+    "Desce até sentires a parte de trás das coxas a esticar (normalmente a meio da canela).",
+    "Sobe empurrando as ancas para a frente e aperta os glúteos."
+   ],
+   "cues": [
+    "É uma dobradiça da anca, não um agachamento.",
+    "Halteres sempre a roçar as pernas."
+   ],
+   "mistakes": [
+    "Arredondar as costas para descer mais.",
+    "Dobrar demasiado os joelhos."
+   ],
+   "avoid_if": [
+    "costas"
+   ],
+   "alternative_if_limited": "ponte_gluteos",
+   "regression": "peso_morto_unilateral",
+   "progression": "peso_morto_barra",
+   "default_reps": "10 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "peso_morto_unilateral",
+   "name": "Peso morto a uma perna",
+   "group": "post",
+   "places": [
+    "casa_sem",
+    "casa_halteres"
+   ],
+   "level": 2,
+   "equipment": "peso corporal (opcional: mochila ou halter)",
+   "muscles": "Isquiotibiais, glúteos, estabilizadores da anca",
+   "images": [
+    "img/ex/peso_morto_unilateral-0.jpg",
+    "img/ex/peso_morto_unilateral-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Fica de pé numa perna, joelho ligeiramente dobrado; segura numa parede ou cadeira se precisares.",
+    "Inclina o tronco à frente enquanto a outra perna sobe para trás, em linha com o tronco.",
+    "Desce até sentires a parte de trás da coxa a esticar.",
+    "Volta a subir apertando o glúteo. Troca de perna."
+   ],
+   "cues": [
+    "Ancas niveladas, viradas para o chão.",
+    "Começa com apoio e sem peso."
+   ],
+   "mistakes": [
+    "Rodar a anca para fora.",
+    "Arredondar as costas."
+   ],
+   "avoid_if": [
+    "costas"
+   ],
+   "alternative_if_limited": "ponte_unilateral",
+   "regression": "ponte_gluteos",
+   "progression": "peso_morto_romeno_halteres",
+   "default_reps": "8 a 10 por perna",
+   "is_timed": false
+  },
+  {
+   "id": "hip_thrust",
+   "name": "Hip thrust",
+   "group": "post",
+   "places": [
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "banco ou sofá firme, barra ou halter",
+   "muscles": "Glúteos, isquiotibiais",
+   "images": [
+    "img/ex/hip_thrust-0.jpg",
+    "img/ex/hip_thrust-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "vvIc6wdDyTc",
+   "youtube_title": "Como fazer Elevação Pélvica no Banco com a Barra",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Senta-te no chão com a parte de cima das costas encostada a um banco e o peso sobre as ancas (usa uma almofada).",
+    "Pés no chão à largura das ancas, joelhos dobrados.",
+    "Empurra com os calcanhares e sobe as ancas até o tronco ficar paralelo ao chão.",
+    "Aperta os glúteos 1 segundo e desce com controlo."
+   ],
+   "cues": [
+    "Queixo ligeiramente recolhido, olhar à frente.",
+    "Canelas na vertical no topo."
+   ],
+   "mistakes": [
+    "Arquear a lombar em vez de estender a anca.",
+    "Pés demasiado perto ou longe."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": "ponte_unilateral",
+   "progression": null,
+   "default_reps": "8 a 12",
+   "is_timed": false
+  },
+  {
+   "id": "curl_femoral_maquina",
+   "name": "Curl femoral na máquina",
+   "group": "post",
+   "places": [
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "máquina de curl femoral (sentado ou deitado)",
+   "muscles": "Isquiotibiais",
+   "images": [
+    "img/ex/curl_femoral_maquina-0.jpg",
+    "img/ex/curl_femoral_maquina-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "FXRfQ6FMAWw",
+   "youtube_title": "(Isquiotibiais|Hamstrings) Curl sentado",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Regula a máquina para o joelho ficar alinhado com o eixo de rotação.",
+    "Prende as pernas com o rolo acima dos tornozelos.",
+    "Dobra os joelhos o máximo que conseguires, com controlo.",
+    "Volta devagar até quase esticar."
+   ],
+   "cues": [
+    "Ancas bem encostadas ao banco.",
+    "Desce em 3 segundos."
+   ],
+   "mistakes": [
+    "Levantar as ancas.",
+    "Deixar o peso cair."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "10 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "extensao_lombar_banco",
+   "name": "Extensão lombar no banco",
+   "group": "post",
+   "places": [
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "banco de hiperextensões (45°)",
+   "muscles": "Eretores da coluna, glúteos, isquiotibiais",
+   "images": [
+    "img/ex/extensao_lombar_banco-0.jpg",
+    "img/ex/extensao_lombar_banco-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "uiVHjuYp5uk",
+   "youtube_title": "Back extension - Solinca Fitness Channel",
+   "youtube_channel": "Solinca Fitness Channel",
+   "youtube_lang": "pt",
+   "steps": [
+    "Regula o apoio para ficar logo abaixo das ancas e prende os pés.",
+    "Cruza os braços sobre o peito, corpo em linha reta.",
+    "Desce o tronco dobrando pela anca, costas direitas.",
+    "Sobe até o corpo voltar a ficar em linha reta, sem passar além disso."
+   ],
+   "cues": [
+    "Aperta os glúteos para subir.",
+    "Não hiperestendas a lombar em cima."
+   ],
+   "mistakes": [
+    "Subir aos solavancos.",
+    "Arquear para trás no topo."
+   ],
+   "avoid_if": [
+    "costas"
+   ],
+   "alternative_if_limited": "ponte_gluteos",
+   "regression": "superman",
+   "progression": "peso_morto_romeno_halteres",
+   "default_reps": "12 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "peso_morto_barra",
+   "name": "Peso morto com barra",
+   "group": "post",
+   "places": [
+    "ginasio"
+   ],
+   "level": 3,
+   "equipment": "barra e discos",
+   "muscles": "Glúteos, isquiotibiais, eretores da coluna, trapézio, antebraços",
+   "images": [
+    "img/ex/peso_morto_barra-0.jpg",
+    "img/ex/peso_morto_barra-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "4Kf-h74drJ4",
+   "youtube_title": "Deadlift com barra - Solinca Fitness Channel",
+   "youtube_channel": "Solinca Fitness Channel",
+   "youtube_lang": "pt",
+   "steps": [
+    "Pés à largura das ancas com a barra por cima do meio do pé.",
+    "Dobra as ancas e os joelhos e agarra a barra por fora das pernas.",
+    "Peito aberto, costas direitas, inspira e contrai a barriga.",
+    "Empurra o chão e levanta a barra junto às pernas até ficares direito; desce pelo mesmo caminho."
+   ],
+   "cues": [
+    "A barra nunca se afasta das pernas.",
+    "Ancas e ombros sobem ao mesmo tempo."
+   ],
+   "mistakes": [
+    "Arredondar a lombar.",
+    "Puxar com os braços ou dar um esticão."
+   ],
+   "avoid_if": [
+    "costas"
+   ],
+   "alternative_if_limited": "hip_thrust",
+   "regression": "peso_morto_romeno_halteres",
+   "progression": null,
+   "default_reps": "5 a 8",
+   "is_timed": false
+  },
+  {
+   "id": "prancha",
+   "name": "Prancha",
+   "group": "core",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "tapete",
+   "muscles": "Reto abdominal, transverso, oblíquos, glúteos",
+   "images": [
+    "img/ex/prancha-0.jpg",
+    "img/ex/prancha-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "OnVIGDpnMow",
+   "youtube_title": "Prancha ou ponte isométrica abdominal: como fazer [certo!] e benefícios",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Apoia os antebraços no chão, cotovelos por baixo dos ombros.",
+    "Estica as pernas para trás, apoiado nas pontas dos pés.",
+    "Contrai barriga e glúteos para o corpo ficar em linha reta.",
+    "Mantém a posição a respirar normalmente."
+   ],
+   "cues": [
+    "Se custar muito, apoia os joelhos.",
+    "Empurra o chão com os antebraços."
+   ],
+   "mistakes": [
+    "Ancas demasiado altas ou a descair.",
+    "Prender a respiração."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": "dead_bug",
+   "progression": "prancha_lateral",
+   "default_reps": "20 a 45 s",
+   "is_timed": true
+  },
+  {
+   "id": "prancha_lateral",
+   "name": "Prancha lateral",
+   "group": "core",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "tapete",
+   "muscles": "Oblíquos, quadrado lombar, glúteo médio",
+   "images": [
+    "img/ex/prancha_lateral-0.jpg",
+    "img/ex/prancha_lateral-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "A0RGKVDnUok",
+   "youtube_title": "Prancha lateral (abdominal)",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Deita-te de lado com o antebraço no chão, cotovelo por baixo do ombro.",
+    "Empilha os pés (ou dobra os joelhos para facilitar).",
+    "Sobe as ancas até o corpo ficar em linha reta.",
+    "Mantém e troca de lado."
+   ],
+   "cues": [
+    "Ancas para a frente, não para trás.",
+    "Versão fácil: joelhos dobrados no chão."
+   ],
+   "mistakes": [
+    "Deixar as ancas descer.",
+    "Encolher o ombro de apoio."
+   ],
+   "avoid_if": [
+    "ombro"
+   ],
+   "alternative_if_limited": "dead_bug",
+   "regression": "prancha",
+   "progression": null,
+   "default_reps": "15 a 30 s por lado",
+   "is_timed": true
+  },
+  {
+   "id": "dead_bug",
+   "name": "Dead bug",
+   "group": "core",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "tapete",
+   "muscles": "Transverso, reto abdominal, estabilizadores da anca",
+   "images": [
+    "img/ex/dead_bug-0.jpg",
+    "img/ex/dead_bug-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "uQfzuKBMJeE",
+   "youtube_title": "Sabe como é que o exercício Dead Bug pode fortalecer o seu core e melhorar a estabilidade?",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Deita-te de costas com os braços esticados para o teto e as pernas dobradas a 90° no ar.",
+    "Encosta a lombar ao chão contraindo a barriga.",
+    "Estica devagar um braço para trás e a perna oposta para a frente, sem tocar no chão.",
+    "Volta ao centro e troca de lado."
+   ],
+   "cues": [
+    "A lombar não sai do chão.",
+    "Expira enquanto estendes."
+   ],
+   "mistakes": [
+    "Mexer depressa.",
+    "Arquear a lombar quando a perna desce."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "prancha",
+   "default_reps": "8 a 10 por lado",
+   "is_timed": false
+  },
+  {
+   "id": "bird_dog",
+   "name": "Bird dog (quatro apoios)",
+   "group": "core",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "tapete",
+   "muscles": "Eretores da coluna, glúteos, transverso",
+   "images": [],
+   "img_source": null,
+   "youtube": "5qilsXG8ufc",
+   "youtube_title": "Perdigueiro - Bird Dog",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Põe-te em quatro apoios: mãos por baixo dos ombros, joelhos por baixo das ancas.",
+    "Contrai a barriga, costas direitas.",
+    "Estica ao mesmo tempo um braço à frente e a perna oposta atrás, até ficarem em linha com o tronco.",
+    "Mantém 2 segundos, volta e troca de lado."
+   ],
+   "cues": [
+    "Imagina um copo de água nas costas: não o deixes cair.",
+    "Movimento lento."
+   ],
+   "mistakes": [
+    "Rodar a anca ao levantar a perna.",
+    "Subir a perna acima da linha das costas."
+   ],
+   "avoid_if": [
+    "punho"
+   ],
+   "alternative_if_limited": "dead_bug",
+   "regression": null,
+   "progression": "prancha",
+   "default_reps": "8 a 10 por lado",
+   "is_timed": false
+  },
+  {
+   "id": "abdominal_invertido",
+   "name": "Abdominal invertido",
+   "group": "core",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "tapete",
+   "muscles": "Reto abdominal (porção inferior), oblíquos",
+   "images": [
+    "img/ex/abdominal_invertido-0.jpg",
+    "img/ex/abdominal_invertido-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Deita-te de costas com os braços ao lado do corpo e as pernas dobradas a 90° no ar.",
+    "Contrai a barriga e enrola a bacia, levando os joelhos em direção ao peito.",
+    "Levanta ligeiramente as ancas do chão.",
+    "Desce devagar até a lombar voltar ao chão."
+   ],
+   "cues": [
+    "Movimento curto e controlado.",
+    "Expira ao enrolar."
+   ],
+   "mistakes": [
+    "Balançar as pernas.",
+    "Empurrar com as mãos no chão."
+   ],
+   "avoid_if": [
+    "costas"
+   ],
+   "alternative_if_limited": "dead_bug",
+   "regression": "dead_bug",
+   "progression": null,
+   "default_reps": "10 a 15",
+   "is_timed": false
+  },
+  {
+   "id": "marcha_no_lugar",
+   "name": "Marcha no lugar com braços",
+   "group": "cardio",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "nenhum",
+   "muscles": "Corpo inteiro (baixo impacto)",
+   "images": [],
+   "img_source": null,
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "De pé, começa a marchar no lugar levantando os joelhos.",
+    "Balança os braços em oposição às pernas.",
+    "Aumenta o ritmo e a altura dos joelhos aos poucos.",
+    "Mantém um ritmo em que consegues falar, mas com esforço."
+   ],
+   "cues": [
+    "Opção sem impacto: ideal para joelhos sensíveis.",
+    "Postura alta, barriga ativa."
+   ],
+   "mistakes": [
+    "Inclinar o tronco para trás.",
+    "Ritmo demasiado lento para aquecer."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "polichinelos",
+   "default_reps": "1 a 3 min",
+   "is_timed": true
+  },
+  {
+   "id": "polichinelos",
+   "name": "Polichinelos (com opção sem salto)",
+   "group": "cardio",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "nenhum",
+   "muscles": "Corpo inteiro",
+   "images": [],
+   "img_source": null,
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "De pé, pés juntos e braços ao lado do corpo.",
+    "Salta abrindo as pernas e levando os braços acima da cabeça.",
+    "Salta de volta à posição inicial.",
+    "Sem salto: abre uma perna para o lado de cada vez enquanto sobes os braços."
+   ],
+   "cues": [
+    "Aterra suave na parte da frente do pé.",
+    "Usa a versão sem salto se tiveres dor nos joelhos."
+   ],
+   "mistakes": [
+    "Aterrar com as pernas esticadas.",
+    "Encolher os ombros."
+   ],
+   "avoid_if": [
+    "joelho"
+   ],
+   "alternative_if_limited": "marcha_no_lugar",
+   "regression": "marcha_no_lugar",
+   "progression": "mountain_climbers",
+   "default_reps": "30 a 45 s",
+   "is_timed": true
+  },
+  {
+   "id": "mountain_climbers",
+   "name": "Escaladores (mountain climbers)",
+   "group": "cardio",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "nenhum",
+   "muscles": "Core, ombros, flexores da anca, cardio",
+   "images": [
+    "img/ex/mountain_climbers-0.jpg",
+    "img/ex/mountain_climbers-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "mNBpw-w_wBM",
+   "youtube_title": "Escalador - Mountain climber",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Põe-te em posição de flexão com os braços esticados.",
+    "Leva um joelho em direção ao peito.",
+    "Troca de perna num ritmo contínuo, como se corresses.",
+    "Mantém as ancas baixas e a barriga contraída."
+   ],
+   "cues": [
+    "Versão mais fácil: mãos numa mesa ou banco e passos lentos.",
+    "Ombros por cima das mãos."
+   ],
+   "mistakes": [
+    "Ancas no ar.",
+    "Ressaltar os pés sem controlo."
+   ],
+   "avoid_if": [
+    "punho",
+    "ombro"
+   ],
+   "alternative_if_limited": "marcha_no_lugar",
+   "regression": "polichinelos",
+   "progression": "agachamento_com_salto",
+   "default_reps": "20 a 40 s",
+   "is_timed": true
+  },
+  {
+   "id": "agachamento_com_salto",
+   "name": "Agachamento com salto",
+   "group": "cardio",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 3,
+   "equipment": "nenhum",
+   "muscles": "Quadríceps, glúteos, gémeos (alto impacto)",
+   "images": [
+    "img/ex/agachamento_com_salto-0.jpg",
+    "img/ex/agachamento_com_salto-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "UK0kIghFC4s",
+   "youtube_title": "Agachamento com salto - SOLINCA FITNESS CHANNEL",
+   "youtube_channel": "Solinca Fitness Channel",
+   "youtube_lang": "pt",
+   "steps": [
+    "Faz um agachamento até meio.",
+    "Salta de forma explosiva, esticando o corpo todo.",
+    "Aterra suave, com os joelhos a dobrar, e passa logo para o próximo agachamento.",
+    "Mantém o peito aberto."
+   ],
+   "cues": [
+    "Aterragem silenciosa.",
+    "Qualidade antes de velocidade."
+   ],
+   "mistakes": [
+    "Aterrar com os joelhos para dentro.",
+    "Fazer com fadiga excessiva."
+   ],
+   "avoid_if": [
+    "joelho",
+    "anca",
+    "costas"
+   ],
+   "alternative_if_limited": "marcha_no_lugar",
+   "regression": "agachamento_peso_corporal",
+   "progression": null,
+   "default_reps": "20 a 30 s",
+   "is_timed": true
+  },
+  {
+   "id": "bicicleta_estatica",
+   "name": "Bicicleta estática",
+   "group": "cardio",
+   "places": [
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "bicicleta estática",
+   "muscles": "Quadríceps, glúteos, cardio (sem impacto)",
+   "images": [
+    "img/ex/bicicleta_estatica-0.jpg",
+    "img/ex/bicicleta_estatica-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Regula o selim: com o pedal em baixo, o joelho fica ligeiramente dobrado.",
+    "Começa a pedalar com resistência leve durante 2 minutos.",
+    "Aumenta a resistência até um esforço moderado.",
+    "Termina com 1 a 2 minutos leves."
+   ],
+   "cues": [
+    "Esforço moderado: consegues falar frases curtas.",
+    "Ótima opção para joelhos e costas sensíveis."
+   ],
+   "mistakes": [
+    "Selim muito baixo.",
+    "Resistência tão leve que as pernas giram sem controlo."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": "remo_ergometro",
+   "default_reps": "10 a 20 min",
+   "is_timed": true
+  },
+  {
+   "id": "passadeira_inclinada",
+   "name": "Caminhada inclinada na passadeira",
+   "group": "cardio",
+   "places": [
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "passadeira",
+   "muscles": "Glúteos, gémeos, cardio (baixo impacto)",
+   "images": [
+    "img/ex/passadeira_inclinada-0.jpg",
+    "img/ex/passadeira_inclinada-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Começa a caminhar a 4 a 5 km/h sem inclinação.",
+    "Sobe a inclinação aos poucos até 5 a 10%.",
+    "Mantém o tronco direito e não te agarres ao corrimão.",
+    "Baixa a inclinação nos últimos 2 minutos."
+   ],
+   "cues": [
+    "Esforço moderado a vigoroso sem impacto da corrida.",
+    "Passos naturais, não demasiado longos."
+   ],
+   "mistakes": [
+    "Agarrar-se ao corrimão e inclinar o corpo para trás.",
+    "Começar logo com inclinação máxima."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "10 a 20 min",
+   "is_timed": true
+  },
+  {
+   "id": "remo_ergometro",
+   "name": "Remo ergómetro",
+   "group": "cardio",
+   "places": [
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "máquina de remo",
+   "muscles": "Pernas, costas, braços, cardio",
+   "images": [
+    "img/ex/remo_ergometro-0.jpg",
+    "img/ex/remo_ergometro-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Prende os pés e agarra a pega com os braços esticados.",
+    "Empurra primeiro com as pernas, depois inclina ligeiramente o tronco para trás e puxa a pega ao umbigo.",
+    "Volta pela ordem inversa: braços, tronco, pernas.",
+    "Mantém um ritmo constante de 20 a 26 remadas por minuto."
+   ],
+   "cues": [
+    "Pernas, tronco, braços — e ao contrário a voltar.",
+    "Costas direitas."
+   ],
+   "mistakes": [
+    "Puxar só com os braços.",
+    "Arredondar a lombar."
+   ],
+   "avoid_if": [
+    "costas"
+   ],
+   "alternative_if_limited": "bicicleta_estatica",
+   "regression": "bicicleta_estatica",
+   "progression": null,
+   "default_reps": "5 a 15 min",
+   "is_timed": true
+  },
+  {
+   "id": "rotacao_bracos",
+   "name": "Rotação de braços",
+   "group": "mobilidade",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "nenhum",
+   "muscles": "Ombros, parte superior das costas",
+   "images": [
+    "img/ex/rotacao_bracos-0.jpg",
+    "img/ex/rotacao_bracos-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "De pé, abre os braços para os lados à altura dos ombros.",
+    "Faz círculos pequenos para a frente, aumentando aos poucos.",
+    "Repete para trás.",
+    "Respira de forma tranquila."
+   ],
+   "cues": [
+    "Ombros longe das orelhas.",
+    "Movimento suave e sem dor."
+   ],
+   "mistakes": [
+    "Fazer círculos rápidos e bruscos.",
+    "Encolher os ombros."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "30 s",
+   "is_timed": true
+  },
+  {
+   "id": "gato_vaca",
+   "name": "Gato-vaca",
+   "group": "mobilidade",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "tapete",
+   "muscles": "Coluna, abdominais, eretores",
+   "images": [
+    "img/ex/gato_vaca-0.jpg",
+    "img/ex/gato_vaca-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "40Y1rukJs4E",
+   "youtube_title": "Postura do Gato/Vaca (Mobilidade de coluna)",
+   "youtube_channel": null,
+   "youtube_lang": "pt",
+   "steps": [
+    "Põe-te em quatro apoios.",
+    "Ao expirar, arredonda as costas e leva o queixo ao peito.",
+    "Ao inspirar, desce a barriga e abre o peito, olhando ligeiramente para a frente.",
+    "Alterna devagar."
+   ],
+   "cues": [
+    "Mexe vértebra a vértebra.",
+    "Acompanha o movimento com a respiração."
+   ],
+   "mistakes": [
+    "Forçar os extremos.",
+    "Mexer só o pescoço."
+   ],
+   "avoid_if": [
+    "punho"
+   ],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "8 a 10",
+   "is_timed": false
+  },
+  {
+   "id": "caminhada_maos",
+   "name": "Caminhada com as mãos (inchworm)",
+   "group": "mobilidade",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "nenhum",
+   "muscles": "Isquiotibiais, ombros, core",
+   "images": [
+    "img/ex/caminhada_maos-0.jpg",
+    "img/ex/caminhada_maos-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "De pé, dobra-te pela anca e apoia as mãos no chão (dobra os joelhos o necessário).",
+    "Caminha com as mãos para a frente até ficares em posição de flexão.",
+    "Caminha com os pés em direção às mãos.",
+    "Sobe e repete."
+   ],
+   "cues": [
+    "Joelhos dobrados é perfeitamente aceitável.",
+    "Barriga ativa na posição de prancha."
+   ],
+   "mistakes": [
+    "Deixar a lombar descair na prancha.",
+    "Forçar as pernas esticadas."
+   ],
+   "avoid_if": [
+    "punho",
+    "costas"
+   ],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "5 a 6",
+   "is_timed": false
+  },
+  {
+   "id": "alongamento_maior_do_mundo",
+   "name": "O melhor alongamento do mundo",
+   "group": "mobilidade",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 2,
+   "equipment": "nenhum",
+   "muscles": "Anca, isquiotibiais, coluna torácica",
+   "images": [
+    "img/ex/alongamento_maior_do_mundo-0.jpg",
+    "img/ex/alongamento_maior_do_mundo-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Dá um passo grande à frente para posição de afundo e apoia a mão do lado oposto no chão.",
+    "Leva o cotovelo do lado da perna da frente em direção ao pé.",
+    "Roda o tronco abrindo esse braço para o teto.",
+    "Volta, troca de lado."
+   ],
+   "cues": [
+    "Respira fundo em cada posição.",
+    "Movimento fluido, sem pressa."
+   ],
+   "mistakes": [
+    "Deixar o joelho de trás tocar com força no chão.",
+    "Rodar só o braço e não o tronco."
+   ],
+   "avoid_if": [
+    "joelho"
+   ],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "3 a 5 por lado",
+   "is_timed": false
+  },
+  {
+   "id": "alongamento_flexores_anca",
+   "name": "Alongamento dos flexores da anca",
+   "group": "mobilidade",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "tapete ou almofada",
+   "muscles": "Flexores da anca, quadríceps",
+   "images": [
+    "img/ex/alongamento_flexores_anca-0.jpg",
+    "img/ex/alongamento_flexores_anca-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Ajoelha-te com um joelho no chão (sobre uma almofada) e o outro pé à frente.",
+    "Contrai o glúteo da perna de trás e encaixa a bacia.",
+    "Leva o corpo ligeiramente à frente até sentires a frente da anca a esticar.",
+    "Mantém e troca de lado."
+   ],
+   "cues": [
+    "Não arqueies a lombar: a bacia encaixa.",
+    "Sobe o braço do lado de trás para aumentar o alongamento."
+   ],
+   "mistakes": [
+    "Avançar demasiado o joelho da frente.",
+    "Arquear as costas."
+   ],
+   "avoid_if": [
+    "joelho"
+   ],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "30 s por lado",
+   "is_timed": true
+  },
+  {
+   "id": "postura_crianca",
+   "name": "Postura da criança",
+   "group": "mobilidade",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "tapete",
+   "muscles": "Costas, ancas, ombros",
+   "images": [
+    "img/ex/postura_crianca-0.jpg",
+    "img/ex/postura_crianca-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "Ajoelha-te e senta-te nos calcanhares.",
+    "Leva as mãos para a frente no chão, deixando o peito descer em direção às coxas.",
+    "Relaxa a testa no chão ou numa almofada.",
+    "Respira fundo, sentindo as costas a alargar."
+   ],
+   "cues": [
+    "Afasta os joelhos se te sentires apertado.",
+    "Relaxa os ombros."
+   ],
+   "mistakes": [
+    "Forçar os glúteos aos calcanhares com dor no joelho.",
+    "Prender a respiração."
+   ],
+   "avoid_if": [
+    "joelho"
+   ],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "30 a 60 s",
+   "is_timed": true
+  },
+  {
+   "id": "alongamento_isquiotibiais",
+   "name": "Alongamento dos isquiotibiais",
+   "group": "mobilidade",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "toalha",
+   "muscles": "Isquiotibiais, gémeos",
+   "images": [
+    "img/ex/alongamento_isquiotibiais-0.jpg",
+    "img/ex/alongamento_isquiotibiais-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": "sZGnvPVL3JU",
+   "youtube_title": "Alongamento da parte posterior da coxa - Solinca Fitness Channel",
+   "youtube_channel": "Solinca Fitness Channel",
+   "youtube_lang": "pt",
+   "steps": [
+    "Deita-te de costas e passa uma toalha à volta de um pé.",
+    "Sobe a perna esticada até sentires a parte de trás da coxa a esticar.",
+    "Mantém a outra perna no chão.",
+    "Mantém e troca de lado."
+   ],
+   "cues": [
+    "Tensão moderada, nunca dor.",
+    "Respira e relaxa a cada expiração."
+   ],
+   "mistakes": [
+    "Puxar com força aos solavancos.",
+    "Levantar as ancas do chão."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "30 s por lado",
+   "is_timed": true
+  },
+  {
+   "id": "abertura_peito_dinamica",
+   "name": "Abertura de peito dinâmica",
+   "group": "mobilidade",
+   "places": [
+    "casa_sem",
+    "casa_halteres",
+    "ginasio"
+   ],
+   "level": 1,
+   "equipment": "nenhum",
+   "muscles": "Peitoral, ombros",
+   "images": [
+    "img/ex/abertura_peito_dinamica-0.jpg",
+    "img/ex/abertura_peito_dinamica-1.jpg"
+   ],
+   "img_source": "free-exercise-db (Unlicense)",
+   "youtube": null,
+   "youtube_title": null,
+   "youtube_channel": null,
+   "youtube_lang": null,
+   "steps": [
+    "De pé, junta as mãos à frente do peito com os braços esticados.",
+    "Abre os braços para trás o máximo confortável, juntando as omoplatas.",
+    "Volta a juntar as mãos à frente.",
+    "Repete num ritmo fluido."
+   ],
+   "cues": [
+    "Peito aberto, ombros para baixo.",
+    "Amplitude aumenta aos poucos."
+   ],
+   "mistakes": [
+    "Atirar os braços com força.",
+    "Arquear a lombar."
+   ],
+   "avoid_if": [],
+   "alternative_if_limited": null,
+   "regression": null,
+   "progression": null,
+   "default_reps": "10 a 12",
+   "is_timed": false
+  }
+ ],
+ "programs": {
+  "goals": {
+   "Perder gordura": {
+    "sets_by_level": [
+     2,
+     3,
+     4
+    ],
+    "reps": "12 a 15",
+    "rest_s": 45,
+    "cardio_min_per_session": 10,
+    "notes": "Treino de força em circuito ou com descansos curtos para manter o músculo; o défice calórico faz o resto. Junta passos diários (7 a 10 mil)."
+   },
+   "Ganhar massa muscular": {
+    "sets_by_level": [
+     3,
+     3,
+     4
+    ],
+    "reps": "8 a 12",
+    "rest_s": 90,
+    "cardio_min_per_session": 0,
+    "notes": "Prioriza a progressão de carga e dorme 7 a 9 horas. Come proteína suficiente (cerca de 1,6 a 2 g por kg de peso) e um ligeiro excedente calórico."
+   },
+   "Tonificar e manter": {
+    "sets_by_level": [
+     2,
+     3,
+     3
+    ],
+    "reps": "10 a 12",
+    "rest_s": 60,
+    "cardio_min_per_session": 5,
+    "notes": "Volume moderado e consistência. Termina cada série a 2 ou 3 repetições da falha."
+   },
+   "Ganhar condição física": {
+    "sets_by_level": [
+     2,
+     3,
+     3
+    ],
+    "reps": "12 a 15",
+    "rest_s": 30,
+    "cardio_min_per_session": 15,
+    "notes": "Formato em circuito: passa de exercício em exercício com pouco descanso. Aumenta primeiro a duração, depois a intensidade."
+   }
+  },
+  "splits": {
+   "2": [
+    {
+     "title": "Corpo inteiro A",
+     "slots": [
+      "quad",
+      "peito",
+      "costas",
+      "post",
+      "ombro",
+      "core"
+     ]
+    },
+    {
+     "title": "Corpo inteiro B",
+     "slots": [
+      "post",
+      "costas",
+      "peito",
+      "quad",
+      "biceps",
+      "triceps",
+      "core"
+     ]
+    }
+   ],
+   "3": [
+    {
+     "title": "Corpo inteiro A",
+     "slots": [
+      "quad",
+      "peito",
+      "costas",
+      "post",
+      "ombro",
+      "core"
+     ]
+    },
+    {
+     "title": "Corpo inteiro B",
+     "slots": [
+      "post",
+      "costas",
+      "peito",
+      "quad",
+      "triceps",
+      "core"
+     ]
+    },
+    {
+     "title": "Corpo inteiro C",
+     "slots": [
+      "quad",
+      "ombro",
+      "costas",
+      "post",
+      "biceps",
+      "core"
+     ]
+    }
+   ],
+   "4": [
+    {
+     "title": "Tronco A",
+     "slots": [
+      "peito",
+      "costas",
+      "ombro",
+      "peito",
+      "costas",
+      "triceps",
+      "biceps"
+     ]
+    },
+    {
+     "title": "Pernas A",
+     "slots": [
+      "quad",
+      "post",
+      "quad",
+      "post",
+      "core",
+      "core"
+     ]
+    },
+    {
+     "title": "Tronco B",
+     "slots": [
+      "costas",
+      "peito",
+      "ombro",
+      "costas",
+      "ombro",
+      "biceps",
+      "triceps"
+     ]
+    },
+    {
+     "title": "Pernas B",
+     "slots": [
+      "post",
+      "quad",
+      "post",
+      "quad",
+      "core",
+      "core"
+     ]
+    }
+   ],
+   "5": [
+    {
+     "title": "Empurrar (peito, ombro, tríceps)",
+     "slots": [
+      "peito",
+      "ombro",
+      "peito",
+      "triceps",
+      "ombro",
+      "triceps"
+     ]
+    },
+    {
+     "title": "Puxar (costas, bíceps)",
+     "slots": [
+      "costas",
+      "costas",
+      "ombro",
+      "biceps",
+      "costas",
+      "biceps"
+     ]
+    },
+    {
+     "title": "Pernas",
+     "slots": [
+      "quad",
+      "post",
+      "quad",
+      "post",
+      "core",
+      "core"
+     ]
+    },
+    {
+     "title": "Tronco",
+     "slots": [
+      "costas",
+      "peito",
+      "ombro",
+      "costas",
+      "triceps",
+      "biceps"
+     ]
+    },
+    {
+     "title": "Pernas e core",
+     "slots": [
+      "post",
+      "quad",
+      "post",
+      "quad",
+      "core",
+      "core"
+     ]
+    }
+   ],
+   "6": [
+    {
+     "title": "Empurrar A",
+     "slots": [
+      "peito",
+      "ombro",
+      "peito",
+      "triceps",
+      "ombro",
+      "triceps"
+     ]
+    },
+    {
+     "title": "Puxar A",
+     "slots": [
+      "costas",
+      "costas",
+      "ombro",
+      "biceps",
+      "costas",
+      "biceps"
+     ]
+    },
+    {
+     "title": "Pernas A",
+     "slots": [
+      "quad",
+      "post",
+      "quad",
+      "post",
+      "core",
+      "core"
+     ]
+    },
+    {
+     "title": "Empurrar B",
+     "slots": [
+      "ombro",
+      "peito",
+      "triceps",
+      "peito",
+      "ombro",
+      "triceps"
+     ]
+    },
+    {
+     "title": "Puxar B",
+     "slots": [
+      "costas",
+      "ombro",
+      "costas",
+      "biceps",
+      "biceps",
+      "core"
+     ]
+    },
+    {
+     "title": "Pernas B",
+     "slots": [
+      "post",
+      "quad",
+      "post",
+      "quad",
+      "core",
+      "core"
+     ]
+    }
+   ]
+  },
+  "exercises_per_minutes": {
+   "20": 4,
+   "30": 5,
+   "45": 6,
+   "60": 7
+  },
+  "warmup": [
+   "marcha_no_lugar",
+   "rotacao_bracos",
+   "gato_vaca",
+   "abertura_peito_dinamica",
+   "alongamento_maior_do_mundo"
+  ],
+  "cooldown": [
+   "postura_crianca",
+   "alongamento_isquiotibiais",
+   "alongamento_flexores_anca"
+  ],
+  "progression_rules": [
+   "Dupla progressão: começa no número mais baixo de repetições do intervalo. Quando fizeres o número mais alto em todas as séries com boa técnica, aumenta a carga (ou passa à progressão do exercício) e volta ao número mais baixo.",
+   "Aumenta pouco de cada vez: cerca de 1 a 2 kg nos exercícios de braços e ombros e 2 a 5 kg nas pernas e costas.",
+   "Esforço (RPE): termina cada série a sentir que ainda conseguias fazer 2 a 3 repetições (RPE 7 a 8). Iniciantes nas primeiras 2 semanas ficam a 3 a 4 repetições da falha (RPE 6 a 7).",
+   "Se a técnica piora, a série acabou: não contes repetições feitas com balanço ou dor.",
+   "Sem equipamento, progride assim: mais repetições, descida mais lenta (3 a 4 segundos), pausa em baixo, menos descanso ou a variante mais difícil.",
+   "Semana de recuperação (deload) a cada 6 semanas: mantém os exercícios, reduz as séries para metade e a carga em cerca de 10%.",
+   "Falhaste uma semana? Retoma com a carga de 2 semanas antes (cerca de 10% abaixo) e volta ao normal em 1 a 2 sessões. Falhaste 3 ou mais semanas? Recomeça uma ou duas cargas abaixo e com menos séries.",
+   "Dor articular aguda num exercício: troca pela alternativa indicada e não insistas.",
+   "Regista as cargas e repetições de cada sessão para saberes quando subir."
+  ],
+  "safety": [
+   "Se tens doença cardíaca, tensão alta não controlada, diabetes, estás grávida ou a recuperar de lesão ou cirurgia, fala com o teu médico antes de começar.",
+   "Para imediatamente se sentires dor no peito, falta de ar anormal, tonturas ou palpitações, e procura ajuda médica (112 em emergência).",
+   "Dor muscular ligeira 1 a 2 dias depois é normal; dor aguda, em pontada ou nas articulações não é.",
+   "Faz sempre o aquecimento de 5 minutos antes de treinar.",
+   "Respira durante o esforço: expira na fase de força e não prendas a respiração.",
+   "Em casa, usa só cadeiras e mesas estáveis, sem rodas, encostadas à parede, e um chão que não escorregue.",
+   "No ginásio, usa as seguranças do rack e pede ajuda ao técnico de sala se tiveres dúvidas na regulação das máquinas.",
+   "Bebe água e respeita pelo menos 48 horas antes de voltares a treinar intensamente o mesmo grupo muscular.",
+   "A técnica vem sempre antes da carga."
+  ]
+ }
+}
