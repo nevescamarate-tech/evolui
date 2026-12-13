@@ -50,6 +50,8 @@ main{flex:1;padding:4px 16px calc(120px + env(safe-area-inset-bottom));display:f
 .chips.wrap{flex-wrap:wrap;overflow:visible}
 .chip{flex:none;min-height:42px;padding:9px 15px;border-radius:999px;border:1px solid var(--line);background:var(--s1);font-weight:700;font-size:.92rem;position:relative;display:inline-flex;align-items:center;gap:6px}
 .chip[aria-pressed="true"],.chip:has(input:checked){background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.food.like{background:color-mix(in srgb,var(--good) 22%,var(--s1));border-color:var(--good);color:var(--ink)}
+.chip.food.no{background:color-mix(in srgb,var(--bad, #e5484d) 18%,var(--s1));border-color:var(--bad, #e5484d);color:var(--ink);text-decoration:line-through}
 .chip input{position:absolute;opacity:0;pointer-events:none}
 .chip:focus-within{outline:3px solid var(--acc2);outline-offset:2px}
 .pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:var(--s3);font-weight:700;font-size:.8rem;white-space:nowrap}

@@ -121,6 +121,7 @@ function switchProfile(id) {
 
 /* ---------- avaliação inicial passo a passo ---------- */
 const optionBtn = (name, val, cur, title, sub, icon) => `<button type="button" class="option" data-a="wizPick" data-k="${name}" data-v="${esc(val)}" aria-pressed="${String(cur) === String(val)}">${icon ? `<span class="ic">${ICON[icon] || ''}</span>` : ''}<span><b>${esc(title)}</b>${sub ? `<span class="small muted">${esc(sub)}</span>` : ''}</span></button>`;
+const foodChip = (id, st) => `<button type="button" class="chip food ${st}" data-a="foodPick" data-id="${id}" aria-label="${esc(foodShort(id))}${st === 'like' ? ', gosto' : st === 'no' ? ', não como' : ''}">${st === 'like' ? '✓ ' : st === 'no' ? '✕ ' : ''}${esc(foodShort(id))}</button>`;
 const chk = (name, val, label, on) => `<label class="chip"><input type="checkbox" name="${name}" value="${val}" ${on ? 'checked' : ''}>${label}</label>`;
 const STEPS = [
   {id: 'nome', title: 'Como te chamas?', sub: 'E escolhe um PIN de 4 números para proteger o teu perfil neste telemóvel.',
@@ -159,10 +160,12 @@ const STEPS = [
     <span class="flabel">Queres sugestões de suplementos?</span><div class="grid2">${optionBtn('supps', 'false', String(!!P.supps), 'Não, obrigado')}${optionBtn('supps', 'true', String(!!P.supps), 'Sim, opcional')}</div>`, read: P => { P.supps = P.supps === true || P.supps === 'true'; }},
   {id: 'intolerancias', title: 'Intolerâncias e alergias', sub: 'A nutricionista exclui todas as receitas com estes ingredientes.',
     html: P => `<div class="chips wrap">${INTOL.map(([k, l]) => chk('intol', k, l, (P.intol || []).includes(k))).join('')}</div>`, read: P => { P.intol = $$('input[name=intol]:checked').map(x => x.value); }},
-  {id: 'gostos', title: 'Do que gostas?', sub: 'Escolhe à vontade: estes alimentos aparecem mais vezes no teu plano.',
-    html: P => `<div class="chips wrap">${LIKES.map(([k, l]) => chk('like', k, l, (P.likes || []).includes(k))).join('')}</div>
-      <div class="field"><label for="w_dis">Alimentos que não comes (separados por vírgulas)</label><input id="w_dis" placeholder="Ex.: cogumelos, atum, abacate" value="${esc(P.dislikes || '')}"></div>`,
-    read: P => { P.likes = $$('input[name=like]:checked').map(x => x.value); P.dislikes = fv('w_dis'); }},
+  {id: 'gostos', title: 'Do que gostas e o que não comes?', sub: 'Toca uma vez num alimento se gostas (fica verde e aparece mais vezes). Toca outra vez se não comes (fica vermelho e sai do plano). Toca de novo para limpar.',
+    html: P => { const L = new Set(P.foodLikes || []), N = new Set(P.foodNo || []);
+      return foodGroups().map(([t, ids]) => `<span class="flabel">${esc(t)}</span><div class="chips wrap">${ids.map(id => foodChip(id, L.has(id) ? 'like' : N.has(id) ? 'no' : '')).join('')}</div>`).join('') +
+      `<div class="field"><label for="w_lk">Outros alimentos de que gostas</label><input id="w_lk" placeholder="Ex.: robalo, camarão, cabrito" value="${esc(P.likesText || '')}"></div>
+      <div class="field"><label for="w_dis">Outros alimentos que não comes (separados por vírgulas)</label><input id="w_dis" placeholder="Ex.: cogumelos, coentros, picante" value="${esc(P.dislikes || '')}"></div>`; },
+    read: P => { P.likesText = fv('w_lk'); P.dislikes = fv('w_dis'); }},
   {id: 'testes', title: 'Testes físicos (opcional)', sub: 'Mostram a tua condição física e afinam o nível do treino. Podes fazê-los agora ou na próxima avaliação.',
     html: P => testsForm(P, ctx.wiz?.tests || {}), read: () => { ctx.wiz = ctx.wiz || {}; ctx.wiz.tests = readTests(); }}
 ];
@@ -597,6 +600,9 @@ const A = {
   pinWipe: ds => deleteProfile(ds.id),
   changePin: () => openSheet(`<h2>${curProfile()?.pin ? 'Mudar PIN' : 'Definir PIN'}</h2><form data-form="pin" style="display:flex;flex-direction:column;gap:12px">${curProfile()?.pin ? '<div class="field"><label for="pin_old">PIN atual</label><input id="pin_old" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></div>' : ''}<div class="grid2"><div class="field"><label for="pin_new">Novo PIN</label><input id="pin_new" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></div><div class="field"><label for="pin_new2">Repetir</label><input id="pin_new2" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></div></div><button class="btn primary" type="submit">Guardar PIN</button></form>`),
   wizPick: (ds, el) => { const P = S.profile; P[ds.k] = /^\d+$/.test(ds.v) ? +ds.v : ds.v; el.parentElement.querySelectorAll(`[data-k="${ds.k}"]`).forEach(b => b.setAttribute('aria-pressed', String(b === el))); save(); },
+  foodPick: (ds, el) => { const P = S.profile, id = ds.id, L = new Set(P.foodLikes || []), N = new Set(P.foodNo || []);
+    let st = L.has(id) ? 'no' : N.has(id) ? '' : 'like'; L.delete(id); N.delete(id); if (st === 'like') L.add(id); if (st === 'no') N.add(id);
+    P.foodLikes = [...L]; P.foodNo = [...N]; save(); el.outerHTML = foodChip(id, st); },
   wizGoal: ds => { const P = S.profile, L = goalList(P).slice(), i = L.indexOf(ds.v); if (i >= 0) L.splice(i, 1); else L.push(ds.v); P.goals = L; P.goal = L[0] || ''; save(); render(); },
   wizScreen: (ds, el) => { S.profile.screening = S.profile.screening || {}; S.profile.screening[ds.q] = ds.v === 'true'; el.parentElement.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === el))); save(); },
   wizBack: () => { S.step = Math.max(0, (S.step || 0) - 1); save(); render(); window.scrollTo(0, 0); },

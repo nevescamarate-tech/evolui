@@ -46,6 +46,19 @@ const PLACE_KEY = Object.fromEntries(PLACES.map(p => [p[0], p[1]]));
 const LIMITS = [['joelho', 'Joelhos'], ['costas', 'Costas / lombar'], ['ombro', 'Ombros'], ['punho', 'Punhos'], ['anca', 'Anca']];
 const DIETS = [['Como de tudo', 'Carne, peixe, ovos e lacticínios'], ['Vegetariano', 'Sem carne nem peixe'], ['Vegano', 'Nada de origem animal']];
 const INTOL = [['lact', 'Lactose'], ['glut', 'Glúten'], ['egg', 'Ovo'], ['nuts', 'Frutos secos'], ['fish', 'Peixe'], ['shellfish', 'Marisco'], ['soy', 'Soja']];
+const FOOD_GROUPS_FIXED = [
+  ['Carne', ['peito_frango', 'coxa_frango', 'peito_peru', 'pato', 'carne_vaca_magra', 'carne_picada_magra', 'lombo_porco', 'chourico', 'fiambre_peru']],
+  ['Peixe e marisco', ['pescada', 'bacalhau_demolhado', 'salmao', 'dourada', 'sardinha', 'carapau', 'atum_lata', 'polvo', 'ameijoa']],
+  ['Ovos', ['ovo', 'clara_ovo']],
+  ['Leite e iogurtes', ['leite_meio_gordo', 'leite_magro', 'iogurte_natural', 'iogurte_magro', 'iogurte_grego_magro', 'kefir', 'iogurte_soja', 'bebida_soja', 'bebida_amendoa', 'bebida_aveia']],
+  ['Queijos', ['queijo_fresco_magro', 'requeijao', 'queijo_flamengo_light', 'queijo_feta', 'mozzarella_light']]];
+const FOOD_GROUP_NAMES = {hidratos: 'Pão, cereais, arroz, massa e batata', leguminosas: 'Leguminosas e tofu', legumes: 'Legumes', fruta: 'Fruta', gordura: 'Frutos secos, azeite e gorduras', outros: 'Outros'};
+function foodGroups() {
+  const fixed = new Set(FOOD_GROUPS_FIXED.flatMap(g => g[1])), out = FOOD_GROUPS_FIXED.map(([t, ids]) => [t, ids.filter(id => FOODS[id])]);
+  for (const [k, t] of Object.entries(FOOD_GROUP_NAMES)) out.push([t, NU.foods.filter(f => !fixed.has(f.id) && f.id !== 'whey' && (f.group === k || (k === 'leguminosas' && f.id === 'tofu'))).map(f => f.id)]);
+  return out.filter(g => g[1].length);
+}
+const foodShort = id => (FOODS[id]?.name || id).replace(/ \((cru|crua|crus|cruas|cozido|escorrido|congeladas|congelados|secas|parte edível|lata|polpa|miolo|pó)[^)]*\)/gi, '');
 const LIKES = [['frango', 'Frango e peru'], ['carne', 'Carne'], ['peixe', 'Peixe'], ['ovos', 'Ovos'], ['laticinios', 'Iogurte e queijo'], ['aveia', 'Aveia'], ['pao', 'Pão'], ['arroz', 'Arroz'], ['massa', 'Massa'], ['batata', 'Batata'], ['leguminosas', 'Grão e feijão'], ['legumes', 'Legumes'], ['fruta', 'Fruta'], ['sopa', 'Sopa'], ['tofu', 'Tofu']];
 const LVL = {Iniciante: 1, 'Intermédio': 2, 'Avançado': 3};
 const LVL_NAME = ['Iniciante', 'Intermédio', 'Avançado'];
@@ -162,6 +175,7 @@ function recipeOK(r, P) {
   if ((r.allergens || []).some(a => (P.intol || []).includes(a))) return false;
   if (P.diet === 'Vegetariano' && !r.diet.includes('vegetariano')) return false;
   if (P.diet === 'Vegano' && !r.diet.includes('vegano')) return false;
+  if ((P.foodNo || []).length && r.ingredients.some(i => P.foodNo.includes(i.food))) return false;
   const dw = dislikeWords(P); if (!dw.length) return true;
   const txt = (r.name + ' ' + r.ingredients.map(i => FOODS[i.food]?.name || i.food).join(' ')).toLowerCase();
   return !dw.some(d => txt.includes(d));
@@ -193,7 +207,9 @@ function buildMeals(P, T) {
   return split.map(([label, time, cat, frac], idx) => {
     let pool = RECIPES.filter(r => r.cat === cat && recipeOK(r, P));
     if (pool.length < 2) pool = RECIPES.filter(r => r.cat === cat && !(r.allergens || []).some(a => (P.intol || []).includes(a)));
-    pool = pool.map((r, i) => ({r, s: (r.likes || []).filter(l => likes.has(l)).length * 10 + (r.image ? 3 : 0) - i * .01})).sort((a, b) => b.s - a.s).map(x => x.r);
+    const fl = new Set(P.foodLikes || []), lw = String(P.likesText || '').toLowerCase().split(/[,;\n]| e /).map(s => s.trim()).filter(s => s.length >= 3);
+    const rtxt = r => (r.name + ' ' + r.ingredients.map(i => FOODS[i.food]?.name || i.food).join(' ')).toLowerCase();
+    pool = pool.map((r, i) => ({r, s: (r.likes || []).filter(l => likes.has(l)).length * 10 + r.ingredients.filter(x => fl.has(x.food)).length * 6 + lw.filter(w => rtxt(r).includes(w)).length * 6 + (r.image ? 3 : 0) - i * .01})).sort((a, b) => b.s - a.s).map(x => x.r);
     used[cat] = used[cat] || 0; const target = Math.round((T.kcal - (T.free || 0)) * frac); const n = Math.min(3, pool.length);
     const opts = []; for (let k = 0; k < n; k++) opts.push(scaleRecipe(pool[(used[cat] + k) % pool.length], target));
     used[cat] += n;
