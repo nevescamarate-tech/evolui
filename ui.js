@@ -139,7 +139,9 @@ const STEPS = [
     html: P => { const mm = id => AS.measurements.find(x => x.id === id); const w = ctx.wiz || {};
       return ['cintura', 'anca', 'pescoco'].map(id => `<div class="field"><label for="w_${id}">${esc(mm(id)?.name || id)} (cm)</label><input id="w_${id}" inputmode="decimal" value="${w[id] ?? ''}"><span class="small muted">${esc(mm(id)?.how || '')}</span></div>`).join(''); },
     read: () => { ctx.wiz = ctx.wiz || {}; ['cintura', 'anca', 'pescoco'].forEach(id => ctx.wiz[id] = fnum('w_' + id)); }},
-  {id: 'objetivo', title: 'Qual é o teu objetivo?', html: P => GOALS.map(([g, d, ic]) => optionBtn('goal', g, P.goal, g, d, ic)).join(''), read: P => { if (!P.goal) return 'Escolhe um objetivo.'; }},
+  {id: 'objetivo', title: 'Qual é o teu objetivo?', sub: 'Podes escolher mais do que um. O primeiro que escolheres é o principal e define as calorias e o tipo de treino.',
+    html: P => { const L = goalList(P); return GOALS.map(([g, d, ic]) => { const i = L.indexOf(g); return `<button type="button" class="option" data-a="wizGoal" data-v="${esc(g)}" aria-pressed="${i >= 0}"><span class="ic">${ICON[ic] || ''}</span><span><b>${esc(g)}${i === 0 && L.length > 1 ? ' <span class="pill acc" style="margin-left:6px;vertical-align:middle">Principal</span>' : ''}</b><span class="small muted">${esc(d)}</span></span></button>`; }).join(''); },
+    read: P => { P.goals = goalList(P); if (!P.goals.length) return 'Escolhe pelo menos um objetivo.'; P.goal = P.goals[0]; }},
   {id: 'experiencia', title: 'Experiência de treino', html: P => LEVEL_OPTS.map(([l, mo, d]) => optionBtn('level', l, P.level, l, d, 'dumbbell')).join(''),
     read: P => { if (!P.level) return 'Escolhe uma opção.'; P.trainMonths = LEVEL_OPTS.find(x => x[0] === P.level)[1]; }},
   {id: 'local', title: 'Onde vais treinar?', html: P => PLACES.map(([p, k, d]) => optionBtn('place', p, P.place, p, d, k === 'ginasio' ? 'gym' : 'home')).join(''), read: P => { if (!P.place) return 'Escolhe onde treinas.'; }},
@@ -481,7 +483,7 @@ let walkState = null;
 function walkPlan() {
   const P = S.profile, lv = LVL[P.level] || 1, bmi = S.targets?.bmi || 25, joelho = (P.limits || []).includes('joelho');
   if (P.flagged || bmi >= 35 || joelho) return {type: 'Caminhada', title: 'Caminhada a ritmo moderado', text: '30 a 40 minutos a um ritmo em que consigas falar mas não cantar. Terreno plano.', km: 2.5};
-  if (lv === 1) return P.goal === 'Ganhar condição física' ? {type: 'Caminhada e corrida', title: 'Intervalos caminhada e corrida', text: '5 min a andar, depois 8 vezes: 1 min a correr devagar + 2 min a andar. Termina com 5 min a andar.', km: 3} : {type: 'Caminhada', title: 'Caminhada rápida', text: '30 a 45 minutos em passo rápido. Se te sentires bem, faz 3 subidas curtas.', km: 3.5};
+  if (lv === 1) return hasGoal(P, 'Ganhar condição física') ? {type: 'Caminhada e corrida', title: 'Intervalos caminhada e corrida', text: '5 min a andar, depois 8 vezes: 1 min a correr devagar + 2 min a andar. Termina com 5 min a andar.', km: 3} : {type: 'Caminhada', title: 'Caminhada rápida', text: '30 a 45 minutos em passo rápido. Se te sentires bem, faz 3 subidas curtas.', km: 3.5};
   if (lv === 2) return {type: 'Corrida', title: 'Corrida leve', text: '5 min a aquecer a andar, 20 a 25 min de corrida leve (consegues falar frases curtas), 5 min a andar.', km: 4};
   return {type: 'Corrida', title: 'Corrida com mudanças de ritmo', text: '10 min leve, 6 vezes 1 min rápido + 2 min leve, 10 min leve.', km: 6};
 }
@@ -595,6 +597,7 @@ const A = {
   pinWipe: ds => deleteProfile(ds.id),
   changePin: () => openSheet(`<h2>${curProfile()?.pin ? 'Mudar PIN' : 'Definir PIN'}</h2><form data-form="pin" style="display:flex;flex-direction:column;gap:12px">${curProfile()?.pin ? '<div class="field"><label for="pin_old">PIN atual</label><input id="pin_old" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></div>' : ''}<div class="grid2"><div class="field"><label for="pin_new">Novo PIN</label><input id="pin_new" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></div><div class="field"><label for="pin_new2">Repetir</label><input id="pin_new2" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></div></div><button class="btn primary" type="submit">Guardar PIN</button></form>`),
   wizPick: (ds, el) => { const P = S.profile; P[ds.k] = /^\d+$/.test(ds.v) ? +ds.v : ds.v; el.parentElement.querySelectorAll(`[data-k="${ds.k}"]`).forEach(b => b.setAttribute('aria-pressed', String(b === el))); save(); },
+  wizGoal: ds => { const P = S.profile, L = goalList(P).slice(), i = L.indexOf(ds.v); if (i >= 0) L.splice(i, 1); else L.push(ds.v); P.goals = L; P.goal = L[0] || ''; save(); render(); },
   wizScreen: (ds, el) => { S.profile.screening = S.profile.screening || {}; S.profile.screening[ds.q] = ds.v === 'true'; el.parentElement.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === el))); save(); },
   wizBack: () => { S.step = Math.max(0, (S.step || 0) - 1); save(); render(); window.scrollTo(0, 0); },
   redo: () => { closeSheet(); S.onboarded = false; S.step = 1; ctx.wiz = {}; save(); render(); window.scrollTo(0, 0); },

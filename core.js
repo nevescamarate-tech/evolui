@@ -38,6 +38,8 @@ const GOALS = [
   ['Ganhar massa muscular', 'Ficar mais forte e com mais músculo.', 'muscle'],
   ['Tonificar e manter', 'Definir o corpo e manter o peso.', 'spark'],
   ['Ganhar condição física', 'Mais fôlego, energia e resistência.', 'heart']];
+const goalList = P => (P.goals && P.goals.length) ? P.goals : (P.goal ? [P.goal] : []);
+const hasGoal = (P, g) => goalList(P).includes(g);
 const LEVEL_OPTS = [['Iniciante', 0, 'Nunca treinei ou treino há menos de 3 meses'], ['Intermédio', 6, 'Treino com alguma regularidade há 3 a 12 meses'], ['Avançado', 18, 'Treino com regularidade há mais de 1 ano']];
 const PLACES = [['Em casa (halteres)', 'casa_halteres', 'Halteres, uma cadeira ou banco'], ['Em casa (sem material)', 'casa_sem', 'Só o peso do corpo'], ['Ginásio', 'ginasio', 'Máquinas, barras e halteres']];
 const PLACE_KEY = Object.fromEntries(PLACES.map(p => [p[0], p[1]]));
@@ -248,11 +250,11 @@ function homeMeasure(foodId, g) {
 const SUPPS = [
   {id: 'proteina', name: 'Proteína em pó (whey ou vegetal)', dose: '1 medida (cerca de 30 g de pó, 20 a 25 g de proteína)', when: 'No lanche ou depois do treino, com água ou leite.',
     why: 'Só faz falta se não chegas à tua proteína diária com comida. Com intolerância à lactose, escolhe whey isolada ou proteína vegetal (ervilha, soja).',
-    fits: (P, T) => P.goal === 'Ganhar massa muscular' || P.goal === 'Perder gordura' || P.diet === 'Vegano'},
+    fits: (P, T) => hasGoal(P, 'Ganhar massa muscular') || hasGoal(P, 'Perder gordura') || P.diet === 'Vegano'},
   {id: 'creatina', name: 'Creatina monohidratada', dose: '3 a 5 g por dia (1 colher de chá rasa)', when: 'Todos os dias, a qualquer hora, também nos dias sem treino. Não precisa de fase de carga.',
     why: 'É o suplemento com mais estudos para força e massa muscular. Pode subir 1 a 2 kg na balança por reter água no músculo; não é gordura.',
     warn: 'Não tomes se tiveres doença renal; com medicação ou doenças crónicas, fala primeiro com o médico.',
-    fits: (P) => P.goal === 'Ganhar massa muscular' || (LVL[P.level] || 1) >= 2 || P.goal === 'Tonificar e manter'},
+    fits: (P) => hasGoal(P, 'Ganhar massa muscular') || (LVL[P.level] || 1) >= 2 || hasGoal(P, 'Tonificar e manter')},
   {id: 'vitd', name: 'Vitamina D', dose: 'A dose deve ser indicada pelo médico, de preferência com análises.', when: 'Sobretudo de outubro a março, quando há pouco sol.',
     why: 'Em Portugal muitas pessoas têm valores baixos no inverno, sobretudo quem passa o dia dentro de portas.', fits: () => true},
   {id: 'omega3', name: 'Ómega-3 (EPA e DHA)', dose: '250 a 500 mg de EPA + DHA por dia', when: 'Com uma refeição.',
@@ -313,7 +315,7 @@ function ruleMatch(w, c) {
   const chk = (key, fn) => c[key] != null && fn(c[key]);
   for (const [k, v] of Object.entries(w)) {
     let ok = true;
-    if (k === 'goal') ok = c.goal === v;
+    if (k === 'goal') ok = c.goal === v || (c.goals || []).includes(v);
     else if (k === 'weight_change_pct_per_week_lt') ok = chk('wpct', x => x < v);
     else if (k === 'weight_change_pct_per_week_gt') ok = chk('wpct', x => x > v);
     else if (k === 'waist_change_cm_lt') ok = chk('waistD', x => x < v);
@@ -338,7 +340,7 @@ function coachCtx(extra = {}) {
   let wpct = null, waistD = null, plateau = 0;
   if (prev && last.peso && prev.peso) { const dd = Math.max(1, daysBetween(prev.date, last.date)); wpct = (last.peso - prev.peso) / prev.peso * 100 / (dd / 7); if (last.cintura && prev.cintura) waistD = last.cintura - prev.cintura; }
   for (let i = ms.length - 1; i > 0; i--) { if (ms[i].peso && ms[i - 1].peso && Math.abs(ms[i].peso - ms[i - 1].peso) < .3) plateau += daysBetween(ms[i - 1].date, ms[i].date) / 7; else break; }
-  return Object.assign({bmi: met.bmi, whr: met.whr, bodyfat: met.bf, age: +P.age, sex: P.sex, goal: P.goal, level: P.level, place: P.place, days_per_week: +P.days,
+  return Object.assign({bmi: met.bmi, whr: met.whr, bodyfat: met.bf, age: +P.age, sex: P.sex, goal: P.goal, goals: goalList(P), level: P.level, place: P.place, days_per_week: +P.days,
     adherence_14d: Math.min(1, sessionsBetween(from, t) / Math.max(1, (+P.days || 3) * 2)), sessions_14d: sessionsBetween(from, t),
     weight_change_pct_per_week: wpct, waist_change_cm_14d: waistD, days_since_last_workout: lastW ? daysBetween(lastW.date, t) : (weeks ? 99 : 0), streak_days: streak,
     habit_agua_rate: habitRate('agua', from, t), habit_sono_rate: habitRate('sono', from, t), habit_passos_rate: habitRate('passos', from, t), habit_proteina_rate: habitRate('proteina', from, t),
