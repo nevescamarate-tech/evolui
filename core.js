@@ -276,6 +276,9 @@ function exCandidates(group, P, lv) {
   if (!c.length) c = EX.filter(e => e.group === group && e.places.includes(pk));
   const safe = c.filter(e => exOK(e, P)); return safe.length ? safe : c;
 }
+// no ginásio e em casa com halteres, dar prioridade a exercícios com equipamento (máquinas, polias, barras, halteres) em vez de peso do corpo
+const eqScore = (e, P) => PLACE_KEY[P.place] !== 'casa_sem' && !e.places.includes('casa_sem') ? 1 : 0;
+const gymOnly = (e, P) => PLACE_KEY[P.place] === 'ginasio' && e.places.length === 1 && e.places[0] === 'ginasio' ? 1 : 0;
 function buildDays(P) {
   const nd = clamp(+P.days || 3, 2, 6), split = PR.splits[String(nd)], lv = LVL[P.level] || 1;
   const cfg = PR.goals[P.goal] || PR.goals['Tonificar e manter'];
@@ -287,7 +290,7 @@ function buildDays(P) {
     for (const g of d.slots) {
       if (exs.length >= count) break;
       const cands = exCandidates(g, P, lv).filter(e => !dayUsed.has(e.id)); if (!cands.length) continue;
-      cands.sort((a, b) => (usage[a.id] || 0) - (usage[b.id] || 0) || (b.images.length > 0) - (a.images.length > 0) || b.level - a.level);
+      cands.sort((a, b) => eqScore(b, P) - eqScore(a, P) || (usage[a.id] || 0) - (usage[b.id] || 0) || gymOnly(b, P) - gymOnly(a, P) || (b.images.length > 0) - (a.images.length > 0) || b.level - a.level);
       const e = cands[0]; dayUsed.add(e.id); usage[e.id] = (usage[e.id] || 0) + 1;
       exs.push({id: gid(), xid: e.id, sets: cfg.sets_by_level[lv - 1], reps: e.is_timed ? e.default_reps : cfg.reps, rest: cfg.rest_s});
     }
@@ -295,6 +298,7 @@ function buildDays(P) {
       let cc = exCandidates('cardio', P, lv).filter(e => !/escalador|mountain|burpee|prancha/i.test(e.name));
       if (P.lowImpact || (P.limits || []).includes('joelho') || lv === 1) cc = cc.filter(e => !/salt|polichinelo|corrida|jump|skip/i.test(e.name));
       if (!cc.length) cc = EX.filter(e => e.group === 'cardio' && /marcha|caminh|bicicleta|step/i.test(e.name));
+      if (PLACE_KEY[P.place] === 'ginasio') { const mc = cc.filter(e => !e.places.includes('casa_sem')); if (mc.length) cc = mc; }
       const e = cc[di % Math.max(1, cc.length)]; if (e) exs.push({id: gid(), xid: e.id, sets: 1, reps: `${cfg.cardio_min_per_session} min`, rest: 0, finisher: true});
     }
     return {id: gid(), title: d.title, weekday: WEEK[nd][di], duration: +P.minutes || 30, exercises: exs};
